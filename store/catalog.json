@@ -6,7 +6,7 @@
       "brand": "Fruity Puppy",
       "type": "Skincare",
       "collection": "Cream",
-      "description": "45% real fresh Hawaiian tropical fruit. Ice-extracted, suspended in a crystalline lipid matrix. 17 bioavailable antioxidants. 2 oz.",
+      "description": "A daily face and body cream made with 45% real fresh Hawaiian tropical fruit. Ice-extracted and suspended in a crystalline lipid matrix, with 17 bioavailable antioxidants. Apply it cold to cool, soothe and moisturize. 2 oz.",
       "images": [
         "img/fruity-puppy-original.webp"
       ],
@@ -29,7 +29,9 @@
         }
       ],
       "checkout_note": "Preorder, ships Dec 1",
-      "threepl_note": "Ship with Dec 1 batch"
+      "threepl_note": "Ship with Dec 1 batch",
+      "card_line": "45% real fresh Hawaiian tropical fruit, 2 oz",
+      "button_label": "Add to cart, $59.99"
     },
     {
       "id": "fridge-club",
@@ -37,7 +39,7 @@
       "brand": "Fruity Puppy",
       "type": "Skincare",
       "collection": "Cream",
-      "description": "A fresh jar of Fruity Puppy Original every month, $10 less than a single jar. First jar ships with the Dec 1 batch. Cancel anytime.",
+      "description": "A fresh jar of Fruity Puppy Original every month, $10 less than a single jar. Fresh jars ship with the next batch. Cancel anytime.",
       "images": [
         "img/fruity-puppy-original.webp"
       ],
@@ -66,7 +68,8 @@
       ],
       "checkout_note": "Monthly subscription. One 2 oz jar of Fruity Puppy Original each month. First jar ships with the Dec 1 batch. Cancel anytime: email orders@fruitypuppy.com",
       "threepl_note": "Fridge Club signup: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz) with the Dec 1 batch",
-      "renewal_threepl_note": "Fridge Club monthly renewal: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz)"
+      "renewal_threepl_note": "Fridge Club monthly renewal: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz)",
+      "card_line": "A fresh jar every month, $10 less"
     },
     {
       "id": "fpx",
@@ -147,7 +150,9 @@
           "price_cents": 2999,
           "active": true
         }
-      ]
+      ],
+      "card_line": "Hawaiian botanical toner, 2 fl oz",
+      "button_label": "Add to cart, $29.99"
     },
     {
       "id": "desert-squirt",
@@ -225,7 +230,9 @@
           "price_cents": 0,
           "active": true
         }
-      ]
+      ],
+      "card_line": "Try Fruity Puppy Original",
+      "button_label": "Get my free sample, $5 shipping"
     },
     {
       "id": "fp-tee",
@@ -1118,7 +1125,7 @@
       "collection": "Logo",
       "logo": "Fruity Puppy Original",
       "draft": true,
-      "description": "The Fruity Puppy Original label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The Fruity Puppy Original label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/fruity-puppy-original-beach-hoodie.webp"
@@ -1569,7 +1576,7 @@
       "collection": "Logo",
       "logo": "Fruity Puppy Original",
       "draft": true,
-      "description": "The Fruity Puppy Original label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The Fruity Puppy Original label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/fruity-puppy-original-blanket.webp"
@@ -2000,7 +2007,7 @@
       "collection": "Logo",
       "logo": "Lava-Guava Pink",
       "draft": true,
-      "description": "The Lava-Guava Pink label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The Lava-Guava Pink label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/lava-guava-pink-beach-hoodie.webp"
@@ -2451,7 +2458,7 @@
       "collection": "Logo",
       "logo": "Lava-Guava Pink",
       "draft": true,
-      "description": "The Lava-Guava Pink label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The Lava-Guava Pink label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/lava-guava-pink-blanket.webp"
@@ -2882,7 +2889,7 @@
       "collection": "Logo",
       "logo": "Lava-Guava Volcanic",
       "draft": true,
-      "description": "The Lava-Guava Volcanic label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The Lava-Guava Volcanic label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/lava-guava-black-beach-hoodie.webp"
@@ -3333,7 +3340,7 @@
       "collection": "Logo",
       "logo": "Lava-Guava Volcanic",
       "draft": true,
-      "description": "The Lava-Guava Volcanic label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The Lava-Guava Volcanic label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/lava-guava-black-blanket.webp"
@@ -3764,7 +3771,7 @@
       "collection": "Logo",
       "logo": "FPX",
       "draft": true,
-      "description": "The FPX label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The FPX label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/fpx-beach-hoodie.webp"
@@ -4215,7 +4222,7 @@
       "collection": "Logo",
       "logo": "FPX",
       "draft": true,
-      "description": "The FPX label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The FPX label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/fpx-blanket.webp"
@@ -4646,7 +4653,7 @@
       "collection": "Logo",
       "logo": "Moon Tea",
       "draft": true,
-      "description": "The Moon Tea label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The Moon Tea label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/moon-tea-beach-hoodie.webp"
@@ -5097,7 +5104,7 @@
       "collection": "Logo",
       "logo": "Moon Tea",
       "draft": true,
-      "description": "The Moon Tea label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The Moon Tea label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/moon-tea-blanket.webp"
@@ -5528,7 +5535,7 @@
       "collection": "Logo",
       "logo": "Thorny Toad",
       "draft": true,
-      "description": "The Thorny Toad label art on the beach hoodie. Coming soon. Not for sale until the price covers the printer cost.",
+      "description": "The Thorny Toad label art on the beach hoodie. Coming soon.",
       "model": "Erv",
       "images": [
         "img/logo/thorny-toad-beach-hoodie.webp"
@@ -5979,7 +5986,7 @@
       "collection": "Logo",
       "logo": "Thorny Toad",
       "draft": true,
-      "description": "The Thorny Toad label art on the blanket. Coming soon. This blanket needs higher-resolution artwork before it can be made.",
+      "description": "The Thorny Toad label art on the blanket. Coming soon.",
       "model": null,
       "images": [
         "img/logo/thorny-toad-blanket.webp"

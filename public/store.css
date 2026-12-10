@@ -13,7 +13,7 @@ main{max-width:1100px;margin:auto;padding:32px 20px}
 .add{background:#c45c4a;color:#fff;border:0;padding:12px 18px;border-radius:6px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
 .product{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
 .photo,.images{background:#e8d9d0;border-radius:8px;min-height:280px}
-.images img{width:100%;display:block;border-radius:8px}
+.images img,.photo img{width:100%;display:block;border-radius:8px}
 .price{font-size:24px;font-weight:600;color:#c45c4a}
 .desc{white-space:pre-wrap}
 .muted{color:#6d5a5e}
@@ -88,6 +88,7 @@ a:focus-visible,button:focus-visible,input:focus-visible+span,select:focus-visib
 .jar img,.jar-blank{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:var(--pulp);display:block}
 .jar-name{display:block;font:500 20px/1.2 "Bricolage Grotesque",sans-serif;margin-top:8px}
 .jar-price{font-weight:700;font-size:18px}
+.jar-line{font-size:16px;line-height:1.3;margin-top:-4px}
 .out-h{font-size:22px;margin:44px 0 16px}
 .jars.small{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .jars.small .jar{background:transparent;padding:0}

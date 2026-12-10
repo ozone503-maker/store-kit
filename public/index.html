@@ -68,15 +68,16 @@ function merchCard(p) {
 
 function jarCard(p) {
   const vs = buyable(p);
+  const line = p.card_line ? `<span class="jar-line">${esc(p.card_line)}</span>` : '';
   const img = p.images[0] ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.id === 'free-sample' ? 'A real Fruity Puppy sample jar held between two fingers' : p.title)}" loading="lazy">` : '<div class="jar-blank" aria-hidden="true"></div>';
   if (!vs.length) return `<li class="jar out"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a><span class="stock-out">${p.coming_soon ? 'Coming soon' : 'Out of stock'}</span></li>`;
   const v = vs[0];
   if (p.subscription) {
     // Subscriptions check out on their own (Stripe subscription mode), straight from the join link.
-    return `<li class="jar club"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a><span class="jar-price">${money(v.price_cents)}/mo</span><a class="buy" href="${BASE}/buy/${encodeURIComponent(v.sku)}${brandQ}">Join the club</a></li>`;
+    return `<li class="jar club"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a>${line}<span class="jar-price">${money(v.price_cents)}/mo</span><a class="buy" href="${BASE}/buy/${encodeURIComponent(v.sku)}${brandQ}">Join the club</a></li>`;
   }
   const price = v.price_cents ? money(v.price_cents) : 'Free, $5 shipping';
-  return `<li class="jar"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a><span class="jar-price">${price}</span><button class="buy" type="button" data-add-sku="${esc(v.sku)}">Add to cart</button></li>`;
+  return `<li class="jar"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a>${line}<span class="jar-price">${price}</span><button class="buy" type="button" data-add-sku="${esc(v.sku)}">${esc(p.button_label || 'Add to cart')}</button></li>`;
 }
 
 function logoCard(p) {
@@ -128,10 +129,12 @@ function fruityPuppy(data, shop) {
   const out = skin.filter(p => !buyable(p).length);
   shop.innerHTML = `
   <section class="topbuy" aria-labelledby="top-h">
-    <h1 id="top-h" class="top-h">Fruity Puppy cream<br>fresh from the fridge</h1>
+    <h1 id="top-h" class="top-h">Fresh fruit skin cream that cools, soothes and moisturizes</h1>
     <p class="fridge-sub">Fresh fruit skin nutrition from Hawaiʻi.</p>
     <ul class="jars top">${inStock.map(jarCard).join('')}</ul>
   </section>
+  ${goods.length ? goodsSection(goods) : ''}
+  ${logoDrafts.length ? logoSection(logoDrafts) : ''}
   <section class="runway" aria-labelledby="runway-h">
     <h2 id="runway-h" class="runway-h">Ipo wears it first<br>you wear it next</h2>
     <p class="runway-sub">Soft goods from Fruity Puppy, modeled by the pink poodle herself.</p>
@@ -141,8 +144,6 @@ function fruityPuppy(data, shop) {
     <h2 id="rack-h">The rack</h2>
     <div class="rack-grid">${merch.map(merchCard).join('')}</div>
   </section>
-  ${goods.length ? goodsSection(goods) : ''}
-  ${logoDrafts.length ? logoSection(logoDrafts) : ''}
   ${out.length ? `<section class="fridge" aria-labelledby="fridge-h">
     <h2 id="fridge-h">More from the fridge</h2>
     <p class="fridge-sub">${out.every(p => p.coming_soon) ? 'Coming soon' : 'Out of stock right now'}</p>
