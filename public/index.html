@@ -105,7 +105,15 @@ function goodsCard(p) {
 function goodsSection(items) {
   return `<section class="goods" aria-labelledby="goods-h">
     <h2 id="goods-h">Keep it cold goods</h2>
-    <p class="goods-sub">Magnets, caps, totes and more for the fridge crowd. Printed to order and shipped from the US.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
+    <p class="goods-sub">Mugs, caps, socks, stickers, prints and more for the fridge crowd. Printed to order.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
+    <ul class="goods-grid">${items.map(goodsCard).join('')}</ul>
+  </section>`;
+}
+
+function shoesSection(items) {
+  return `<section class="goods shoes" aria-labelledby="shoes-h">
+    <h2 id="shoes-h">Fruity Puppy shoes</h2>
+    <p class="goods-sub">Flip flops, slides and sneakers in our fruit prints. Printed to order through Printify.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
     <ul class="goods-grid">${items.map(goodsCard).join('')}</ul>
   </section>`;
 }
@@ -122,8 +130,9 @@ function logoSection(items) {
 function fruityPuppy(data, shop) {
   document.body.classList.add('fp');
   const merch = data.products.filter(p => p.collection === 'Standard' && p.images.length);
-  const skin = data.products.filter(p => p.collection !== 'Standard' && p.collection !== 'Logo' && p.collection !== 'Goods');
+  const skin = data.products.filter(p => p.collection !== 'Standard' && p.collection !== 'Logo' && p.collection !== 'Goods' && p.collection !== 'Shoes');
   const goods = data.products.filter(p => p.collection === 'Goods' && p.images.length);
+  const shoes = data.products.filter(p => p.collection === 'Shoes' && p.images.length);
   const logoDrafts = data.products.filter(p => p.collection === 'Logo' && p.images.length);
   const inStock = skin.filter(p => buyable(p).length);
   const out = skin.filter(p => !buyable(p).length);
@@ -134,6 +143,7 @@ function fruityPuppy(data, shop) {
     <ul class="jars top">${inStock.map(jarCard).join('')}</ul>
   </section>
   ${goods.length ? goodsSection(goods) : ''}
+  ${shoes.length ? shoesSection(shoes) : ''}
   ${logoDrafts.length ? logoSection(logoDrafts) : ''}
   <section class="runway" aria-labelledby="runway-h">
     <h2 id="runway-h" class="runway-h">Ipo wears it first<br>you wear it next</h2>

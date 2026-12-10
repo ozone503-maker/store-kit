@@ -6395,6 +6395,857 @@
         }
       ],
       "coming_soon": true
+    },
+    {
+      "id": "keep-it-cold-mug",
+      "title": "Keep It Cold Mug",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "An 11 oz ceramic mug with a pink handle and inside: \"Keep it cold.\" with two photos of our real jars. Printed to order through Printify.",
+      "images": [
+        "img/goods/keep-it-cold-mug.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/mug-keep-it-cold-wrap-9x3.67.png",
+      "printify_plan": {
+        "blueprint": 635,
+        "provider": "unconfirmed",
+        "type": "11 oz accent coffee mug",
+        "base_cost_usd": "6.40",
+        "base_cost_confirmed": false,
+        "note": "pink handle and inside; public \"from\" price, shipping extra"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-MUG",
+          "title": "Default",
+          "price_cents": 1800,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fridge-club-socks",
+      "title": "Fridge Club Socks",
+      "brand": "Fruity Puppy",
+      "type": "Apparel",
+      "collection": "Goods",
+      "description": "Cushioned crew socks covered in papaya, lilikoi, aloe and cranberry hibiscus, with a FRIDGE CLUB band. Printed to order through Printify.",
+      "images": [
+        "img/goods/fridge-club-socks.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/socks-fridge-club-5x12.png",
+      "printify_plan": {
+        "blueprint": 574,
+        "provider": "unconfirmed",
+        "type": "cushioned crew socks",
+        "base_cost_usd": "11.37",
+        "base_cost_confirmed": false,
+        "note": "print file is a seamless panel; place on both legs in the Printify editor"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-SOCKS-S",
+          "title": "S",
+          "price_cents": 2600,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-SOCKS-M",
+          "title": "M",
+          "price_cents": 2600,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-SOCKS-L",
+          "title": "L",
+          "price_cents": 2600,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "freshness-beach-towel",
+      "title": "Freshness Is a Spectrum Beach Towel",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 30 x 60 in beach towel: \"Freshness is a spectrum.\" over a scatter of our farm fruit and a stripe of fruit colors. Printed to order through Printify.",
+      "images": [
+        "img/goods/freshness-beach-towel.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/towel-freshness-spectrum-30x60.png",
+      "printify_plan": {
+        "blueprint": 352,
+        "provider": "Printify Choice",
+        "type": "beach towel 30x60",
+        "base_cost_usd": "23.70",
+        "base_cost_confirmed": true,
+        "note": "shipping about $8.39 extra"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-TOWEL",
+          "title": "Default",
+          "price_cents": 5200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "no-zombie-creams-crewneck",
+      "title": "No Zombie Creams Crewneck",
+      "brand": "Fruity Puppy",
+      "type": "Apparel",
+      "collection": "Goods",
+      "description": "A light pink crewneck sweatshirt that says it plainly: NO ZOMBIE CREAMS. Printed to order through Printify.",
+      "images": [
+        "img/goods/no-zombie-creams-crewneck.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/crewneck-no-zombie-creams-12x10.png",
+      "printify_plan": {
+        "blueprint": 49,
+        "provider": "Printify Choice",
+        "type": "Gildan 18000 crewneck sweatshirt",
+        "base_cost_usd": "17.87",
+        "base_cost_confirmed": true,
+        "note": "color Light Pink; 2XL usually costs a few dollars more, still under half price",
+        "color": "Light Pink"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-CREW-S",
+          "title": "S",
+          "price_cents": 4200,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-CREW-M",
+          "title": "M",
+          "price_cents": 4200,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-CREW-L",
+          "title": "L",
+          "price_cents": 4200,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-CREW-XL",
+          "title": "XL",
+          "price_cents": 4200,
+          "active": false
+        },
+        {
+          "sku": "GOODS2-CREW-2XL",
+          "title": "2XL",
+          "price_cents": 4200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "cranberry-hibiscus-pillow",
+      "title": "Cranberry Hibiscus Pillow",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 14 x 14 in square pillow with a real photo of cranberry hibiscus picked on our farm in Hawaiʻi. Printed to order through Printify.",
+      "images": [
+        "img/goods/cranberry-hibiscus-pillow.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/pillow-cranberry-hibiscus-14x14.jpg",
+      "printify_plan": {
+        "blueprint": 220,
+        "provider": "unconfirmed",
+        "type": "spun polyester square pillow 14x14",
+        "base_cost_usd": "16.64",
+        "base_cost_confirmed": true,
+        "note": "shipping about $10.19 extra"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-PILLOW",
+          "title": "Default",
+          "price_cents": 3600,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "wasteland-ipo-sticker",
+      "title": "Wasteland Ipo Sticker",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 4 x 4 in kiss-cut sticker of Ipo in full wasteland gear. Printed to order through Printify.",
+      "images": [
+        "img/goods/wasteland-ipo-sticker.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/sticker-wasteland-ipo-4x4.png",
+      "printify_plan": {
+        "blueprint": 400,
+        "provider": "unconfirmed",
+        "type": "kiss-cut sticker",
+        "base_cost_usd": "1.42 (3x3)",
+        "base_cost_confirmed": false,
+        "note": "4x4 price not confirmed; 3x3 is from $1.42",
+        "size": "4x4"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-WIPO",
+          "title": "Default",
+          "price_cents": 700,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "wasteland-toad-sticker",
+      "title": "Wasteland Thorny Toad Sticker",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 4 x 4 in kiss-cut sticker of the Wasteland Thorny Toad. Printed to order through Printify.",
+      "images": [
+        "img/goods/wasteland-toad-sticker.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/sticker-wasteland-toad-4x4.png",
+      "printify_plan": {
+        "blueprint": 400,
+        "provider": "unconfirmed",
+        "type": "kiss-cut sticker",
+        "base_cost_usd": "1.42 (3x3)",
+        "base_cost_confirmed": false,
+        "note": "4x4 price not confirmed; 3x3 is from $1.42",
+        "size": "4x4"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-WTOAD",
+          "title": "Default",
+          "price_cents": 700,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "papaya-sticker",
+      "title": "Papaya Sticker",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 4 x 4 in round kiss-cut sticker with a real photo of papayas from our farm. Printed to order through Printify.",
+      "images": [
+        "img/goods/papaya-sticker.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/sticker-papaya-4x4.png",
+      "printify_plan": {
+        "blueprint": 400,
+        "provider": "unconfirmed",
+        "type": "kiss-cut sticker",
+        "base_cost_usd": "1.42 (3x3)",
+        "base_cost_confirmed": false,
+        "note": "4x4 price not confirmed; 3x3 is from $1.42",
+        "size": "4x4"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-PAPAYA",
+          "title": "Default",
+          "price_cents": 700,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "lilikoi-sticker",
+      "title": "Lilikoi Sticker",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 4 x 4 in round kiss-cut sticker with a real photo of lilikoi split open on our farm. Printed to order through Printify.",
+      "images": [
+        "img/goods/lilikoi-sticker.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/sticker-lilikoi-4x4.png",
+      "printify_plan": {
+        "blueprint": 400,
+        "provider": "unconfirmed",
+        "type": "kiss-cut sticker",
+        "base_cost_usd": "1.42 (3x3)",
+        "base_cost_confirmed": false,
+        "note": "4x4 price not confirmed; 3x3 is from $1.42",
+        "size": "4x4"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-LILIKOI",
+          "title": "Default",
+          "price_cents": 700,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "jar-stack-canvas",
+      "title": "Jar Stack Canvas",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 12 x 9 in matte canvas of a real stack of Fruity Puppy jars. Printed to order through Printify.",
+      "images": [
+        "img/goods/jar-stack-canvas.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/canvas-jar-stack-12x9.jpg",
+      "printify_plan": {
+        "blueprint": 937,
+        "provider": "unconfirmed",
+        "type": "matte canvas 0.75 in",
+        "base_cost_usd": "12.74 (smallest size)",
+        "base_cost_confirmed": false,
+        "note": "12x9 price not confirmed",
+        "size": "12x9"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-CANVAS",
+          "title": "Default",
+          "price_cents": 4400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "keep-it-cold-beanie",
+      "title": "Keep It Cold Beanie",
+      "brand": "Fruity Puppy",
+      "type": "Hat",
+      "collection": "Goods",
+      "description": "A heather grey cuffed beanie with KEEP IT COLD and a pink snowflake embroidered on the cuff. Printed to order through Printify.",
+      "images": [
+        "img/goods/keep-it-cold-beanie.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/beanie-keep-it-cold-5x1.75.png",
+      "printify_plan": {
+        "blueprint": 1691,
+        "provider": "Printful (via Printify)",
+        "type": "Yupoong 1501KC cuffed beanie, embroidered",
+        "base_cost_usd": "15.26",
+        "base_cost_confirmed": true,
+        "note": "heather grey; ink-plum + pink thread",
+        "color": "Heather Grey"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-BEANIE",
+          "title": "Default",
+          "price_cents": 3400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "cranberry-hibiscus-print",
+      "title": "Cranberry Hibiscus Print",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "An 8 x 10 in matte print of cranberry hibiscus in hand, fresh off the plant on our farm. Frame not included. Printed to order through Printify.",
+      "images": [
+        "img/goods/cranberry-hibiscus-print.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/print-cranberry-hibiscus-8x10.jpg",
+      "printify_plan": {
+        "blueprint": 282,
+        "provider": "unconfirmed",
+        "type": "matte vertical poster",
+        "base_cost_usd": "4.96",
+        "base_cost_confirmed": true,
+        "note": "shipping about $5.19 extra",
+        "size": "8x10"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-HIBPRINT",
+          "title": "Default",
+          "price_cents": 2000,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fresh-batch-print",
+      "title": "Fresh Batch Print",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "An 8 x 10 in matte print of a real box of fresh Fruity Puppy jars. Frame not included. Printed to order through Printify.",
+      "images": [
+        "img/goods/fresh-batch-print.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods2/print-fresh-batch-8x10.jpg",
+      "printify_plan": {
+        "blueprint": 282,
+        "provider": "unconfirmed",
+        "type": "matte vertical poster",
+        "base_cost_usd": "4.96",
+        "base_cost_confirmed": true,
+        "note": "shipping about $5.19 extra",
+        "size": "8x10"
+      },
+      "variants": [
+        {
+          "sku": "GOODS2-BATCHPRINT",
+          "title": "Default",
+          "price_cents": 2000,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "keep-it-cold-flip-flops",
+      "title": "Keep It Cold Flip Flops",
+      "brand": "Fruity Puppy",
+      "type": "Shoes",
+      "collection": "Shoes",
+      "description": "Flip flops with a fruit-print footbed and KEEP IT COLD at the heel. Printed to order through Printify.",
+      "images": [
+        "img/shoes/keep-it-cold-flip-flops.webp"
+      ],
+      "tags": [
+        "merch",
+        "shoes"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/shoes/flipflops-keep-it-cold-5x12.png",
+      "printify_plan": {
+        "blueprint": 587,
+        "provider": "Printify Choice",
+        "type": "flip flops",
+        "base_cost_usd": "12.29",
+        "base_cost_confirmed": true,
+        "note": "shipping about $6.19 extra; place the sole file on both feet"
+      },
+      "variants": [
+        {
+          "sku": "SHOES-FLIP-S",
+          "title": "S",
+          "price_cents": 3200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-FLIP-M",
+          "title": "M",
+          "price_cents": 3200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-FLIP-L",
+          "title": "L",
+          "price_cents": 3200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fruit-stand-slides",
+      "title": "Fruit Stand Slides",
+      "brand": "Fruity Puppy",
+      "type": "Shoes",
+      "collection": "Shoes",
+      "description": "Slides with a plum fruit-print strap and a FRUITY PUPPY badge. Printed to order through Printify.",
+      "images": [
+        "img/shoes/fruit-stand-slides.webp"
+      ],
+      "tags": [
+        "merch",
+        "shoes"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/shoes/slides-fruit-stand-strap-12x5.png",
+      "printify_plan": {
+        "blueprint": 1145,
+        "provider": "unconfirmed",
+        "type": "Deco slides, removable strap",
+        "base_cost_usd": "36.95",
+        "base_cost_confirmed": true,
+        "note": "men's blueprint 1145, women's 1146; shipping about $9.19 extra; strap file goes on the strap",
+        "blueprint_women": 1146
+      },
+      "variants": [
+        {
+          "sku": "SHOES-SLIDE-M8",
+          "title": "Men's 8",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-M9",
+          "title": "Men's 9",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-M10",
+          "title": "Men's 10",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-M11",
+          "title": "Men's 11",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-M12",
+          "title": "Men's 12",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-W6",
+          "title": "Women's 6",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-W7",
+          "title": "Women's 7",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-W8",
+          "title": "Women's 8",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-W9",
+          "title": "Women's 9",
+          "price_cents": 7600,
+          "active": false
+        },
+        {
+          "sku": "SHOES-SLIDE-W10",
+          "title": "Women's 10",
+          "price_cents": 7600,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fridge-club-high-tops",
+      "title": "Fridge Club High Tops",
+      "brand": "Fruity Puppy",
+      "type": "Shoes",
+      "collection": "Shoes",
+      "description": "High top canvas sneakers in our blush fruit print: papaya, lilikoi, aloe, cranberry hibiscus and snowflakes. Printed to order through Printify.",
+      "images": [
+        "img/shoes/fridge-club-high-tops.webp"
+      ],
+      "tags": [
+        "merch",
+        "shoes"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/shoes/hightops-fridge-club-pattern-15x15.png",
+      "printify_plan": {
+        "blueprint": 837,
+        "provider": "Smart Printee",
+        "type": "high top canvas sneakers",
+        "base_cost_usd": "32.84",
+        "base_cost_confirmed": true,
+        "note": "men's blueprint 837, women's 834; shipping about $17.39 extra; seamless pattern goes on every panel",
+        "blueprint_women": 834
+      },
+      "variants": [
+        {
+          "sku": "SHOES-HITOP-M8",
+          "title": "Men's 8",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-M9",
+          "title": "Men's 9",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-M10",
+          "title": "Men's 10",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-M11",
+          "title": "Men's 11",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-M12",
+          "title": "Men's 12",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-W6",
+          "title": "Women's 6",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-W7",
+          "title": "Women's 7",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-W8",
+          "title": "Women's 8",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-W9",
+          "title": "Women's 9",
+          "price_cents": 7200,
+          "active": false
+        },
+        {
+          "sku": "SHOES-HITOP-W10",
+          "title": "Women's 10",
+          "price_cents": 7200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fruit-night-low-tops",
+      "title": "Fruit Night Low Tops",
+      "brand": "Fruity Puppy",
+      "type": "Shoes",
+      "collection": "Shoes",
+      "description": "Low top canvas sneakers in our plum night fruit print. Printed to order through Printify.",
+      "images": [
+        "img/shoes/fruit-night-low-tops.webp"
+      ],
+      "tags": [
+        "merch",
+        "shoes"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/shoes/lowtops-fruit-night-pattern-15x15.png",
+      "printify_plan": {
+        "blueprint": 767,
+        "provider": "Smart Printee",
+        "type": "low top canvas sneakers",
+        "base_cost_usd": "30.38",
+        "base_cost_confirmed": true,
+        "note": "men's blueprint 767, women's 835; shipping about $17.39 extra; seamless pattern goes on every panel",
+        "blueprint_women": 835
+      },
+      "variants": [
+        {
+          "sku": "SHOES-LOTOP-M8",
+          "title": "Men's 8",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-M9",
+          "title": "Men's 9",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-M10",
+          "title": "Men's 10",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-M11",
+          "title": "Men's 11",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-M12",
+          "title": "Men's 12",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-W6",
+          "title": "Women's 6",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-W7",
+          "title": "Women's 7",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-W8",
+          "title": "Women's 8",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-W9",
+          "title": "Women's 9",
+          "price_cents": 6400,
+          "active": false
+        },
+        {
+          "sku": "SHOES-LOTOP-W10",
+          "title": "Women's 10",
+          "price_cents": 6400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
     }
   ]
 }

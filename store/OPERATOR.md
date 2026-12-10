@@ -180,3 +180,42 @@ Drop `--dry-run` to create it. The title slugs to the catalog id, so the factory
 | fruity-puppy-dad-cap | Fruity Puppy Dad Cap | $34 | dadcap-fruity-puppy-4x1.75.png | embroidered dad hat, White (red-pink thread) |
 
 Merch ships free (the store charges no shipping on it), so Printify's shipping comes out of the margin. Stickers and magnets lose money at 50% off once shipping is counted.
+
+## Goods batch 2 and Shoes (Dec 10, 2026)
+
+13 more Goods and a 4-pair Shoes line, all **Coming soon** (`active:false`) with `print_file` and `printify_plan`
+(blueprint, provider, `base_cost_usd`, `base_cost_confirmed`). Shoes are collection `"Shoes"` with their own home section
+("Fruity Puppy shoes"), and the skin list excludes them. Base costs are Printify's public "from" prices; check the real
+cost in the Printify editor before going live (must be at most half the price). Same factory steps as above.
+
+Placement: the factory puts the image on the first placeholder only. Socks, flip flops, slides and sneakers use seamless
+patterns or panels: open the product in the Printify editor and apply the file to every placeholder (both feet, sides,
+tongue, strap). Light-pink crewneck and heather-grey beanie colors must be picked by hand.
+
+| id | price | print file | Printify pick | base cost | notes |
+|---|---|---|---|---|---|
+| keep-it-cold-mug | $18 | goods2/mug-keep-it-cold-wrap-9x3.67.png | 11 oz accent coffee mug, bp 635, unconfirmed | $6.40 UNCONFIRMED | pink handle and inside; public "from" price, shipping extra |
+| fridge-club-socks | $26 | goods2/socks-fridge-club-5x12.png | cushioned crew socks, bp 574, unconfirmed | $11.37 UNCONFIRMED | print file is a seamless panel; place on both legs in the Printify editor |
+| freshness-beach-towel | $52 | goods2/towel-freshness-spectrum-30x60.png | beach towel 30x60, bp 352, Printify Choice | $23.70 seen on Printify | shipping about $8.39 extra |
+| no-zombie-creams-crewneck | $42 | goods2/crewneck-no-zombie-creams-12x10.png | Gildan 18000 crewneck sweatshirt, bp 49, Printify Choice | $17.87 seen on Printify | color Light Pink; 2XL usually costs a few dollars more, still under half price |
+| cranberry-hibiscus-pillow | $36 | goods2/pillow-cranberry-hibiscus-14x14.jpg | spun polyester square pillow 14x14, bp 220, unconfirmed | $16.64 seen on Printify | shipping about $10.19 extra |
+| wasteland-ipo-sticker | $7 | goods2/sticker-wasteland-ipo-4x4.png | kiss-cut sticker, bp 400, unconfirmed | $1.42 (3x3) UNCONFIRMED | 4x4 price not confirmed; 3x3 is from $1.42 |
+| wasteland-toad-sticker | $7 | goods2/sticker-wasteland-toad-4x4.png | kiss-cut sticker, bp 400, unconfirmed | $1.42 (3x3) UNCONFIRMED | 4x4 price not confirmed; 3x3 is from $1.42 |
+| papaya-sticker | $7 | goods2/sticker-papaya-4x4.png | kiss-cut sticker, bp 400, unconfirmed | $1.42 (3x3) UNCONFIRMED | 4x4 price not confirmed; 3x3 is from $1.42 |
+| lilikoi-sticker | $7 | goods2/sticker-lilikoi-4x4.png | kiss-cut sticker, bp 400, unconfirmed | $1.42 (3x3) UNCONFIRMED | 4x4 price not confirmed; 3x3 is from $1.42 |
+| jar-stack-canvas | $44 | goods2/canvas-jar-stack-12x9.jpg | matte canvas 0.75 in, bp 937, unconfirmed | $12.74 (smallest size) UNCONFIRMED | 12x9 price not confirmed |
+| keep-it-cold-beanie | $34 | goods2/beanie-keep-it-cold-5x1.75.png | Yupoong 1501KC cuffed beanie, embroidered, bp 1691, Printful (via Printify) | $15.26 seen on Printify | heather grey; ink-plum + pink thread |
+| cranberry-hibiscus-print | $20 | goods2/print-cranberry-hibiscus-8x10.jpg | matte vertical poster, bp 282, unconfirmed | $4.96 seen on Printify | shipping about $5.19 extra |
+| fresh-batch-print | $20 | goods2/print-fresh-batch-8x10.jpg | matte vertical poster, bp 282, unconfirmed | $4.96 seen on Printify | shipping about $5.19 extra |
+
+Shoes:
+
+| id | price | print file | Printify pick | base cost | notes |
+|---|---|---|---|---|---|
+| keep-it-cold-flip-flops | $32 | shoes/flipflops-keep-it-cold-5x12.png | flip flops, bp 587, Printify Choice | $12.29 seen on Printify | shipping about $6.19 extra; place the sole file on both feet |
+| fruit-stand-slides | $76 | shoes/slides-fruit-stand-strap-12x5.png | Deco slides, removable strap, bp 1145 (women's 1146), unconfirmed | $36.95 seen on Printify | men's blueprint 1145, women's 1146; shipping about $9.19 extra; strap file goes on the strap |
+| fridge-club-high-tops | $72 | shoes/hightops-fridge-club-pattern-15x15.png | high top canvas sneakers, bp 837 (women's 834), Smart Printee | $32.84 seen on Printify | men's blueprint 837, women's 834; shipping about $17.39 extra; seamless pattern goes on every panel |
+| fruit-night-low-tops | $64 | shoes/lowtops-fruit-night-pattern-15x15.png | low top canvas sneakers, bp 767 (women's 835), Smart Printee | $30.38 seen on Printify | men's blueprint 767, women's 835; shipping about $17.39 extra; seamless pattern goes on every panel |
+
+Shoes ship free too, so with Printify shipping ($6-17 a pair) they lose money at 50% off. Consider leaving shoes out of
+FRIENDS+FOUNDERS or raising shoe prices before they go live.
