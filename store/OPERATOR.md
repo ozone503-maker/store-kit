@@ -139,3 +139,16 @@ When running ops, surface: new orders, low stock, payment or webhook failures, a
 
 ### Prompting pattern
 When starting work, state the goal, the limits, what needs approval, and what done looks like. Work in stages: research → store/page → fulfillment → legal/ops → marketing. Never skip the research stage.
+
+## Promo codes
+Store codes live in the brand `config.json` under `checkout.codes`, keyed by the normalized code (upper case,
+letters and digits only), each pointing at a Stripe promotion code id. The cart has a "Promo code" field, and
+`/store/buy/<SKU>?code=<code>` or `/store?code=<code>` pre-fill it. A site code is sent to Stripe as a
+discount; without one, Stripe's own "Add promotion code" box is shown (only for brands with codes).
+Discounts never apply to shipping, and a $0 cart (free sample) skips the code.
+
+- `FRIENDS+FOUNDERS` (Jessie, 2026-12-10): 50% off for existing customers and wholesale buyers. Stripe coupon
+  `4qdGIhKI` (50%, duration once, no expiry, no limit), promotion code `FRIENDS-FOUNDERS`
+  (`promo_1Ul3NtFbLd9Fo05XC3mUpU3Z`). Stripe codes cannot contain `+`, so in Stripe's own box the code is
+  `FRIENDS-FOUNDERS`; on the site, FRIENDS+FOUNDERS, FRIENDS FOUNDERS and FRIENDS-FOUNDERS all work.
+  Share-ready link: `https://www.fruitypuppy.com/store/buy/FP-2OZ?code=FRIENDS%2BFOUNDERS`.

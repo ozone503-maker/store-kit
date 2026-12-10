@@ -154,3 +154,7 @@ a.buy,a.add{display:inline-flex;align-items:center;justify-content:center;text-d
 .club-offer{margin-top:20px;padding:16px 18px;border:1px solid #e8d9d0;border-radius:14px;background:#fff}
 .club-offer p{margin:0 0 10px}
 .club-offer .muted{font-size:14px}
+
+.promo-field{display:flex;flex-direction:column;gap:4px;font-size:.9rem;width:100%}
+.promo-input{min-height:44px;padding:0 12px;border:1px solid #e8d9d0;border-radius:8px;font:inherit;text-transform:uppercase;background:#fff}
+.cart-foot{flex-wrap:wrap}

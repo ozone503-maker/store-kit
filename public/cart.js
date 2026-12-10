@@ -9,6 +9,12 @@ function brandFromHost() {
 const BRAND = params.get('brand') || brandFromHost();
 const brandQ = BRAND ? '?brand=' + BRAND : '';
 const CART_KEY = 'store-cart-' + (BRAND || 'default');
+const CODE_KEY = CART_KEY + '-code';
+// A link like /store?code=FRIENDS%2BFOUNDERS fills in the promo code ('+' arrives as a space; the server ignores spaces).
+if (params.get('code')) { try { localStorage.setItem(CODE_KEY, params.get('code').trim()); } catch {} }
+function getCode() { try { return localStorage.getItem(CODE_KEY) || ''; } catch { return ''; } }
+function setCode(v) { try { v ? localStorage.setItem(CODE_KEY, v) : localStorage.removeItem(CODE_KEY); } catch {} }
+const codeField = id => `<label class="promo-field" for="${id}">Promo code <input id="${id}" class="promo-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Optional"></label>`;
 let catalog = null;
 if (!BRAND) document.body.classList.add('fp');
 else document.querySelectorAll('.fp-social').forEach(el => el.remove());
@@ -72,6 +78,7 @@ function ensureDrawer() {
       <div id="cart-lines"></div>
       <div id="cart-suggest"></div>
       <div class="cart-foot">
+        ${codeField('cart-code')}
         <div id="cart-sub">Subtotal $0.00</div>
         <button id="cart-checkout" type="button">Checkout</button>
         <a href="${BASE}/cart${brandQ}">View cart</a>
@@ -87,6 +94,15 @@ function ensureDrawer() {
     document.getElementById('cart-drawer').hidden = true;
   });
   document.getElementById('cart-checkout').addEventListener('click', checkout);
+  const pageFoot = document.querySelector('#cart-page-sub')?.parentElement;
+  if (pageFoot && !document.getElementById('cart-page-code')) pageFoot.insertAdjacentHTML('afterbegin', codeField('cart-page-code'));
+  document.querySelectorAll('.promo-input').forEach(el => {
+    el.value = getCode();
+    el.addEventListener('input', () => {
+      setCode(el.value.trim());
+      document.querySelectorAll('.promo-input').forEach(o => { if (o !== el) o.value = el.value; });
+    });
+  });
 }
 
 function render() {
@@ -171,6 +187,7 @@ async function checkout() {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       items: cart,
+      ...(getCode() ? { promo_code: getCode() } : {}),
       success_url: location.origin + BASE + '/confirmation' + brandQ + (brandQ ? '&' : '?') + 'session_id={CHECKOUT_SESSION_ID}',
       cancel_url: location.origin + BASE + '/cart' + brandQ,
     }),

@@ -29,6 +29,18 @@ export function redirectUrls(config, brand, hint) {
   };
 }
 
+// Promo codes live in the brand config (checkout.codes), keyed by the normalized code: upper case,
+// letters and digits only. So FRIENDS+FOUNDERS, friends founders ('+' becomes a space in URLs) and
+// FRIENDS-FOUNDERS (Stripe codes cannot contain '+') all match FRIENDSFOUNDERS.
+export const normalizeCode = s => String(s ?? '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+export function findPromo(config, input) {
+  const key = normalizeCode(input);
+  if (!key) return null;
+  const entry = config.checkout?.codes?.[key];
+  return entry?.promotion_code ? { key, ...entry } : null;
+}
+const hasCodes = config => !!(config.checkout?.promo_codes && Object.keys(config.checkout?.codes || {}).length);
+
 export function validateItems(body, catalog, maxQty) {
   const items = body && Array.isArray(body.items) ? body.items : null;
   if (!items || !items.length) return { error: 'Cart is empty' };
@@ -76,14 +88,20 @@ export async function POST(request, { fetchImpl = fetch } = {}) {
   const check = validateItems(body, catalog, config.cart?.max_qty_per_item || DEFAULT_MAX_QTY);
   if (check.error) return json({ error: check.error }, 400);
 
-  const result = await createStripeSession({ lines: check.lines, config, brand, hint: body.success_url, stripeKey, fetchImpl });
+  let promo = null;
+  if (typeof body.promo_code === 'string' && normalizeCode(body.promo_code)) {
+    promo = findPromo(config, body.promo_code);
+    if (!promo) return json({ error: "That promo code isn't valid" }, 400);
+  }
+
+  const result = await createStripeSession({ lines: check.lines, config, brand, hint: body.success_url, promo, stripeKey, fetchImpl });
   if (result.error) return json({ error: result.error }, result.status);
   return json({ url: result.url, id: result.id });
 }
 
 // Builds and creates the Stripe Checkout session. Shared by the cart (POST /api/checkout)
 // and the direct-buy link (GET /buy/<sku>) so both charge, ship and label lines identically.
-export async function createStripeSession({ lines, config, brand, hint, stripeKey, fetchImpl = fetch }) {
+export async function createStripeSession({ lines, config, brand, hint, promo = null, stripeKey, fetchImpl = fetch }) {
   const urls = redirectUrls(config, brand, hint);
   const params = new URLSearchParams();
   const subscription = isSubscriptionCart(lines);
@@ -139,6 +157,17 @@ export async function createStripeSession({ lines, config, brand, hint, stripeKe
     // Copied onto the subscription and every renewal invoice so renewals can be booked as orders.
     params.set('subscription_data[metadata][brand]', brand || '');
     params.set('subscription_data[metadata][skus]', lines.map(l => `${l.variant.sku}:${l.quantity}`).join(','));
+  }
+
+  // A site-applied code (cart field or ?code= on a buy link) goes on as a Stripe discount. Otherwise, when the
+  // brand has codes, Stripe's own "Add promotion code" box is shown. Stripe allows only one of the two.
+  // Discounts never touch shipping. A $0 cart (free sample) skips the code: nothing to discount.
+  const discountable = lines.reduce((n, l) => n + (l.variant.price_cents || 0) * l.quantity, 0);
+  if (promo && discountable > 0) {
+    params.set('discounts[0][promotion_code]', promo.promotion_code);
+    params.set('metadata[promo_code]', promo.label || promo.key);
+  } else if (hasCodes(config)) {
+    params.set('allow_promotion_codes', 'true');
   }
 
   if (shippingCents) {

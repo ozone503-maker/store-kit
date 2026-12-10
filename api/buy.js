@@ -1,6 +1,6 @@
 import { loadStore } from '../lib/store.js';
 import { rateLimit } from '../lib/rate.js';
-import { createStripeSession, validateItems } from './checkout.js';
+import { createStripeSession, validateItems, findPromo } from './checkout.js';
 
 // Direct buy: GET /buy/<sku> creates a Stripe Checkout session for one unit of an
 // available SKU and 303-redirects to Stripe. Anything that cannot be bought (unknown,
@@ -50,8 +50,10 @@ export async function GET(request, { fetchImpl = fetch } = {}) {
   const stripeKey = process.env.STRIPE_SECRET_KEY;
   if (!stripeKey) return redirect(productPage);
 
+  // ?code=FRIENDS%2BFOUNDERS pre-applies a store code; an unknown code is ignored (Stripe's code box still shows).
+  const promo = findPromo(config, url.searchParams.get('code'));
   const result = await createStripeSession({
-    lines: check.lines, config, brand,
+    lines: check.lines, config, brand, promo,
     hint: `${origin}${base}/confirmation`,
     stripeKey, fetchImpl,
   });
