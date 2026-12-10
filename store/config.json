@@ -9,9 +9,20 @@
     "muted": "#6d5a5e",
     "line": "#e8d9d0"
   },
-  "allowed_origins": ["https://brobots.space", "https://fruitypuppy.com", "https://www.fruitypuppy.com"],
+  "allowed_origins": ["https://www.fruitypuppy.com", "https://fruitypuppy.com", "https://brobots.space"],
   "cart": { "max_qty_per_item": 20, "suggestions": 3 },
-  "checkout": { "automatic_tax": false, "promo_codes": true },
+  "checkout": {
+    "automatic_tax": false,
+    "promo_codes": true,
+    "codes": {
+      "FRIENDSFOUNDERS": {
+        "label": "FRIENDS+FOUNDERS",
+        "description": "50% off for existing customers and wholesale buyers",
+        "promotion_code": "promo_1Ul3NtFbLd9Fo05XC3mUpU3Z",
+        "stripe_code": "FRIENDS-FOUNDERS"
+      }
+    }
+  },
   "inventory": { "low_stock_threshold": 5 },
   "shipping": {
     "countries": ["US"],
