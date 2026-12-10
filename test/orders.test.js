@@ -203,7 +203,8 @@ test('signature helper', () => {
 });
 test('catalog unchanged shape', async () => {
   const d = await (await catalog(new Request('https://x/api/catalog'))).json();
-  assert.equal(d.products.filter(p => p.collection !== 'Logo').length, 14);
+  assert.equal(d.products.filter(p => p.collection !== 'Logo' && p.collection !== 'Goods').length, 14);
+  assert.equal(d.products.filter(p => p.collection === 'Goods').length, 9);
   assert.ok(d.products.every(p => p.variants.every(v => 'sku' in v && 'price_cents' in v)));
 });
 
@@ -218,7 +219,16 @@ test('coming-soon skincare and unlinked standard merch are rejected server-side;
     assert.equal(r.status, 200, sku);
   }
   const d = await (await catalog(new Request('https://x/api/catalog'))).json();
-  const avail = Object.fromEntries(d.products.filter(p => p.collection !== 'Logo').map(p => [p.id, p.variants.some(v => v.available)]));
+  const avail = Object.fromEntries(d.products.filter(p => p.collection !== 'Logo' && p.collection !== 'Goods').map(p => [p.id, p.variants.some(v => v.available)]));
   assert.deepEqual(Object.entries(avail).filter(([, a]) => !a).map(([id]) => id).sort(), ['desert-squirt', 'fp-beach', 'fp-blanket', 'fp-kilauea', 'fp-long-sleeve', 'fp-mauna-kea', 'fp-tee', 'fpx', 'lava-guava', 'moon-tea']);
-  assert.deepEqual(d.products.filter(p => p.coming_soon).map(p => p.id).sort(), ['desert-squirt', 'fp-beach', 'fp-blanket', 'fp-kilauea', 'fp-long-sleeve', 'fp-mauna-kea', 'fp-tee', 'fpx', 'lava-guava', 'moon-tea']);
+  assert.deepEqual(d.products.filter(p => p.coming_soon && p.collection !== 'Goods').map(p => p.id).sort(), ['desert-squirt', 'fp-beach', 'fp-blanket', 'fp-kilauea', 'fp-long-sleeve', 'fp-mauna-kea', 'fp-tee', 'fpx', 'lava-guava', 'moon-tea']);
+  // Goods (magnets, caps, totes...) are listed Coming soon until Printify products exist: none can be bought yet.
+  const goods = d.products.filter(p => p.collection === 'Goods');
+  assert.equal(goods.length, 9);
+  for (const p of goods) {
+    assert.ok(p.coming_soon && p.variants.every(v => !v.available), p.id);
+    const cap = [];
+    const r = await checkout(post('https://x/api/checkout', { items: [{ sku: p.variants[0].sku, quantity: 1 }] }), { fetchImpl: stripeMock(cap) });
+    assert.equal(r.status, 400, p.id); assert.equal(cap.length, 0);
+  }
 });

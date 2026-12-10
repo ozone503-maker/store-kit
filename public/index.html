@@ -91,6 +91,24 @@ function logoCard(p) {
     ${live ? `<a class="buy logo-buy" href="${href(p)}">Pick size and color</a>` : ''}</li>`;
 }
 
+function goodsCard(p) {
+  const vs = buyable(p);
+  const v = vs[0] || p.variants[0];
+  const action = !vs.length ? '<button class="buy" type="button" disabled>Coming soon</button>'
+    : vs.length > 1 ? `<a class="buy" href="${href(p)}">Pick a size</a>`
+    : `<button class="buy" type="button" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
+  return `<li class="goods-item"><a href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)} with Ipo" loading="lazy" width="540" height="540"><span class="goods-name">${esc(p.title)}</span></a>
+    <span class="goods-price">${money(v.price_cents)}</span>${action}</li>`;
+}
+
+function goodsSection(items) {
+  return `<section class="goods" aria-labelledby="goods-h">
+    <h2 id="goods-h">Keep it cold goods</h2>
+    <p class="goods-sub">Magnets, caps, totes and more for the fridge crowd. Printed to order and shipped from the US.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
+    <ul class="goods-grid">${items.map(goodsCard).join('')}</ul>
+  </section>`;
+}
+
 function logoSection(items) {
   const groups = [...new Set(items.map(p => p.logo))];
   return `<section class="logos" aria-labelledby="logos-h">
@@ -103,7 +121,8 @@ function logoSection(items) {
 function fruityPuppy(data, shop) {
   document.body.classList.add('fp');
   const merch = data.products.filter(p => p.collection === 'Standard' && p.images.length);
-  const skin = data.products.filter(p => p.collection !== 'Standard' && p.collection !== 'Logo');
+  const skin = data.products.filter(p => p.collection !== 'Standard' && p.collection !== 'Logo' && p.collection !== 'Goods');
+  const goods = data.products.filter(p => p.collection === 'Goods' && p.images.length);
   const logoDrafts = data.products.filter(p => p.collection === 'Logo' && p.images.length);
   const inStock = skin.filter(p => buyable(p).length);
   const out = skin.filter(p => !buyable(p).length);
@@ -122,6 +141,7 @@ function fruityPuppy(data, shop) {
     <h2 id="rack-h">The rack</h2>
     <div class="rack-grid">${merch.map(merchCard).join('')}</div>
   </section>
+  ${goods.length ? goodsSection(goods) : ''}
   ${logoDrafts.length ? logoSection(logoDrafts) : ''}
   ${out.length ? `<section class="fridge" aria-labelledby="fridge-h">
     <h2 id="fridge-h">More from the fridge</h2>

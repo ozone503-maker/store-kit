@@ -6039,6 +6039,355 @@
           "active": false
         }
       ]
+    },
+    {
+      "id": "keep-it-cold-magnet",
+      "title": "Keep It Cold Magnet",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 4 x 4 in fridge magnet: \"Keep it cold.\" with the Fruity Puppy Original label. Made for the fridge door your jar lives behind. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/keep-it-cold-magnet.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/magnet-keep-it-cold-4x4.png",
+      "printify_plan": {
+        "blueprint": 428,
+        "type": "magnet",
+        "size": "4x4"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-MAGNET",
+          "title": "Default",
+          "price_cents": 1200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "freshness-sticker",
+      "title": "Freshness Is a Spectrum Sticker",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 3 x 3 in kiss-cut sticker: \"Freshness is a spectrum.\" with a real papaya harvest photo from our farm. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/freshness-sticker.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/sticker-freshness-3x3.png",
+      "printify_plan": {
+        "blueprint": 400,
+        "type": "kiss-cut sticker",
+        "size": "3x3"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-STICKER",
+          "title": "Default",
+          "price_cents": 600,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "skin-eats-tote",
+      "title": "Skin Eats Tote",
+      "brand": "Fruity Puppy",
+      "type": "Bag",
+      "collection": "Goods",
+      "description": "A natural cotton canvas tote: \"Skin eats. Feed it well.\" with the Fruity Puppy Original label. Big enough for a farmers market run. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/skin-eats-tote.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/tote-skin-eats-12x12.png",
+      "printify_plan": {
+        "type": "canvas tote",
+        "color": "Natural"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-TOTE",
+          "title": "Default",
+          "price_cents": 2800,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "no-zombie-creams-cap",
+      "title": "No Zombie Creams Cap",
+      "brand": "Fruity Puppy",
+      "type": "Hat",
+      "collection": "Goods",
+      "description": "A white dad cap with \"NO ZOMBIE CREAMS.\" embroidered on the front, the way Ipo wears it. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/no-zombie-creams-cap.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/cap-no-zombie-creams-4x2.25.png",
+      "printify_plan": {
+        "type": "dad hat embroidered",
+        "color": "White",
+        "note": "embroidery: ink-plum + pink thread"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-ZOMBIECAP",
+          "title": "Default",
+          "price_cents": 3400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "keep-it-cold-cooler-bag",
+      "title": "Keep It Cold Cooler Bag",
+      "brand": "Fruity Puppy",
+      "type": "Bag",
+      "collection": "Goods",
+      "description": "An insulated lunch bag printed all over: \"Keep it cold.\" with real fruit photos from our farm. For the commute, the beach, or carrying your jar home cold. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/keep-it-cold-cooler-bag.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/lunch-bag-keep-it-cold-aop-10x10.png",
+      "printify_plan": {
+        "type": "insulated lunch bag",
+        "note": "all-over print"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-COOLER",
+          "title": "Default",
+          "price_cents": 5200,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "keep-it-cold-tumbler",
+      "title": "Keep It Cold Tumbler",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "A 20 oz insulated tumbler: \"Keep it cold.\" with the Fruity Puppy Original label on both sides. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/keep-it-cold-tumbler.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/tumbler-keep-it-cold-wrap-9.3x8.2.png",
+      "printify_plan": {
+        "type": "20oz tumbler",
+        "note": "wrap print, two motifs"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-TUMBLER",
+          "title": "Default",
+          "price_cents": 3800,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fridge-club-tee",
+      "title": "Fridge Club Tee",
+      "brand": "Fruity Puppy",
+      "type": "Apparel",
+      "collection": "Goods",
+      "description": "A white unisex jersey tee with FRIDGE CLUB on the chest. For people who keep their skin cream in the fridge. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/fridge-club-tee.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/tee-fridge-club-10x8.png",
+      "printify_plan": {
+        "blueprint": 6,
+        "type": "Bella+Canvas 3001",
+        "color": "White"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-FCTEE-S",
+          "title": "S",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "GOODS-FCTEE-M",
+          "title": "M",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "GOODS-FCTEE-L",
+          "title": "L",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "GOODS-FCTEE-XL",
+          "title": "XL",
+          "price_cents": 2800,
+          "active": false
+        },
+        {
+          "sku": "GOODS-FCTEE-2XL",
+          "title": "2XL",
+          "price_cents": 2800,
+          "active": false
+        }
+      ],
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Sizes",
+        "note": "Unisex sizing from the garment maker.",
+        "headers": [
+          "Size"
+        ],
+        "rows": [
+          [
+            "S"
+          ],
+          [
+            "M"
+          ],
+          [
+            "L"
+          ],
+          [
+            "XL"
+          ],
+          [
+            "2XL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jar-label-poster",
+      "title": "Jar Label Poster",
+      "brand": "Fruity Puppy",
+      "type": "Home",
+      "collection": "Goods",
+      "description": "An 11 x 14 in matte poster of all six Fruity Puppy jar labels. Frame not included. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/jar-label-poster.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/poster-jar-labels-11x14.png",
+      "printify_plan": {
+        "type": "matte vertical poster",
+        "size": "11x14"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-POSTER",
+          "title": "Default",
+          "price_cents": 2400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
+    },
+    {
+      "id": "fruity-puppy-dad-cap",
+      "title": "Fruity Puppy Dad Cap",
+      "brand": "Fruity Puppy",
+      "type": "Hat",
+      "collection": "Goods",
+      "description": "The cap Ipo wears: a white dad cap with FRUITY PUPPY embroidered on the front. Printed to order by Printify and shipped from the US.",
+      "images": [
+        "img/goods/fruity-puppy-dad-cap.webp"
+      ],
+      "tags": [
+        "merch",
+        "goods"
+      ],
+      "pairs": [
+        "fruity-puppy-original"
+      ],
+      "fulfiller": "printify",
+      "print_file": "print/goods/dadcap-fruity-puppy-4x1.75.png",
+      "printify_plan": {
+        "type": "dad hat embroidered",
+        "color": "White"
+      },
+      "variants": [
+        {
+          "sku": "GOODS-FPCAP",
+          "title": "Default",
+          "price_cents": 3400,
+          "active": false
+        }
+      ],
+      "coming_soon": true
     }
   ]
 }

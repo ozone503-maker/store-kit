@@ -23,6 +23,6 @@ createServer(async (req, res) => {
   let file = normalize(join(root, path));
   if (!file.startsWith(root)) { res.writeHead(403).end(); return; }
   if (path.endsWith('/')) file = join(file, 'index.html');
-  try { res.writeHead(200, { 'Content-Type': types[extname(file)] || 'application/octet-stream' }).end(await readFile(file)); }
-  catch { try { res.writeHead(200, { 'Content-Type': 'text/html' }).end(await readFile(join(file, 'index.html'))); } catch { res.writeHead(404).end('Not found'); } }
+  try { const buf = await readFile(file); res.writeHead(200, { 'Content-Type': types[extname(file)] || 'application/octet-stream' }).end(buf); }
+  catch { try { const buf = await readFile(join(file, 'index.html')); res.writeHead(200, { 'Content-Type': 'text/html' }).end(buf); } catch { res.writeHead(404).end('Not found'); } }
 }).listen(process.env.PORT || 3000, () => console.log('http://localhost:' + (process.env.PORT || 3000) + '/store/'));

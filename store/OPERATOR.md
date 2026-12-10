@@ -152,3 +152,31 @@ Discounts never apply to shipping, and a $0 cart (free sample) skips the code.
   (`promo_1Ul3NtFbLd9Fo05XC3mUpU3Z`). Stripe codes cannot contain `+`, so in Stripe's own box the code is
   `FRIENDS-FOUNDERS`; on the site, FRIENDS+FOUNDERS, FRIENDS FOUNDERS and FRIENDS-FOUNDERS all work.
   Share-ready link: `https://www.fruitypuppy.com/store/buy/FP-2OZ?code=FRIENDS%2BFOUNDERS`.
+
+## Goods (magnets, caps, totes, cooler bag, tumbler, Fridge Club tee, poster)
+
+Collection `"Goods"` gets its own home section ("Keep it cold goods"), separate from the jars and the label collection.
+Listed Dec 10, 2026 as **Coming soon**: no Printify products exist for them yet, so every variant is `active:false`.
+Each listing carries `print_file` (300 dpi design, served at `/store/<print_file>`) and `printify_plan` (what to pick in Printify).
+Listing images (`public/img/goods/*.webp`) are Ipo art next to a clean product rendering; the caps show Ipo wearing the cap.
+
+To make one buyable (needs PRINTIFY_TOKEN + PRINTIFY_SHOP_ID; dry run first, check the base cost is at most half the price so FRIENDS+FOUNDERS still covers it):
+
+    node tools/merch-factory.js --image https://www.fruitypuppy.com/store/print/goods/magnet-keep-it-cold-4x4.png --title "Keep It Cold Magnet" --blueprint 428 --price 1200 --dry-run
+
+Drop `--dry-run` to create it. The title slugs to the catalog id, so the factory updates the existing listing's variants
+(it keeps our image). Then remove `"coming_soon": true` from that product, `npm run check && npm test`, commit, push.
+
+| id | title | price | print file | Printify pick |
+|---|---|---|---|---|
+| keep-it-cold-magnet | Keep It Cold Magnet | $12 | magnet-keep-it-cold-4x4.png | Magnets (bp 428), 4x4 |
+| freshness-sticker | Freshness Is a Spectrum Sticker | $6 | sticker-freshness-3x3.png | Kiss-Cut Stickers (bp 400), 3x3, white |
+| skin-eats-tote | Skin Eats Tote | $28 | tote-skin-eats-12x12.png | canvas tote, Natural |
+| no-zombie-creams-cap | No Zombie Creams Cap | $34 | cap-no-zombie-creams-4x2.25.png | embroidered dad hat, White (ink + pink thread) |
+| keep-it-cold-cooler-bag | Keep It Cold Cooler Bag | $52 | lunch-bag-keep-it-cold-aop-10x10.png | insulated lunch bag, all-over print |
+| keep-it-cold-tumbler | Keep It Cold Tumbler | $38 | tumbler-keep-it-cold-wrap-9.3x8.2.png | 20 oz tumbler, wrap |
+| fridge-club-tee | Fridge Club Tee | $28 | tee-fridge-club-10x8.png | Bella+Canvas 3001, White, S-2XL |
+| jar-label-poster | Jar Label Poster | $24 | poster-jar-labels-11x14.png | matte vertical poster, 11x14 |
+| fruity-puppy-dad-cap | Fruity Puppy Dad Cap | $34 | dadcap-fruity-puppy-4x1.75.png | embroidered dad hat, White (red-pink thread) |
+
+Merch ships free (the store charges no shipping on it), so Printify's shipping comes out of the margin. Stickers and magnets lose money at 50% off once shipping is counted.
