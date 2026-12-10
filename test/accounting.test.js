@@ -68,7 +68,7 @@ test('ledger: sequential order numbers, totals, phone, fee and net; nothing emai
   assert.equal(a.amount_subtotal_cents, 5999); assert.equal(a.amount_tax_cents, 0); assert.equal(a.amount_discount_cents, 0); assert.equal(a.amount_shipping_cents, 0);
   assert.equal(a.stripe_fee_cents, 230); assert.equal(a.net_cents, 5769); assert.equal(a.charge_id, 'ch_1');
   assert.equal(a.phone, '+18085550100'); assert.equal(a.shipping.name, 'Ana Maria Kai');
-  assert.equal(a.items[0].note, 'Preorder, ships Dec 1'); assert.equal(a.items[0].threepl, true); assert.equal(a.items[0].threepl_note, 'Ship with Dec 1 batch');
+  assert.equal(a.items[0].note, 'Made fresh to order and shipped from our Scottsdale lab'); assert.equal(a.items[0].threepl, true); assert.equal(a.items[0].threepl_note, 'Made fresh to order and shipped from our Scottsdale lab');
   assert.equal(a.fulfillment, 'queued');
   assert.equal(a.confirmation_email.status, 'pending'); assert.equal(a.threepl_email.status, 'pending');
   assert.equal(mb.sent.length, 0);
@@ -112,7 +112,7 @@ test('3PL email: warehouse lines only, full ship-to, preorder note, signed link;
   assert.equal(tpl.headers['Idempotency-Key'], `order-3pl/${SID}`);
   assert.equal(thanks.json.reply_to, 'fruitypuppyskincream@gmail.com');
   const t = tpl.json.text;
-  for (const s of ['FP-1001', 'FP-2OZ | Fruity Puppy Original - 2 oz | 1 | Ship with Dec 1 batch', 'Ana Maria Kai', '1 Palm St', 'Apt 2', 'Hilo, HI 96720', 'Phone: +18085550100', 'Email: ana@example.com', 'Arizona time', `/store/ship/${SID}?t=${shipToken(SID, 'ship-local-secret')}`]) assert.ok(t.includes(s), s);
+  for (const s of ['FP-1001', 'FP-2OZ | Fruity Puppy Original - 2 oz | 1 | Made fresh to order and shipped from our Scottsdale lab', 'Ana Maria Kai', '1 Palm St', 'Apt 2', 'Hilo, HI 96720', 'Phone: +18085550100', 'Email: ana@example.com', 'Arizona time', `/store/ship/${SID}?t=${shipToken(SID, 'ship-local-secret')}`]) assert.ok(t.includes(s), s);
   assert.ok(!t.includes('FPO-TEE')); // Printify lines never go to the 3PL
   assert.equal(o.threepl_email.status, 'sent'); assert.equal(o.confirmation_email.status, 'sent');
   await webhook(signed(evt('m2', 'checkout.session.async_payment_succeeded', session(SID))), { store, fetchImpl: stripe([LINES.jar, LINES.tee]), emailFetch: mb.f, emailCfg: ON });

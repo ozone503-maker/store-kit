@@ -127,7 +127,7 @@ for (const newApi of [false, true]) {
     assert.equal(first.payment, 'paid'); assert.equal(first.fulfillment, 'queued');
     assert.equal(first.payment_intent, 'pi_first'); assert.equal(first.stripe_fee_cents, 175);
     assert.equal(first.items[0].sku, 'FP-CLUB-MONTHLY'); assert.equal(first.items[0].threepl, true);
-    assert.match(first.items[0].threepl_note, /FP-2OZ.*Dec 1/);
+    assert.match(first.items[0].threepl_note, /FP-2OZ.*Made fresh to order and shipped from our Scottsdale lab/);
     assert.equal(first.threepl_email.status, 'pending');
     assert.match(first.notes, /Fridge Club signup \(sub_club1\)/);
 

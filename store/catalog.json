@@ -28,8 +28,8 @@
           "active": true
         }
       ],
-      "checkout_note": "Preorder, ships Dec 1",
-      "threepl_note": "Ship with Dec 1 batch",
+      "checkout_note": "Made fresh to order and shipped from our Scottsdale lab",
+      "threepl_note": "Made fresh to order and shipped from our Scottsdale lab",
       "card_line": "45% real fresh Hawaiian tropical fruit, 2 oz",
       "button_label": "Add to cart, $59.99",
       "stripe_product_id": "fp_botanical_original"
@@ -67,8 +67,8 @@
           "active": true
         }
       ],
-      "checkout_note": "Monthly subscription. One 2 oz jar of Fruity Puppy Original each month. First jar ships with the Dec 1 batch. Cancel anytime: email orders@fruitypuppy.com",
-      "threepl_note": "Fridge Club signup: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz) with the Dec 1 batch",
+      "checkout_note": "Monthly subscription. One 2 oz jar of Fruity Puppy Original each month. Made fresh to order and shipped from our Scottsdale lab. Cancel anytime: email orders@fruitypuppy.com",
+      "threepl_note": "Fridge Club signup: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz). Made fresh to order and shipped from our Scottsdale lab",
       "renewal_threepl_note": "Fridge Club monthly renewal: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz)",
       "card_line": "A fresh jar every month, $10 less",
       "stripe_product_id": "fp_botanical_fridge_club"
