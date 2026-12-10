@@ -156,7 +156,7 @@ Discounts never apply to shipping, and a $0 cart (free sample) skips the code.
 ## Goods (magnets, caps, totes, cooler bag, tumbler, Fridge Club tee, poster)
 
 Collection `"Goods"` gets its own home section ("Keep it cold goods"), separate from the jars and the label collection.
-Listed Dec 10, 2026 as **Coming soon**: no Printify products exist for them yet, so every variant is `active:false`.
+Listed Dec 10, 2026 as **Coming soon**. Status (Dec 10, 2026): see "Goods live status" below.
 Each listing carries `print_file` (300 dpi design, served at `/store/<print_file>`) and `printify_plan` (what to pick in Printify).
 Listing images (`public/img/goods/*.webp`) are Ipo art next to a clean product rendering; the caps show Ipo wearing the cap.
 
@@ -219,3 +219,17 @@ Shoes:
 
 Shoes ship free too, so with Printify shipping ($6-17 a pair) they lose money at 50% off. Consider leaving shoes out of
 FRIENDS+FOUNDERS or raising shoe prices before they go live.
+
+## Goods live status (Dec 10, 2026)
+
+Printify products were created in the Fruity-Puppy shop (API shop, no sales channel, nothing published, no orders).
+Each listing's `printify_plan` now has the real `base_cost_usd`, `us_shipping_first_item_usd` and `printify_product_ids`;
+live variants carry `printify_product_id` / `printify_variant_id`. Magnet went to $16 and the batch-1 sticker to $12 (Jessie).
+
+- Live (base cost at most half the price): magnet, freshness sticker, tote, Fridge Club tee (Bella+Canvas 3001, bp 12, not bp 6),
+  jar label poster, cooler bag (bp 1042 insulated polyester lunch bag, all-over print; bp 760 cost $38.10), and all 13 batch-2 goods.
+  Socks are one size in Printify, so the listing has one `One size` variant (`GOODS2-SOCKS`).
+- Held as Coming soon (base cost over half the price, prices unchanged): both dad caps (bp 1447 embroidered, $21.36 vs $17),
+  tumbler (bp 353 $24.97, bp 1927 $21.79, vs $19).
+- Shoes: Printify products exist (design on every print area) but stay Coming soon until Jessie decides how they work with
+  FRIENDS+FOUNDERS. Sneaker Men's 8 and 9 have no exact Printify size (8.5 and 9.5 exist) and are unmapped.

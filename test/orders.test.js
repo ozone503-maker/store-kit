@@ -10,6 +10,7 @@ import { POST as printifyHook } from '../api/printify-webhook.js';
 import { GET as catalog } from '../api/catalog.js';
 import { memoryStore, upstashStore } from '../lib/order-store.js';
 import { verifyStripeSignature } from '../lib/stripe.js';
+import { loadStore } from '../lib/store.js';
 
 const WH = 'whsec_test_local_only';
 const SID = 'cs_test_a1B2c3D4e5F6g7H8i9J0';
@@ -223,13 +224,18 @@ test('coming-soon skincare and unlinked standard merch are rejected server-side;
   const avail = Object.fromEntries(d.products.filter(p => p.collection !== 'Logo' && p.collection !== 'Goods' && p.collection !== 'Shoes').map(p => [p.id, p.variants.some(v => v.available)]));
   assert.deepEqual(Object.entries(avail).filter(([, a]) => !a).map(([id]) => id).sort(), ['desert-squirt', 'fp-beach', 'fp-blanket', 'fp-kilauea', 'fp-long-sleeve', 'fp-mauna-kea', 'fp-tee', 'fpx', 'lava-guava', 'moon-tea']);
   assert.deepEqual(d.products.filter(p => p.coming_soon && p.collection !== 'Goods' && p.collection !== 'Shoes').map(p => p.id).sort(), ['desert-squirt', 'fp-beach', 'fp-blanket', 'fp-kilauea', 'fp-long-sleeve', 'fp-mauna-kea', 'fp-tee', 'fpx', 'lava-guava', 'moon-tea']);
-  // Goods (magnets, caps, totes...) are listed Coming soon until Printify products exist: none can be bought yet.
+  // Goods with a Printify product (base cost at most half the price) are live; the rest of Goods and all Shoes stay Coming soon.
   const goods = d.products.filter(p => p.collection === 'Goods' || p.collection === 'Shoes');
   assert.equal(goods.length, 26);
+  const held = ['fridge-club-high-tops', 'fruit-night-low-tops', 'fruit-stand-slides', 'fruity-puppy-dad-cap', 'keep-it-cold-flip-flops', 'keep-it-cold-tumbler', 'no-zombie-creams-cap'];
+  assert.deepEqual(goods.filter(p => p.coming_soon).map(p => p.id).sort(), held);
+  const { catalog: raw } = loadStore();
   for (const p of goods) {
-    assert.ok(p.coming_soon && p.variants.every(v => !v.available), p.id);
+    const soon = held.includes(p.id);
+    assert.ok(soon ? p.variants.every(v => !v.available) : p.variants.every(v => v.available), p.id);
+    if (!soon) for (const v of raw.products.find(x => x.id === p.id).variants) assert.ok(v.printify_product_id && v.printify_variant_id, v.sku);
     const cap = [];
     const r = await checkout(post('https://x/api/checkout', { items: [{ sku: p.variants[0].sku, quantity: 1 }] }), { fetchImpl: stripeMock(cap) });
-    assert.equal(r.status, 400, p.id); assert.equal(cap.length, 0);
+    assert.equal(r.status, soon ? 400 : 200, p.id); assert.equal(cap.length, soon ? 0 : 1, p.id);
   }
 });

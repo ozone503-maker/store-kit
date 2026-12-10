@@ -6069,17 +6069,25 @@
       "printify_plan": {
         "blueprint": 428,
         "type": "magnet",
-        "size": "4x4"
+        "size": "4x4",
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "3.25",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "4.49",
+        "printify_product_ids": [
+          "6b1abfe46c35dba46e065350"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-MAGNET",
           "title": "Default",
-          "price_cents": 1200,
-          "active": false
+          "price_cents": 1600,
+          "printify_product_id": "6b1abfe46c35dba46e065350",
+          "printify_variant_id": 62035
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "freshness-sticker",
@@ -6103,17 +6111,25 @@
       "printify_plan": {
         "blueprint": 400,
         "type": "kiss-cut sticker",
-        "size": "3x3"
+        "size": "3x3",
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "1.58",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "4.29",
+        "printify_product_ids": [
+          "6b1abfedd0a3a6c351054037"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-STICKER",
           "title": "Default",
-          "price_cents": 600,
-          "active": false
+          "price_cents": 1200,
+          "printify_product_id": "6b1abfedd0a3a6c351054037",
+          "printify_variant_id": 45750
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "skin-eats-tote",
@@ -6136,17 +6152,26 @@
       "print_file": "print/goods/tote-skin-eats-12x12.png",
       "printify_plan": {
         "type": "canvas tote",
-        "color": "Natural"
+        "color": "Natural",
+        "blueprint": 1313,
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "9.67",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "4.19",
+        "printify_product_ids": [
+          "6b1abff2a0877283a80dfbb5"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-TOTE",
           "title": "Default",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1abff2a0877283a80dfbb5",
+          "printify_variant_id": 101409
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "no-zombie-creams-cap",
@@ -6170,7 +6195,18 @@
       "printify_plan": {
         "type": "dad hat embroidered",
         "color": "White",
-        "note": "embroidery: ink-plum + pink thread"
+        "note": "embroidery: ink-plum + pink thread",
+        "blueprint": 1447,
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "21.36 / 21.36",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "4.69",
+        "printify_product_ids": [
+          "6b1abff5a0877283a80dfbb7",
+          "6b1ac07bd0a3a6c35105436a"
+        ],
+        "held": "base cost is more than half the price; kept Coming soon"
       },
       "variants": [
         {
@@ -6202,18 +6238,27 @@
       "fulfiller": "printify",
       "print_file": "print/goods/lunch-bag-keep-it-cold-aop-10x10.png",
       "printify_plan": {
-        "type": "insulated lunch bag",
-        "note": "all-over print"
+        "type": "insulated polyester lunch bag, all-over print",
+        "note": "all-over print",
+        "blueprint": 1042,
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "24.60",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "6.79",
+        "printify_product_ids": [
+          "6b1ac07fdf244e8775054c80"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-COOLER",
           "title": "Default",
           "price_cents": 5200,
-          "active": false
+          "printify_product_id": "6b1ac07fdf244e8775054c80",
+          "printify_variant_id": 80176
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "keep-it-cold-tumbler",
@@ -6236,7 +6281,18 @@
       "print_file": "print/goods/tumbler-keep-it-cold-wrap-9.3x8.2.png",
       "printify_plan": {
         "type": "20oz tumbler",
-        "note": "wrap print, two motifs"
+        "note": "wrap print, two motifs",
+        "blueprint": 353,
+        "provider_id": 1,
+        "provider": "SPOKE Custom Products",
+        "base_cost_usd": "24.97 / 21.79",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "6.19",
+        "printify_product_ids": [
+          "6b1abffcff4ae7fa7d0133f8",
+          "6b1ac07dc13b2d7a5409255e"
+        ],
+        "held": "base cost is more than half the price; kept Coming soon"
       },
       "variants": [
         {
@@ -6268,43 +6324,55 @@
       "fulfiller": "printify",
       "print_file": "print/goods/tee-fridge-club-10x8.png",
       "printify_plan": {
-        "blueprint": 6,
-        "type": "Bella+Canvas 3001",
-        "color": "White"
+        "blueprint": 12,
+        "type": "Bella+Canvas 3001 unisex jersey tee",
+        "color": "White",
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "11.29/13.85",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "3.99",
+        "printify_product_ids": [
+          "6b1ac0009b819e4fe20cb8ff"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-FCTEE-S",
           "title": "S",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
+          "printify_variant_id": 18540
         },
         {
           "sku": "GOODS-FCTEE-M",
           "title": "M",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
+          "printify_variant_id": 18541
         },
         {
           "sku": "GOODS-FCTEE-L",
           "title": "L",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
+          "printify_variant_id": 18542
         },
         {
           "sku": "GOODS-FCTEE-XL",
           "title": "XL",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
+          "printify_variant_id": 18543
         },
         {
           "sku": "GOODS-FCTEE-2XL",
           "title": "2XL",
           "price_cents": 2800,
-          "active": false
+          "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
+          "printify_variant_id": 18544
         }
       ],
-      "coming_soon": true,
       "size_chart": {
         "title": "Sizes",
         "note": "Unisex sizing from the garment maker.",
@@ -6351,17 +6419,26 @@
       "print_file": "print/goods/poster-jar-labels-11x14.png",
       "printify_plan": {
         "type": "matte vertical poster",
-        "size": "11x14"
+        "size": "11x14",
+        "blueprint": 282,
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "5.92",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "5.19",
+        "printify_product_ids": [
+          "6b1ac006df244e877505495b"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS-POSTER",
           "title": "Default",
           "price_cents": 2400,
-          "active": false
+          "printify_product_id": "6b1ac006df244e877505495b",
+          "printify_variant_id": 43135
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "fruity-puppy-dad-cap",
@@ -6384,7 +6461,17 @@
       "print_file": "print/goods/dadcap-fruity-puppy-4x1.75.png",
       "printify_plan": {
         "type": "dad hat embroidered",
-        "color": "White"
+        "color": "White",
+        "blueprint": 1447,
+        "provider_id": 99,
+        "provider": "Printify Choice",
+        "base_cost_usd": "21.36",
+        "base_cost_confirmed": true,
+        "us_shipping_first_item_usd": "4.69",
+        "printify_product_ids": [
+          "6b1ac009ff4ae7fa7d013405"
+        ],
+        "held": "base cost is more than half the price; kept Coming soon"
       },
       "variants": [
         {
@@ -6417,21 +6504,26 @@
       "print_file": "print/goods2/mug-keep-it-cold-wrap-9x3.67.png",
       "printify_plan": {
         "blueprint": 635,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "11 oz accent coffee mug",
         "base_cost_usd": "6.40",
-        "base_cost_confirmed": false,
-        "note": "pink handle and inside; public \"from\" price, shipping extra"
+        "base_cost_confirmed": true,
+        "note": "pink handle and inside; public \"from\" price, shipping extra",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "5.79",
+        "printify_product_ids": [
+          "6b1ac00c9b819e4fe20cb90f"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-MUG",
           "title": "Default",
           "price_cents": 1800,
-          "active": false
+          "printify_product_id": "6b1ac00c9b819e4fe20cb90f",
+          "printify_variant_id": 72183
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "fridge-club-socks",
@@ -6454,33 +6546,26 @@
       "print_file": "print/goods2/socks-fridge-club-5x12.png",
       "printify_plan": {
         "blueprint": 574,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "cushioned crew socks",
         "base_cost_usd": "11.37",
-        "base_cost_confirmed": false,
-        "note": "print file is a seamless panel; place on both legs in the Printify editor"
+        "base_cost_confirmed": true,
+        "note": "print file is a seamless panel; place on both legs in the Printify editor",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.99",
+        "printify_product_ids": [
+          "6b1ac00f0e029f9c640480eb"
+        ]
       },
       "variants": [
         {
-          "sku": "GOODS2-SOCKS-S",
-          "title": "S",
+          "sku": "GOODS2-SOCKS",
+          "title": "One size",
           "price_cents": 2600,
-          "active": false
-        },
-        {
-          "sku": "GOODS2-SOCKS-M",
-          "title": "M",
-          "price_cents": 2600,
-          "active": false
-        },
-        {
-          "sku": "GOODS2-SOCKS-L",
-          "title": "L",
-          "price_cents": 2600,
-          "active": false
+          "printify_product_id": "6b1ac00f0e029f9c640480eb",
+          "printify_variant_id": 71924
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "freshness-beach-towel",
@@ -6507,17 +6592,22 @@
         "type": "beach towel 30x60",
         "base_cost_usd": "23.70",
         "base_cost_confirmed": true,
-        "note": "shipping about $8.39 extra"
+        "note": "shipping about $8.39 extra",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "8.39",
+        "printify_product_ids": [
+          "6b1ac012dc3ae6129b00df9d"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-TOWEL",
           "title": "Default",
           "price_cents": 5200,
-          "active": false
+          "printify_product_id": "6b1ac012dc3ae6129b00df9d",
+          "printify_variant_id": 44444
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "no-zombie-creams-crewneck",
@@ -6542,44 +6632,53 @@
         "blueprint": 49,
         "provider": "Printify Choice",
         "type": "Gildan 18000 crewneck sweatshirt",
-        "base_cost_usd": "17.87",
+        "base_cost_usd": "17.87/20.63",
         "base_cost_confirmed": true,
         "note": "color Light Pink; 2XL usually costs a few dollars more, still under half price",
-        "color": "Light Pink"
+        "color": "Light Pink",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "7.39",
+        "printify_product_ids": [
+          "6b1ac0160e029f9c640480f1"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-CREW-S",
           "title": "S",
           "price_cents": 4200,
-          "active": false
+          "printify_product_id": "6b1ac0160e029f9c640480f1",
+          "printify_variant_id": 25386
         },
         {
           "sku": "GOODS2-CREW-M",
           "title": "M",
           "price_cents": 4200,
-          "active": false
+          "printify_product_id": "6b1ac0160e029f9c640480f1",
+          "printify_variant_id": 25417
         },
         {
           "sku": "GOODS2-CREW-L",
           "title": "L",
           "price_cents": 4200,
-          "active": false
+          "printify_product_id": "6b1ac0160e029f9c640480f1",
+          "printify_variant_id": 25448
         },
         {
           "sku": "GOODS2-CREW-XL",
           "title": "XL",
           "price_cents": 4200,
-          "active": false
+          "printify_product_id": "6b1ac0160e029f9c640480f1",
+          "printify_variant_id": 25479
         },
         {
           "sku": "GOODS2-CREW-2XL",
           "title": "2XL",
           "price_cents": 4200,
-          "active": false
+          "printify_product_id": "6b1ac0160e029f9c640480f1",
+          "printify_variant_id": 25510
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "cranberry-hibiscus-pillow",
@@ -6602,21 +6701,26 @@
       "print_file": "print/goods2/pillow-cranberry-hibiscus-14x14.jpg",
       "printify_plan": {
         "blueprint": 220,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "spun polyester square pillow 14x14",
         "base_cost_usd": "16.64",
         "base_cost_confirmed": true,
-        "note": "shipping about $10.19 extra"
+        "note": "shipping about $10.19 extra",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "10.19",
+        "printify_product_ids": [
+          "6b1ac01adc3ae6129b00dfa4"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-PILLOW",
           "title": "Default",
           "price_cents": 3600,
-          "active": false
+          "printify_product_id": "6b1ac01adc3ae6129b00dfa4",
+          "printify_variant_id": 41521
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "wasteland-ipo-sticker",
@@ -6639,22 +6743,27 @@
       "print_file": "print/goods2/sticker-wasteland-ipo-4x4.png",
       "printify_plan": {
         "blueprint": 400,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "kiss-cut sticker",
-        "base_cost_usd": "1.42 (3x3)",
-        "base_cost_confirmed": false,
+        "base_cost_usd": "2.00",
+        "base_cost_confirmed": true,
         "note": "4x4 price not confirmed; 3x3 is from $1.42",
-        "size": "4x4"
+        "size": "4x4",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.29",
+        "printify_product_ids": [
+          "6b1ac01d0e029f9c640480f7"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-WIPO",
           "title": "Default",
           "price_cents": 700,
-          "active": false
+          "printify_product_id": "6b1ac01d0e029f9c640480f7",
+          "printify_variant_id": 45752
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "wasteland-toad-sticker",
@@ -6677,22 +6786,27 @@
       "print_file": "print/goods2/sticker-wasteland-toad-4x4.png",
       "printify_plan": {
         "blueprint": 400,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "kiss-cut sticker",
-        "base_cost_usd": "1.42 (3x3)",
-        "base_cost_confirmed": false,
+        "base_cost_usd": "2.00",
+        "base_cost_confirmed": true,
         "note": "4x4 price not confirmed; 3x3 is from $1.42",
-        "size": "4x4"
+        "size": "4x4",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.29",
+        "printify_product_ids": [
+          "6b1ac01fd181b042ff0b3337"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-WTOAD",
           "title": "Default",
           "price_cents": 700,
-          "active": false
+          "printify_product_id": "6b1ac01fd181b042ff0b3337",
+          "printify_variant_id": 45752
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "papaya-sticker",
@@ -6715,22 +6829,27 @@
       "print_file": "print/goods2/sticker-papaya-4x4.png",
       "printify_plan": {
         "blueprint": 400,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "kiss-cut sticker",
-        "base_cost_usd": "1.42 (3x3)",
-        "base_cost_confirmed": false,
+        "base_cost_usd": "2.00",
+        "base_cost_confirmed": true,
         "note": "4x4 price not confirmed; 3x3 is from $1.42",
-        "size": "4x4"
+        "size": "4x4",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.29",
+        "printify_product_ids": [
+          "6b1ac022fc35c1ee4102b15a"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-PAPAYA",
           "title": "Default",
           "price_cents": 700,
-          "active": false
+          "printify_product_id": "6b1ac022fc35c1ee4102b15a",
+          "printify_variant_id": 45752
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "lilikoi-sticker",
@@ -6753,22 +6872,27 @@
       "print_file": "print/goods2/sticker-lilikoi-4x4.png",
       "printify_plan": {
         "blueprint": 400,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "kiss-cut sticker",
-        "base_cost_usd": "1.42 (3x3)",
-        "base_cost_confirmed": false,
+        "base_cost_usd": "2.00",
+        "base_cost_confirmed": true,
         "note": "4x4 price not confirmed; 3x3 is from $1.42",
-        "size": "4x4"
+        "size": "4x4",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.29",
+        "printify_product_ids": [
+          "6b1ac0249b819e4fe20cb928"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-LILIKOI",
           "title": "Default",
           "price_cents": 700,
-          "active": false
+          "printify_product_id": "6b1ac0249b819e4fe20cb928",
+          "printify_variant_id": 45752
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "jar-stack-canvas",
@@ -6791,22 +6915,27 @@
       "print_file": "print/goods2/canvas-jar-stack-12x9.jpg",
       "printify_plan": {
         "blueprint": 937,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "matte canvas 0.75 in",
-        "base_cost_usd": "12.74 (smallest size)",
-        "base_cost_confirmed": false,
+        "base_cost_usd": "15.95",
+        "base_cost_confirmed": true,
         "note": "12x9 price not confirmed",
-        "size": "12x9"
+        "size": "12x9",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "7.49",
+        "printify_product_ids": [
+          "6b1ac027d0a3a6c35105405e"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-CANVAS",
           "title": "Default",
           "price_cents": 4400,
-          "active": false
+          "printify_product_id": "6b1ac027d0a3a6c35105405e",
+          "printify_variant_id": 82218
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "keep-it-cold-beanie",
@@ -6829,22 +6958,27 @@
       "print_file": "print/goods2/beanie-keep-it-cold-5x1.75.png",
       "printify_plan": {
         "blueprint": 1691,
-        "provider": "Printful (via Printify)",
+        "provider": "Printify Choice",
         "type": "Yupoong 1501KC cuffed beanie, embroidered",
         "base_cost_usd": "15.26",
         "base_cost_confirmed": true,
         "note": "heather grey; ink-plum + pink thread",
-        "color": "Heather Grey"
+        "color": "Heather Grey",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "4.69",
+        "printify_product_ids": [
+          "6b1ac02adc3ae6129b00dfbb"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-BEANIE",
           "title": "Default",
           "price_cents": 3400,
-          "active": false
+          "printify_product_id": "6b1ac02adc3ae6129b00dfbb",
+          "printify_variant_id": 118271
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "cranberry-hibiscus-print",
@@ -6867,22 +7001,27 @@
       "print_file": "print/goods2/print-cranberry-hibiscus-8x10.jpg",
       "printify_plan": {
         "blueprint": 282,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "matte vertical poster",
-        "base_cost_usd": "4.96",
+        "base_cost_usd": "8.25",
         "base_cost_confirmed": true,
         "note": "shipping about $5.19 extra",
-        "size": "8x10"
+        "size": "8x10",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "5.19",
+        "printify_product_ids": [
+          "6b1ac02dc13b2d7a54092240"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-HIBPRINT",
           "title": "Default",
           "price_cents": 2000,
-          "active": false
+          "printify_product_id": "6b1ac02dc13b2d7a54092240",
+          "printify_variant_id": 114557
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "fresh-batch-print",
@@ -6905,22 +7044,27 @@
       "print_file": "print/goods2/print-fresh-batch-8x10.jpg",
       "printify_plan": {
         "blueprint": 282,
-        "provider": "unconfirmed",
+        "provider": "Printify Choice",
         "type": "matte vertical poster",
-        "base_cost_usd": "4.96",
+        "base_cost_usd": "8.25",
         "base_cost_confirmed": true,
         "note": "shipping about $5.19 extra",
-        "size": "8x10"
+        "size": "8x10",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "5.19",
+        "printify_product_ids": [
+          "6b1ac030d0a3a6c35105406b"
+        ]
       },
       "variants": [
         {
           "sku": "GOODS2-BATCHPRINT",
           "title": "Default",
           "price_cents": 2000,
-          "active": false
+          "printify_product_id": "6b1ac030d0a3a6c35105406b",
+          "printify_variant_id": 114557
         }
-      ],
-      "coming_soon": true
+      ]
     },
     {
       "id": "keep-it-cold-flip-flops",
@@ -6947,26 +7091,38 @@
         "type": "flip flops",
         "base_cost_usd": "12.29",
         "base_cost_confirmed": true,
-        "note": "shipping about $6.19 extra; place the sole file on both feet"
+        "note": "shipping about $6.19 extra; place the sole file on both feet",
+        "provider_id": 99,
+        "us_shipping_first_item_usd": "6.19",
+        "printify_product_ids": [
+          "6b1ac034c13b2d7a5409224b"
+        ],
+        "kept_coming_soon": "until Jessie decides how shoes work with FRIENDS+FOUNDERS"
       },
       "variants": [
         {
           "sku": "SHOES-FLIP-S",
           "title": "S",
           "price_cents": 3200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac034c13b2d7a5409224b",
+          "printify_variant_id": 72175
         },
         {
           "sku": "SHOES-FLIP-M",
           "title": "M",
           "price_cents": 3200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac034c13b2d7a5409224b",
+          "printify_variant_id": 72176
         },
         {
           "sku": "SHOES-FLIP-L",
           "title": "L",
           "price_cents": 3200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac034c13b2d7a5409224b",
+          "printify_variant_id": 72177
         }
       ],
       "coming_soon": true
@@ -6992,73 +7148,100 @@
       "print_file": "print/shoes/slides-fruit-stand-strap-12x5.png",
       "printify_plan": {
         "blueprint": 1145,
-        "provider": "unconfirmed",
+        "provider": "Deco Slides",
         "type": "Deco slides, removable strap",
-        "base_cost_usd": "36.95",
+        "base_cost_usd": "36.95 / 36.95",
         "base_cost_confirmed": true,
         "note": "men's blueprint 1145, women's 1146; shipping about $9.19 extra; strap file goes on the strap",
-        "blueprint_women": 1146
+        "blueprint_women": 1146,
+        "provider_id": 107,
+        "us_shipping_first_item_usd": "9.19",
+        "printify_product_ids": [
+          "6b1ac037d5b05f3cf001b372",
+          "6b1ac039d5b05f3cf001b374"
+        ],
+        "kept_coming_soon": "until Jessie decides how shoes work with FRIENDS+FOUNDERS"
       },
       "variants": [
         {
           "sku": "SHOES-SLIDE-M8",
           "title": "Men's 8",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac037d5b05f3cf001b372",
+          "printify_variant_id": 87872
         },
         {
           "sku": "SHOES-SLIDE-M9",
           "title": "Men's 9",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac037d5b05f3cf001b372",
+          "printify_variant_id": 87873
         },
         {
           "sku": "SHOES-SLIDE-M10",
           "title": "Men's 10",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac037d5b05f3cf001b372",
+          "printify_variant_id": 87876
         },
         {
           "sku": "SHOES-SLIDE-M11",
           "title": "Men's 11",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac037d5b05f3cf001b372",
+          "printify_variant_id": 87877
         },
         {
           "sku": "SHOES-SLIDE-M12",
           "title": "Men's 12",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac037d5b05f3cf001b372",
+          "printify_variant_id": 87878
         },
         {
           "sku": "SHOES-SLIDE-W6",
           "title": "Women's 6",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac039d5b05f3cf001b374",
+          "printify_variant_id": 87887
         },
         {
           "sku": "SHOES-SLIDE-W7",
           "title": "Women's 7",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac039d5b05f3cf001b374",
+          "printify_variant_id": 87888
         },
         {
           "sku": "SHOES-SLIDE-W8",
           "title": "Women's 8",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac039d5b05f3cf001b374",
+          "printify_variant_id": 87889
         },
         {
           "sku": "SHOES-SLIDE-W9",
           "title": "Women's 9",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac039d5b05f3cf001b374",
+          "printify_variant_id": 87890
         },
         {
           "sku": "SHOES-SLIDE-W10",
           "title": "Women's 10",
           "price_cents": 7600,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac039d5b05f3cf001b374",
+          "printify_variant_id": 87891
         }
       ],
       "coming_soon": true
@@ -7086,10 +7269,21 @@
         "blueprint": 837,
         "provider": "Smart Printee",
         "type": "high top canvas sneakers",
-        "base_cost_usd": "32.84",
+        "base_cost_usd": "32.84 / 32.84",
         "base_cost_confirmed": true,
         "note": "men's blueprint 837, women's 834; shipping about $17.39 extra; seamless pattern goes on every panel",
-        "blueprint_women": 834
+        "blueprint_women": 834,
+        "provider_id": 90,
+        "us_shipping_first_item_usd": "17.39",
+        "printify_product_ids": [
+          "6b1ac03e9b819e4fe20cb959",
+          "6b1ac040da29ef677207ce36"
+        ],
+        "kept_coming_soon": "until Jessie decides how shoes work with FRIENDS+FOUNDERS",
+        "unmapped_sizes": [
+          "SHOES-HITOP-M8",
+          "SHOES-HITOP-M9"
+        ]
       },
       "variants": [
         {
@@ -7108,49 +7302,65 @@
           "sku": "SHOES-HITOP-M10",
           "title": "Men's 10",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac03e9b819e4fe20cb959",
+          "printify_variant_id": 76232
         },
         {
           "sku": "SHOES-HITOP-M11",
           "title": "Men's 11",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac03e9b819e4fe20cb959",
+          "printify_variant_id": 76234
         },
         {
           "sku": "SHOES-HITOP-M12",
           "title": "Men's 12",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac03e9b819e4fe20cb959",
+          "printify_variant_id": 76236
         },
         {
           "sku": "SHOES-HITOP-W6",
           "title": "Women's 6",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac040da29ef677207ce36",
+          "printify_variant_id": 76184
         },
         {
           "sku": "SHOES-HITOP-W7",
           "title": "Women's 7",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac040da29ef677207ce36",
+          "printify_variant_id": 76186
         },
         {
           "sku": "SHOES-HITOP-W8",
           "title": "Women's 8",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac040da29ef677207ce36",
+          "printify_variant_id": 76188
         },
         {
           "sku": "SHOES-HITOP-W9",
           "title": "Women's 9",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac040da29ef677207ce36",
+          "printify_variant_id": 76190
         },
         {
           "sku": "SHOES-HITOP-W10",
           "title": "Women's 10",
           "price_cents": 7200,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac040da29ef677207ce36",
+          "printify_variant_id": 76192
         }
       ],
       "coming_soon": true
@@ -7178,10 +7388,21 @@
         "blueprint": 767,
         "provider": "Smart Printee",
         "type": "low top canvas sneakers",
-        "base_cost_usd": "30.38",
+        "base_cost_usd": "30.38 / 29.51",
         "base_cost_confirmed": true,
         "note": "men's blueprint 767, women's 835; shipping about $17.39 extra; seamless pattern goes on every panel",
-        "blueprint_women": 835
+        "blueprint_women": 835,
+        "provider_id": 90,
+        "us_shipping_first_item_usd": "17.39",
+        "printify_product_ids": [
+          "6b1ac044d181b042ff0b339c",
+          "6b1ac047c13b2d7a540922e2"
+        ],
+        "kept_coming_soon": "until Jessie decides how shoes work with FRIENDS+FOUNDERS",
+        "unmapped_sizes": [
+          "SHOES-LOTOP-M8",
+          "SHOES-LOTOP-M9"
+        ]
       },
       "variants": [
         {
@@ -7200,49 +7421,65 @@
           "sku": "SHOES-LOTOP-M10",
           "title": "Men's 10",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac044d181b042ff0b339c",
+          "printify_variant_id": 74615
         },
         {
           "sku": "SHOES-LOTOP-M11",
           "title": "Men's 11",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac044d181b042ff0b339c",
+          "printify_variant_id": 74617
         },
         {
           "sku": "SHOES-LOTOP-M12",
           "title": "Men's 12",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac044d181b042ff0b339c",
+          "printify_variant_id": 74618
         },
         {
           "sku": "SHOES-LOTOP-W6",
           "title": "Women's 6",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac047c13b2d7a540922e2",
+          "printify_variant_id": 76204
         },
         {
           "sku": "SHOES-LOTOP-W7",
           "title": "Women's 7",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac047c13b2d7a540922e2",
+          "printify_variant_id": 76206
         },
         {
           "sku": "SHOES-LOTOP-W8",
           "title": "Women's 8",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac047c13b2d7a540922e2",
+          "printify_variant_id": 76208
         },
         {
           "sku": "SHOES-LOTOP-W9",
           "title": "Women's 9",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac047c13b2d7a540922e2",
+          "printify_variant_id": 76210
         },
         {
           "sku": "SHOES-LOTOP-W10",
           "title": "Women's 10",
           "price_cents": 6400,
-          "active": false
+          "active": false,
+          "printify_product_id": "6b1ac047c13b2d7a540922e2",
+          "printify_variant_id": 76212
         }
       ],
       "coming_soon": true
