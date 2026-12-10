@@ -147,11 +147,26 @@ letters and digits only), each pointing at a Stripe promotion code id. The cart 
 discount; without one, Stripe's own "Add promotion code" box is shown (only for brands with codes).
 Discounts never apply to shipping, and a $0 cart (free sample) skips the code.
 
-- `FRIENDS+FOUNDERS` (Jessie, 2026-12-10): 50% off for existing customers and wholesale buyers. Stripe coupon
-  `4qdGIhKI` (50%, duration once, no expiry, no limit), promotion code `FRIENDS-FOUNDERS`
-  (`promo_1Ul3NtFbLd9Fo05XC3mUpU3Z`). Stripe codes cannot contain `+`, so in Stripe's own box the code is
-  `FRIENDS-FOUNDERS`; on the site, FRIENDS+FOUNDERS, FRIENDS FOUNDERS and FRIENDS-FOUNDERS all work.
-  Share-ready link: `https://www.fruitypuppy.com/store/buy/FP-2OZ?code=FRIENDS%2BFOUNDERS`.
+- `FRIENDS+FOUNDERS` (Jessie, 2026-12-10): 50% off for existing customers and wholesale buyers, **skin products only**.
+  Jessie, Dec 10 2026, 8:08 AM PT: "There is no discount on merch. Only botanical products."
+  - Botanical = catalog products with `"type": "Skincare"`: Fruity Puppy Original 2 oz, The Fridge Club (first month),
+    Thorny Toad Face Juice, the free sample, and the coming-soon FPX, Lava-Guava, Desert Squirt, Moon Tea.
+    Goods, Shoes, Standard and Logo-collection merch are never discounted. Shipping is never discounted.
+  - How: Stripe Checkout has no per-line discount, so the code points at a Stripe coupon limited with `applies_to`:
+    coupon `FRIENDSFOUNDERS-SKIN` (50%, duration once = Fridge Club first month only), promotion code
+    `promo_1Ul9ycFbLd9Fo05X5TfxlBRI` (Stripe generated the text `OJHMJSXN`; the site never shows it).
+  - Each botanical product carries `stripe_product_id` (e.g. `fp_botanical_original`) and checkout sends
+    `price_data[product]` instead of inline `product_data`, so the line belongs to that stable Stripe product
+    (named exactly as before, e.g. "Fruity Puppy Original - 2 oz"). Merch lines still use inline product_data.
+    A new skin product needs its own Stripe product added to the coupon's `applies_to` list and `stripe_product_id`.
+  - The SKU is now also on `line_items[i][metadata][sku]`; the order builder reads it first.
+  - A merch-only cart with the code gets no discount attached. The cart's promo box says
+    "FRIENDS+FOUNDERS is for skin products only. Merch, goods and shoes stay full price."
+  - Stripe's own "Add promotion code" box is off for Fruity Puppy (`checkout.stripe_code_box: false`), because the old
+    unrestricted promotion code `FRIENDS-FOUNDERS` (`promo_1Ul3NtFbLd9Fo05XC3mUpU3Z`, coupon `4qdGIhKI`) is still active
+    in Stripe (this Stripe connection cannot deactivate promotion codes). Deactivate it in the Stripe Dashboard
+    (Product catalog > Coupons > FRIENDS+FOUNDERS 50% off > promotion code FRIENDS-FOUNDERS) when convenient.
+  - Share-ready link: `https://www.fruitypuppy.com/store/buy/FP-2OZ?code=FRIENDS%2BFOUNDERS`.
 
 ## Goods (magnets, caps, totes, cooler bag, tumbler, Fridge Club tee, poster)
 

@@ -31,7 +31,8 @@
       "checkout_note": "Preorder, ships Dec 1",
       "threepl_note": "Ship with Dec 1 batch",
       "card_line": "45% real fresh Hawaiian tropical fruit, 2 oz",
-      "button_label": "Add to cart, $59.99"
+      "button_label": "Add to cart, $59.99",
+      "stripe_product_id": "fp_botanical_original"
     },
     {
       "id": "fridge-club",
@@ -69,7 +70,8 @@
       "checkout_note": "Monthly subscription. One 2 oz jar of Fruity Puppy Original each month. First jar ships with the Dec 1 batch. Cancel anytime: email orders@fruitypuppy.com",
       "threepl_note": "Fridge Club signup: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz) with the Dec 1 batch",
       "renewal_threepl_note": "Fridge Club monthly renewal: ship 1 x FP-2OZ (Fruity Puppy Original 2 oz)",
-      "card_line": "A fresh jar every month, $10 less"
+      "card_line": "A fresh jar every month, $10 less",
+      "stripe_product_id": "fp_botanical_fridge_club"
     },
     {
       "id": "fpx",
@@ -98,7 +100,8 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "stripe_product_id": "fp_botanical_fpx"
     },
     {
       "id": "lava-guava",
@@ -123,7 +126,8 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "stripe_product_id": "fp_botanical_lava_guava"
     },
     {
       "id": "thorny-toad",
@@ -152,7 +156,8 @@
         }
       ],
       "card_line": "Hawaiian botanical toner, 2 fl oz",
-      "button_label": "Add to cart, $29.99"
+      "button_label": "Add to cart, $29.99",
+      "stripe_product_id": "fp_botanical_thorny_toad"
     },
     {
       "id": "desert-squirt",
@@ -175,7 +180,8 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "stripe_product_id": "fp_botanical_desert_squirt"
     },
     {
       "id": "moon-tea",
@@ -203,7 +209,8 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "stripe_product_id": "fp_botanical_moon_tea"
     },
     {
       "id": "free-sample",
@@ -232,7 +239,8 @@
         }
       ],
       "card_line": "Try Fruity Puppy Original",
-      "button_label": "Get my free sample, $5 shipping"
+      "button_label": "Get my free sample, $5 shipping",
+      "stripe_product_id": "fp_botanical_sample"
     },
     {
       "id": "fp-tee",

@@ -48,7 +48,7 @@ test('checkout ignores malicious redirects and uses allowed origin', async () =>
   const p = new URLSearchParams(cap[0].init.body);
   assert.equal(p.get('success_url'), 'https://brobots.space/store/confirmation?session_id={CHECKOUT_SESSION_ID}'.replace('https://brobots.space', JSON.parse((await import('node:fs')).readFileSync(new URL('../store/config.json', import.meta.url))).allowed_origins[0]));
   assert.ok(!p.toString().includes('evil'));
-  assert.equal(p.get('line_items[0][price_data][product_data][metadata][sku]'), 'FP-2OZ');
+  assert.equal(p.get('line_items[0][metadata][sku]'), 'FP-2OZ');
   assert.equal(p.get('line_items[0][quantity]'), '2');
   assert.equal(p.get('line_items[0][price_data][unit_amount]'), '5999');
 });

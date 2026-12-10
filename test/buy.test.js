@@ -19,7 +19,8 @@ test('direct buy: Original makes a 1-unit session labeled preorder and 303s to S
   const p = cap[0];
   assert.equal(p.get('line_items[0][quantity]'), '1');
   assert.equal(p.get('line_items[0][price_data][unit_amount]'), '5999');
-  assert.equal(p.get('line_items[0][price_data][product_data][description]'), 'Preorder, ships Dec 1');
+  // The preorder note now lives on the stable Stripe product fp_botanical_original (description), not inline product_data.
+  assert.equal(p.get('line_items[0][price_data][product]'), 'fp_botanical_original');
   assert.equal(p.get('success_url'), 'https://www.fruitypuppy.com/store/confirmation?session_id={CHECKOUT_SESSION_ID}');
   assert.equal(p.get('cancel_url'), 'https://www.fruitypuppy.com/store/cart');
 });

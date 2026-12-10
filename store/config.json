@@ -14,12 +14,16 @@
   "checkout": {
     "automatic_tax": false,
     "promo_codes": true,
+    "stripe_code_box": false,
     "codes": {
       "FRIENDSFOUNDERS": {
         "label": "FRIENDS+FOUNDERS",
-        "description": "50% off for existing customers and wholesale buyers",
-        "promotion_code": "promo_1Ul3NtFbLd9Fo05XC3mUpU3Z",
-        "stripe_code": "FRIENDS-FOUNDERS"
+        "description": "50% off skin products only (the 2 oz jar, The Fridge Club's first month, other botanicals). Never merch, goods, shoes or shipping. Jessie, Dec 10 2026.",
+        "promotion_code": "promo_1Ul9ycFbLd9Fo05X5TfxlBRI",
+        "stripe_code": "FRIENDS-FOUNDERS",
+        "stripe_coupon": "FRIENDSFOUNDERS-SKIN",
+        "eligible": "botanical",
+        "previous_promotion_code": "promo_1Ul3NtFbLd9Fo05XC3mUpU3Z"
       }
     }
   },

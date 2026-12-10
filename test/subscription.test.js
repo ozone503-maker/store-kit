@@ -48,12 +48,13 @@ test('direct buy: club SKU makes a subscription-mode session with a $49.99 month
   assert.equal(p.get('line_items[0][price_data][currency]'), 'usd');
   assert.equal(p.get('line_items[0][price_data][recurring][interval]'), 'month');
   assert.equal(p.get('line_items[0][price_data][recurring][interval_count]'), '1');
-  assert.equal(p.get('line_items[0][price_data][product_data][metadata][sku]'), 'FP-CLUB-MONTHLY');
+  assert.equal(p.get('line_items[0][metadata][sku]'), 'FP-CLUB-MONTHLY');
+  assert.equal(p.get('line_items[0][price_data][product]'), 'fp_botanical_fridge_club');
   assert.equal(p.get('line_items[0][quantity]'), '1');
   assert.equal(p.get('shipping_address_collection[allowed_countries][0]'), 'US');
   assert.equal(p.get('phone_number_collection[enabled]'), 'true');
   assert.equal(p.get('subscription_data[metadata][skus]'), 'FP-CLUB-MONTHLY:1');
-  assert.match(p.get('line_items[0][price_data][product_data][description]'), /Dec 1/);
+  assert.equal(p.get('line_items[0][price_data][product_data][description]'), null); // note is on fp_botanical_fridge_club
   // The Original is unchanged: one-time payment, no recurring price.
   const one = [];
   await buy(get('/api/buy?sku=FP-2OZ'), { fetchImpl: stripeMock(one) });

@@ -171,3 +171,5 @@ a.buy,a.add{display:inline-flex;align-items:center;justify-content:center;text-d
 .goods-name{display:block;margin-top:8px;font-weight:700}
 .goods-price{color:var(--copper);font-weight:700}
 .goods-item .buy{margin-top:auto}
+.promo-note{font-size:.85rem;color:var(--copper,#a5603a);font-weight:600}
+.promo-note[hidden]{display:none}

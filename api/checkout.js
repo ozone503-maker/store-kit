@@ -39,6 +39,13 @@ export function findPromo(config, input) {
   const entry = config.checkout?.codes?.[key];
   return entry?.promotion_code ? { key, ...entry } : null;
 }
+// Botanical = Fruity Puppy skin products (type "Skincare"): the 2 oz jar, The Fridge Club, Face Juice, sample...
+export const isBotanical = product => product?.type === 'Skincare';
+export function promoEligibleLines(lines, promo) {
+  if (!promo) return 0;
+  const botanicalOnly = promo.eligible === 'botanical';
+  return lines.reduce((n, l) => n + ((!botanicalOnly || isBotanical(l.product)) ? (l.variant.price_cents || 0) * l.quantity : 0), 0);
+}
 const hasCodes = config => !!(config.checkout?.promo_codes && Object.keys(config.checkout?.codes || {}).length);
 
 export function validateItems(body, catalog, maxQty) {
@@ -140,16 +147,23 @@ export async function createStripeSession({ lines, config, brand, hint, promo = 
       params.set(`${prefix}[price]`, variant.stripe_price_id);
     } else {
       params.set(`${prefix}[price_data][currency]`, config.currency || 'usd');
-      params.set(`${prefix}[price_data][product_data][name]`, `${product.title} - ${variant.title}`);
-      params.set(`${prefix}[price_data][product_data][metadata][sku]`, variant.sku);
+      if (product.stripe_product_id) {
+        // Botanical products use one stable Stripe product (same name as before) so a coupon limited with
+        // applies_to can find them. Inline product_data would mint a new product on every checkout.
+        params.set(`${prefix}[price_data][product]`, product.stripe_product_id);
+      } else {
+        params.set(`${prefix}[price_data][product_data][name]`, `${product.title} - ${variant.title}`);
+        params.set(`${prefix}[price_data][product_data][metadata][sku]`, variant.sku);
+      }
       params.set(`${prefix}[price_data][unit_amount]`, String(variant.price_cents));
-      if (product.checkout_note) params.set(`${prefix}[price_data][product_data][description]`, product.checkout_note);
+      if (product.checkout_note && !product.stripe_product_id) params.set(`${prefix}[price_data][product_data][description]`, product.checkout_note);
       if (product.subscription) {
         params.set(`${prefix}[price_data][recurring][interval]`, product.subscription.interval || 'month');
         params.set(`${prefix}[price_data][recurring][interval_count]`, String(product.subscription.interval_count || 1));
       }
     }
     params.set(`${prefix}[quantity]`, String(quantity));
+    params.set(`${prefix}[metadata][sku]`, variant.sku);
     if (product.fixed_shipping_cents) shippingCents = Math.max(shippingCents, product.fixed_shipping_cents);
   });
 
@@ -162,11 +176,16 @@ export async function createStripeSession({ lines, config, brand, hint, promo = 
   // A site-applied code (cart field or ?code= on a buy link) goes on as a Stripe discount. Otherwise, when the
   // brand has codes, Stripe's own "Add promotion code" box is shown. Stripe allows only one of the two.
   // Discounts never touch shipping. A $0 cart (free sample) skips the code: nothing to discount.
-  const discountable = lines.reduce((n, l) => n + (l.variant.price_cents || 0) * l.quantity, 0);
-  if (promo && discountable > 0) {
+  // A code marked eligible:"botanical" (FRIENDS+FOUNDERS, Jessie Dec 10 2026: "no discount on merch, only
+  // botanical products") points at a Stripe coupon limited with applies_to to the botanical Stripe products.
+  // It is attached only when the cart has a paid botanical line; a merch-only cart gets no discount.
+  const eligible = promoEligibleLines(lines, promo);
+  if (promo && eligible > 0) {
     params.set('discounts[0][promotion_code]', promo.promotion_code);
     params.set('metadata[promo_code]', promo.label || promo.key);
-  } else if (hasCodes(config)) {
+  } else if (hasCodes(config) && config.checkout?.stripe_code_box !== false) {
+    // Stripe's own "Add promotion code" box. Off for Fruity Puppy: it would accept the old unrestricted
+    // FRIENDS-FOUNDERS code, which discounts merch too.
     params.set('allow_promotion_codes', 'true');
   }
 

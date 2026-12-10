@@ -14,7 +14,23 @@ const CODE_KEY = CART_KEY + '-code';
 if (params.get('code')) { try { localStorage.setItem(CODE_KEY, params.get('code').trim()); } catch {} }
 function getCode() { try { return localStorage.getItem(CODE_KEY) || ''; } catch { return ''; } }
 function setCode(v) { try { v ? localStorage.setItem(CODE_KEY, v) : localStorage.removeItem(CODE_KEY); } catch {} }
-const codeField = id => `<label class="promo-field" for="${id}">Promo code <input id="${id}" class="promo-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Optional"></label>`;
+const codeField = id => `<label class="promo-field" for="${id}">Promo code <input id="${id}" class="promo-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Optional"><span class="promo-note" aria-live="polite"></span></label>`;
+// FRIENDS+FOUNDERS is for Fruity Puppy skin products only (Jessie, Dec 10 2026: "There is no discount on merch").
+const normCode = v => String(v || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+function promoNote() {
+  if (BRAND || normCode(getCode()) !== 'FRIENDSFOUNDERS') return '';
+  const cart = getCart().filter(i => { const h = findVariant(i.sku); return h && h.variant.available !== false; });
+  if (!cart.length) return '';
+  const skin = cart.some(i => findVariant(i.sku).product.botanical && findVariant(i.sku).variant.price_cents > 0);
+  const merch = cart.some(i => !findVariant(i.sku).product.botanical);
+  if (!skin) return 'FRIENDS+FOUNDERS is for skin products only. Merch, goods and shoes stay full price.';
+  if (merch) return 'FRIENDS+FOUNDERS: 50% off skin products only. Merch, goods and shoes stay full price.';
+  return 'FRIENDS+FOUNDERS: 50% off skin products.';
+}
+function updatePromoNotes() {
+  const note = promoNote();
+  document.querySelectorAll('.promo-note').forEach(el => { el.textContent = note; el.hidden = !note; });
+}
 let catalog = null;
 if (!BRAND) document.body.classList.add('fp');
 else document.querySelectorAll('.fp-social').forEach(el => el.remove());
@@ -101,6 +117,7 @@ function ensureDrawer() {
     el.addEventListener('input', () => {
       setCode(el.value.trim());
       document.querySelectorAll('.promo-input').forEach(o => { if (o !== el) o.value = el.value; });
+      updatePromoNotes();
     });
   });
 }
@@ -140,6 +157,7 @@ function render() {
   if (subEl) subEl.textContent = 'Subtotal ' + money(sub);
   const pageSub = document.getElementById('cart-page-sub');
   if (pageSub) pageSub.textContent = 'Subtotal ' + money(sub);
+  updatePromoNotes();
   const sug = document.getElementById('cart-suggest');
   const pageSug = document.getElementById('cart-page-suggest');
   const sugHtml = suggestions().map(p => {
