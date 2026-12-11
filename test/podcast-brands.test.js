@@ -49,11 +49,17 @@ test('How Bout Wow is a pre-launch 6-item catalog with the shield logo', () => {
   assert.ok(statSync('public/img/howboutwow/logo.png').size > 500000);
 });
 
-test('The Noll Road is a pre-launch 6-item catalog with no logo yet', () => {
-  expectBrand('nollroad', { prefix: 'TNR', home: 'https://www.thenollroad.com/', accent: '#FFB612', images: 0 });
-  const { config } = loadStore('nollroad');
+test('The Noll Road is a pre-launch 6-item catalog with the podcast logo', () => {
+  expectBrand('nollroad', { prefix: 'TNR', home: 'https://www.thenollroad.com/', accent: '#FFB612', images: 1 });
+  const { config, catalog: cat } = loadStore('nollroad');
   assert.equal(config.theme.paper, '#111111');
   assert.equal(config.theme.on_accent, '#14120b');
+  assert.equal(config.logo, 'img/nollroad/logo.png');
+  assert.ok(cat.products.every(p => p.images[0] === 'img/nollroad/logo.webp'));
+  assert.ok(cat.products.every(p => !/logo is not|no logo/i.test(p.description)));
+  for (const file of ['public/img/nollroad/logo.png', 'public/img/nollroad/logo.webp']) {
+    assert.ok(existsSync(file) && statSync(file).size > 10000, file);
+  }
 });
 
 test('catalog publishes home, theme, and coming-soon for both podcasts', async () => {

@@ -6,8 +6,10 @@
       "brand": "The Noll Road",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "A lightweight unisex staple tee for The Noll Road, in Steelers black or gold. The logo is not on this listing yet. Coming soon, and not for sale until the shirt exists in Printify. Gavin Dawson's Pittsburgh Steelers podcast.",
-      "images": [],
+      "description": "A lightweight unisex staple tee for The Noll Road, in Steelers black or gold. Coming soon, and not for sale until the shirt exists in Printify. Gavin Dawson's Pittsburgh Steelers podcast.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "tee",
         "merch",
@@ -82,8 +84,10 @@
       "brand": "The Noll Road",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "A unisex long sleeve in Steelers black or gold. The logo is not on this listing yet. Coming soon. Not for sale until Printify has the product.",
-      "images": [],
+      "description": "A unisex long sleeve in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "long-sleeve",
         "merch",
@@ -163,8 +167,10 @@
       "brand": "The Noll Road",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "The light one. A 6 to 8 ounce after-sun hoodie, thinner than the Kīlauea, in Steelers black or gold. The logo is not on this listing yet. Coming soon. Not for sale until Printify has the product.",
-      "images": [],
+      "description": "The light one. A 6 to 8 ounce after-sun hoodie, thinner than the Kīlauea, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "hoodie",
         "beach",
@@ -238,8 +244,10 @@
       "brand": "The Noll Road",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "The standard hooded sweatshirt. Midweight fleece, ribbed cuffs, a hood and a front pocket, in Steelers black or gold. The logo is not on this listing yet. Coming soon. Not for sale until Printify has the product.",
-      "images": [],
+      "description": "The standard hooded sweatshirt. Midweight fleece, ribbed cuffs, a hood and a front pocket, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "hoodie",
         "kilauea",
@@ -314,8 +322,10 @@
       "brand": "The Noll Road",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "The thick one. Heavy fleece, warmer than the Kīlauea and priced like it, in Steelers black or gold. The logo is not on this listing yet. Coming soon. Not for sale until Printify has the product.",
-      "images": [],
+      "description": "The thick one. Heavy fleece, warmer than the Kīlauea and priced like it, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "hoodie",
         "mauna-kea",
@@ -389,8 +399,10 @@
       "brand": "The Noll Road",
       "type": "Home",
       "collection": "Standard",
-      "description": "A plush blanket, one size, in Steelers black or gold. The logo is not on this listing yet. Coming soon. Not for sale until Printify has the product.",
-      "images": [],
+      "description": "A plush blanket, one size, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
       "tags": [
         "blanket",
         "standard"

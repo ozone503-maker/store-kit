@@ -2,6 +2,7 @@
   "name": "The Noll Road",
   "tagline": "Pittsburgh Steelers talk from Gavin Dawson. Merch is on the way.",
   "home": "https://www.thenollroad.com/",
+  "logo": "img/nollroad/logo.png",
   "currency": "usd",
   "theme": {
     "accent": "#FFB612",

@@ -12,7 +12,7 @@ One store program for every brand: storefront, cart, Stripe Checkout, order book
 | Brobots | https://brobots.space/store | `store/brands/brobots/` | `ozone503-maker/brobots-space-academy` (`vercel.json`, `?brand=brobots`) |
 | Kudoken | https://kudoken.space/store | `store/brands/kudoken/` | `ozone503-maker/kudoken` (`vercel.json`, `?brand=kudoken`) |
 | How Bout Wow | https://fruity-puppy-store.vercel.app/?brand=howboutwow | `store/brands/howboutwow/` | Wix links here directly (`https://www.howboutwow.com`). Pre-launch. |
-| The Noll Road | https://fruity-puppy-store.vercel.app/?brand=nollroad | `store/brands/nollroad/` | Wix links here directly (`https://www.thenollroad.com`). Pre-launch. Logo still to come. |
+| The Noll Road | https://fruity-puppy-store.vercel.app/?brand=nollroad | `store/brands/nollroad/` | Wix links here directly (`https://www.thenollroad.com`). Pre-launch. |
 
 Bots: read this file, then `store/OPERATOR.md`, before touching anything. Order and email details are in
 `store/ORDERS.md`; the email list is in `store/SUBSCRIBERS.md`.
