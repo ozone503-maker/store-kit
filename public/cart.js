@@ -1,3 +1,6 @@
+// Wrapped in a function so its top-level names (BASE, params, brandQ, money...) never collide with the inline
+// scripts on the storefront and product pages, which declare the same names.
+(() => {
 const BASE = location.pathname.startsWith('/store') ? '/store' : '';
 const params = new URLSearchParams(location.search);
 function brandFromHost() {
@@ -230,3 +233,4 @@ document.addEventListener('click', e => {
 
 fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => { catalog = data; render(); }).catch(() => render());
 render();
+})();
