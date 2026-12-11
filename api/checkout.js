@@ -1,6 +1,7 @@
 import { loadStore } from '../lib/store.js';
 import { json } from '../lib/http.js';
 import { rateLimit } from '../lib/rate.js';
+import { printifyShippingCents } from '../lib/printify-shipping.js';
 
 const DEFAULT_MAX_QTY = 20;
 const MAX_LINES = 50;
@@ -77,7 +78,7 @@ export function validateItems(body, catalog, maxQty) {
   return { lines };
 }
 
-export async function POST(request, { fetchImpl = fetch } = {}) {
+export async function POST(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl } = {}) {
   const limited = rateLimit(request, { limit: 20 });
   if (limited) return limited;
 
@@ -101,14 +102,14 @@ export async function POST(request, { fetchImpl = fetch } = {}) {
     if (!promo) return json({ error: "That promo code isn't valid" }, 400);
   }
 
-  const result = await createStripeSession({ lines: check.lines, config, brand, hint: body.success_url, promo, stripeKey, fetchImpl });
+  const result = await createStripeSession({ lines: check.lines, config, brand, hint: body.success_url, promo, stripeKey, fetchImpl, printifyFetchImpl });
   if (result.error) return json({ error: result.error }, result.status);
   return json({ url: result.url, id: result.id });
 }
 
 // Builds and creates the Stripe Checkout session. Shared by the cart (POST /api/checkout)
 // and the direct-buy link (GET /buy/<sku>) so both charge, ship and label lines identically.
-export async function createStripeSession({ lines, config, brand, hint, promo = null, stripeKey, fetchImpl = fetch }) {
+export async function createStripeSession({ lines, config, brand, hint, promo = null, stripeKey, fetchImpl = fetch, printifyFetchImpl = fetchImpl }) {
   const urls = redirectUrls(config, brand, hint);
   const params = new URLSearchParams();
   const subscription = isSubscriptionCart(lines);
@@ -187,6 +188,15 @@ export async function createStripeSession({ lines, config, brand, hint, promo = 
     // Stripe's own "Add promotion code" box. Off for Fruity Puppy: it would accept the old unrestricted
     // FRIENDS-FOUNDERS code, which discounts merch too.
     params.set('allow_promotion_codes', 'true');
+  }
+
+  // Merch (fulfiller "printify") is drop shipped and Printify bills us for shipping, so the customer pays Printify's
+  // rate for the merch in the cart (lib/printify-shipping.js). Added on top of any fixed shipping (the free sample's $5).
+  // Botanicals and everything else are unchanged. Shipping is never discounted.
+  if (!subscription) {
+    const merch = await printifyShippingCents(lines, { fetchImpl: printifyFetchImpl });
+    if (merch.error) return { error: merch.error, status: 503 };
+    shippingCents += merch.cents;
   }
 
   if (shippingCents) {

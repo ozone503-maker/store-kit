@@ -38,7 +38,8 @@ These are part of the program. They are not rebuilt per brand.
 - **Direct buy**: `/store/buy/<SKU>` creates a Stripe Checkout session for one unit and 303-redirects to it.
 - **Checkout**: Stripe Checkout. Uses `stripe_price_id` when linked, otherwise inline price data. Shipping
   options and the free-shipping threshold come from the brand config. Optional email opt-in
-  (`CHECKOUT_PROMO_CONSENT`).
+  (`CHECKOUT_PROMO_CONSENT`). Printify-fulfilled merch is charged Printify's live US shipping rate
+  (`lib/printify-shipping.js`, needs `PRINTIFY_TOKEN` + `PRINTIFY_SHOP_ID`; profile fallback saved per product).
 - **Confirmation**: `/store/confirmation` after Stripe. Cart clears, receipt line shown.
 - **Order book**: the Stripe webhook writes every order to Upstash Redis (prefix `fps:`), numbered
   `FP-1001`, `FP-1002`… (non-default brands use the first two letters of the brand). Refunds and

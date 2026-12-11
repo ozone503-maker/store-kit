@@ -22,7 +22,7 @@ const redirect = (location, extra = {}) => new Response(null, {
   headers: { Location: location, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', ...extra },
 });
 
-export async function GET(request, { fetchImpl = fetch } = {}) {
+export async function GET(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl } = {}) {
   const limited = rateLimit(request, { limit: 20 });
   if (limited) return limited;
 
@@ -55,7 +55,7 @@ export async function GET(request, { fetchImpl = fetch } = {}) {
   const result = await createStripeSession({
     lines: check.lines, config, brand, promo,
     hint: `${origin}${base}/confirmation`,
-    stripeKey, fetchImpl,
+    stripeKey, fetchImpl, printifyFetchImpl,
   });
   if (result.error || !/^https:\/\/checkout\.stripe\.com\//.test(result.url || '')) return redirect(productPage);
   return redirect(result.url);

@@ -809,7 +809,7 @@
         {
           "sku": "FPO-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18100,
@@ -818,7 +818,7 @@
         {
           "sku": "FPO-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18101,
@@ -827,7 +827,7 @@
         {
           "sku": "FPO-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18102,
@@ -836,7 +836,7 @@
         {
           "sku": "FPO-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18103,
@@ -845,7 +845,7 @@
         {
           "sku": "FPO-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18104,
@@ -854,7 +854,7 @@
         {
           "sku": "FPO-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 103362,
@@ -863,7 +863,7 @@
         {
           "sku": "FPO-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 103363,
@@ -872,7 +872,7 @@
         {
           "sku": "FPO-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 103364,
@@ -881,7 +881,7 @@
         {
           "sku": "FPO-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 103365,
@@ -890,7 +890,7 @@
         {
           "sku": "FPO-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 103366,
@@ -899,7 +899,7 @@
         {
           "sku": "FPO-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18540,
@@ -908,7 +908,7 @@
         {
           "sku": "FPO-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18541,
@@ -917,7 +917,7 @@
         {
           "sku": "FPO-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18542,
@@ -926,7 +926,7 @@
         {
           "sku": "FPO-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18543,
@@ -935,14 +935,20 @@
         {
           "sku": "FPO-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc438b04fd1a7ef05b628",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc438b04fd1a7ef05b628"
+      "printify_product_id": "6aefc438b04fd1a7ef05b628",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fruity-puppy-original-long-sleeve",
@@ -990,7 +996,7 @@
         {
           "sku": "FPO-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24993,
@@ -999,7 +1005,7 @@
         {
           "sku": "FPO-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24992,
@@ -1008,7 +1014,7 @@
         {
           "sku": "FPO-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24991,
@@ -1017,7 +1023,7 @@
         {
           "sku": "FPO-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24994,
@@ -1026,7 +1032,7 @@
         {
           "sku": "FPO-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24995,
@@ -1035,7 +1041,7 @@
         {
           "sku": "FPO-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24998,
@@ -1044,7 +1050,7 @@
         {
           "sku": "FPO-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24997,
@@ -1053,7 +1059,7 @@
         {
           "sku": "FPO-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24996,
@@ -1062,7 +1068,7 @@
         {
           "sku": "FPO-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 24999,
@@ -1071,7 +1077,7 @@
         {
           "sku": "FPO-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25000,
@@ -1080,7 +1086,7 @@
         {
           "sku": "FPO-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25078,
@@ -1089,7 +1095,7 @@
         {
           "sku": "FPO-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25077,
@@ -1098,7 +1104,7 @@
         {
           "sku": "FPO-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25076,
@@ -1107,7 +1113,7 @@
         {
           "sku": "FPO-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25079,
@@ -1116,14 +1122,20 @@
         {
           "sku": "FPO-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc58e3e4c1665fa0c0d0d"
+      "printify_product_id": "6aefc58e3e4c1665fa0c0d0d",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fruity-puppy-original-beach-hoodie",
@@ -1260,7 +1272,7 @@
         {
           "sku": "FPO-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32918,
@@ -1269,7 +1281,7 @@
         {
           "sku": "FPO-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32919,
@@ -1278,7 +1290,7 @@
         {
           "sku": "FPO-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32920,
@@ -1287,7 +1299,7 @@
         {
           "sku": "FPO-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32921,
@@ -1296,7 +1308,7 @@
         {
           "sku": "FPO-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32922,
@@ -1305,7 +1317,7 @@
         {
           "sku": "FPO-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32902,
@@ -1314,7 +1326,7 @@
         {
           "sku": "FPO-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32903,
@@ -1323,7 +1335,7 @@
         {
           "sku": "FPO-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32904,
@@ -1332,7 +1344,7 @@
         {
           "sku": "FPO-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32905,
@@ -1341,7 +1353,7 @@
         {
           "sku": "FPO-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32906,
@@ -1350,7 +1362,7 @@
         {
           "sku": "FPO-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32910,
@@ -1359,7 +1371,7 @@
         {
           "sku": "FPO-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32911,
@@ -1368,7 +1380,7 @@
         {
           "sku": "FPO-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32912,
@@ -1377,7 +1389,7 @@
         {
           "sku": "FPO-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32913,
@@ -1386,14 +1398,20 @@
         {
           "sku": "FPO-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59335d2671b2405ca37",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc59335d2671b2405ca37"
+      "printify_product_id": "6aefc59335d2671b2405ca37",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fruity-puppy-original-mauna-kea-hoodie",
@@ -1441,7 +1459,7 @@
         {
           "sku": "FPO-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123875,
@@ -1450,7 +1468,7 @@
         {
           "sku": "FPO-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123859,
@@ -1459,7 +1477,7 @@
         {
           "sku": "FPO-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123843,
@@ -1468,7 +1486,7 @@
         {
           "sku": "FPO-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123891,
@@ -1477,7 +1495,7 @@
         {
           "sku": "FPO-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123811,
@@ -1486,7 +1504,7 @@
         {
           "sku": "FPO-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123880,
@@ -1495,7 +1513,7 @@
         {
           "sku": "FPO-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123864,
@@ -1504,7 +1522,7 @@
         {
           "sku": "FPO-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123848,
@@ -1513,7 +1531,7 @@
         {
           "sku": "FPO-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123896,
@@ -1522,7 +1540,7 @@
         {
           "sku": "FPO-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123816,
@@ -1531,7 +1549,7 @@
         {
           "sku": "FPO-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123996,
@@ -1540,7 +1558,7 @@
         {
           "sku": "FPO-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123981,
@@ -1549,7 +1567,7 @@
         {
           "sku": "FPO-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123966,
@@ -1558,7 +1576,7 @@
         {
           "sku": "FPO-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 124011,
@@ -1567,14 +1585,20 @@
         {
           "sku": "FPO-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5959ed4cd2ce40bb04c"
+      "printify_product_id": "6aefc5959ed4cd2ce40bb04c",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fruity-puppy-original-blanket",
@@ -1691,7 +1715,7 @@
         {
           "sku": "LGP-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18100,
@@ -1700,7 +1724,7 @@
         {
           "sku": "LGP-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18101,
@@ -1709,7 +1733,7 @@
         {
           "sku": "LGP-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18102,
@@ -1718,7 +1742,7 @@
         {
           "sku": "LGP-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18103,
@@ -1727,7 +1751,7 @@
         {
           "sku": "LGP-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18104,
@@ -1736,7 +1760,7 @@
         {
           "sku": "LGP-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 103362,
@@ -1745,7 +1769,7 @@
         {
           "sku": "LGP-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 103363,
@@ -1754,7 +1778,7 @@
         {
           "sku": "LGP-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 103364,
@@ -1763,7 +1787,7 @@
         {
           "sku": "LGP-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 103365,
@@ -1772,7 +1796,7 @@
         {
           "sku": "LGP-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 103366,
@@ -1781,7 +1805,7 @@
         {
           "sku": "LGP-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18540,
@@ -1790,7 +1814,7 @@
         {
           "sku": "LGP-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18541,
@@ -1799,7 +1823,7 @@
         {
           "sku": "LGP-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18542,
@@ -1808,7 +1832,7 @@
         {
           "sku": "LGP-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18543,
@@ -1817,14 +1841,20 @@
         {
           "sku": "LGP-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc5989ed4cd2ce40bb04e"
+      "printify_product_id": "6aefc5989ed4cd2ce40bb04e",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-pink-long-sleeve",
@@ -1872,7 +1902,7 @@
         {
           "sku": "LGP-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24993,
@@ -1881,7 +1911,7 @@
         {
           "sku": "LGP-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24992,
@@ -1890,7 +1920,7 @@
         {
           "sku": "LGP-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24991,
@@ -1899,7 +1929,7 @@
         {
           "sku": "LGP-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24994,
@@ -1908,7 +1938,7 @@
         {
           "sku": "LGP-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24995,
@@ -1917,7 +1947,7 @@
         {
           "sku": "LGP-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24998,
@@ -1926,7 +1956,7 @@
         {
           "sku": "LGP-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24997,
@@ -1935,7 +1965,7 @@
         {
           "sku": "LGP-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24996,
@@ -1944,7 +1974,7 @@
         {
           "sku": "LGP-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 24999,
@@ -1953,7 +1983,7 @@
         {
           "sku": "LGP-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25000,
@@ -1962,7 +1992,7 @@
         {
           "sku": "LGP-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25078,
@@ -1971,7 +2001,7 @@
         {
           "sku": "LGP-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25077,
@@ -1980,7 +2010,7 @@
         {
           "sku": "LGP-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25076,
@@ -1989,7 +2019,7 @@
         {
           "sku": "LGP-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25079,
@@ -1998,14 +2028,20 @@
         {
           "sku": "LGP-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc59bad99e6137e0f6e3b",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc59bad99e6137e0f6e3b"
+      "printify_product_id": "6aefc59bad99e6137e0f6e3b",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-pink-beach-hoodie",
@@ -2142,7 +2178,7 @@
         {
           "sku": "LGP-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32918,
@@ -2151,7 +2187,7 @@
         {
           "sku": "LGP-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32919,
@@ -2160,7 +2196,7 @@
         {
           "sku": "LGP-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32920,
@@ -2169,7 +2205,7 @@
         {
           "sku": "LGP-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32921,
@@ -2178,7 +2214,7 @@
         {
           "sku": "LGP-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32922,
@@ -2187,7 +2223,7 @@
         {
           "sku": "LGP-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32902,
@@ -2196,7 +2232,7 @@
         {
           "sku": "LGP-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32903,
@@ -2205,7 +2241,7 @@
         {
           "sku": "LGP-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32904,
@@ -2214,7 +2250,7 @@
         {
           "sku": "LGP-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32905,
@@ -2223,7 +2259,7 @@
         {
           "sku": "LGP-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32906,
@@ -2232,7 +2268,7 @@
         {
           "sku": "LGP-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32910,
@@ -2241,7 +2277,7 @@
         {
           "sku": "LGP-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32911,
@@ -2250,7 +2286,7 @@
         {
           "sku": "LGP-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32912,
@@ -2259,7 +2295,7 @@
         {
           "sku": "LGP-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32913,
@@ -2268,14 +2304,20 @@
         {
           "sku": "LGP-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc59f6357064780107652",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc59f6357064780107652"
+      "printify_product_id": "6aefc59f6357064780107652",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-pink-mauna-kea-hoodie",
@@ -2323,7 +2365,7 @@
         {
           "sku": "LGP-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123875,
@@ -2332,7 +2374,7 @@
         {
           "sku": "LGP-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123859,
@@ -2341,7 +2383,7 @@
         {
           "sku": "LGP-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123843,
@@ -2350,7 +2392,7 @@
         {
           "sku": "LGP-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123891,
@@ -2359,7 +2401,7 @@
         {
           "sku": "LGP-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123811,
@@ -2368,7 +2410,7 @@
         {
           "sku": "LGP-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123880,
@@ -2377,7 +2419,7 @@
         {
           "sku": "LGP-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123864,
@@ -2386,7 +2428,7 @@
         {
           "sku": "LGP-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123848,
@@ -2395,7 +2437,7 @@
         {
           "sku": "LGP-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123896,
@@ -2404,7 +2446,7 @@
         {
           "sku": "LGP-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123816,
@@ -2413,7 +2455,7 @@
         {
           "sku": "LGP-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123996,
@@ -2422,7 +2464,7 @@
         {
           "sku": "LGP-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123981,
@@ -2431,7 +2473,7 @@
         {
           "sku": "LGP-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123966,
@@ -2440,7 +2482,7 @@
         {
           "sku": "LGP-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 124011,
@@ -2449,14 +2491,20 @@
         {
           "sku": "LGP-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5a12a8c9289780b1650",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5a12a8c9289780b1650"
+      "printify_product_id": "6aefc5a12a8c9289780b1650",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-pink-blanket",
@@ -2573,7 +2621,7 @@
         {
           "sku": "LGV-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18100,
@@ -2582,7 +2630,7 @@
         {
           "sku": "LGV-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18101,
@@ -2591,7 +2639,7 @@
         {
           "sku": "LGV-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18102,
@@ -2600,7 +2648,7 @@
         {
           "sku": "LGV-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18103,
@@ -2609,7 +2657,7 @@
         {
           "sku": "LGV-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18104,
@@ -2618,7 +2666,7 @@
         {
           "sku": "LGV-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 103362,
@@ -2627,7 +2675,7 @@
         {
           "sku": "LGV-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 103363,
@@ -2636,7 +2684,7 @@
         {
           "sku": "LGV-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 103364,
@@ -2645,7 +2693,7 @@
         {
           "sku": "LGV-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 103365,
@@ -2654,7 +2702,7 @@
         {
           "sku": "LGV-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 103366,
@@ -2663,7 +2711,7 @@
         {
           "sku": "LGV-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18540,
@@ -2672,7 +2720,7 @@
         {
           "sku": "LGV-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18541,
@@ -2681,7 +2729,7 @@
         {
           "sku": "LGV-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18542,
@@ -2690,7 +2738,7 @@
         {
           "sku": "LGV-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18543,
@@ -2699,14 +2747,20 @@
         {
           "sku": "LGV-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc5a4711d7c1bbb0a90ea"
+      "printify_product_id": "6aefc5a4711d7c1bbb0a90ea",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-black-long-sleeve",
@@ -2754,7 +2808,7 @@
         {
           "sku": "LGV-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24993,
@@ -2763,7 +2817,7 @@
         {
           "sku": "LGV-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24992,
@@ -2772,7 +2826,7 @@
         {
           "sku": "LGV-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24991,
@@ -2781,7 +2835,7 @@
         {
           "sku": "LGV-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24994,
@@ -2790,7 +2844,7 @@
         {
           "sku": "LGV-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24995,
@@ -2799,7 +2853,7 @@
         {
           "sku": "LGV-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24998,
@@ -2808,7 +2862,7 @@
         {
           "sku": "LGV-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24997,
@@ -2817,7 +2871,7 @@
         {
           "sku": "LGV-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24996,
@@ -2826,7 +2880,7 @@
         {
           "sku": "LGV-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 24999,
@@ -2835,7 +2889,7 @@
         {
           "sku": "LGV-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25000,
@@ -2844,7 +2898,7 @@
         {
           "sku": "LGV-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25078,
@@ -2853,7 +2907,7 @@
         {
           "sku": "LGV-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25077,
@@ -2862,7 +2916,7 @@
         {
           "sku": "LGV-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25076,
@@ -2871,7 +2925,7 @@
         {
           "sku": "LGV-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25079,
@@ -2880,14 +2934,20 @@
         {
           "sku": "LGV-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc5a7ad99e6137e0f6e50"
+      "printify_product_id": "6aefc5a7ad99e6137e0f6e50",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-black-beach-hoodie",
@@ -3024,7 +3084,7 @@
         {
           "sku": "LGV-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32918,
@@ -3033,7 +3093,7 @@
         {
           "sku": "LGV-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32919,
@@ -3042,7 +3102,7 @@
         {
           "sku": "LGV-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32920,
@@ -3051,7 +3111,7 @@
         {
           "sku": "LGV-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32921,
@@ -3060,7 +3120,7 @@
         {
           "sku": "LGV-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32922,
@@ -3069,7 +3129,7 @@
         {
           "sku": "LGV-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32902,
@@ -3078,7 +3138,7 @@
         {
           "sku": "LGV-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32903,
@@ -3087,7 +3147,7 @@
         {
           "sku": "LGV-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32904,
@@ -3096,7 +3156,7 @@
         {
           "sku": "LGV-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32905,
@@ -3105,7 +3165,7 @@
         {
           "sku": "LGV-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32906,
@@ -3114,7 +3174,7 @@
         {
           "sku": "LGV-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32910,
@@ -3123,7 +3183,7 @@
         {
           "sku": "LGV-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32911,
@@ -3132,7 +3192,7 @@
         {
           "sku": "LGV-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32912,
@@ -3141,7 +3201,7 @@
         {
           "sku": "LGV-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32913,
@@ -3150,14 +3210,20 @@
         {
           "sku": "LGV-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5ab45d97dbbb9095afd",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc5ab45d97dbbb9095afd"
+      "printify_product_id": "6aefc5ab45d97dbbb9095afd",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-black-mauna-kea-hoodie",
@@ -3205,7 +3271,7 @@
         {
           "sku": "LGV-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123875,
@@ -3214,7 +3280,7 @@
         {
           "sku": "LGV-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123859,
@@ -3223,7 +3289,7 @@
         {
           "sku": "LGV-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123843,
@@ -3232,7 +3298,7 @@
         {
           "sku": "LGV-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123891,
@@ -3241,7 +3307,7 @@
         {
           "sku": "LGV-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123811,
@@ -3250,7 +3316,7 @@
         {
           "sku": "LGV-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123880,
@@ -3259,7 +3325,7 @@
         {
           "sku": "LGV-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123864,
@@ -3268,7 +3334,7 @@
         {
           "sku": "LGV-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123848,
@@ -3277,7 +3343,7 @@
         {
           "sku": "LGV-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123896,
@@ -3286,7 +3352,7 @@
         {
           "sku": "LGV-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123816,
@@ -3295,7 +3361,7 @@
         {
           "sku": "LGV-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123996,
@@ -3304,7 +3370,7 @@
         {
           "sku": "LGV-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123981,
@@ -3313,7 +3379,7 @@
         {
           "sku": "LGV-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123966,
@@ -3322,7 +3388,7 @@
         {
           "sku": "LGV-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 124011,
@@ -3331,14 +3397,20 @@
         {
           "sku": "LGV-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5aeffdb88d5690cdac2",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5aeffdb88d5690cdac2"
+      "printify_product_id": "6aefc5aeffdb88d5690cdac2",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-lava-guava-black-blanket",
@@ -3455,7 +3527,7 @@
         {
           "sku": "FPX-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18100,
@@ -3464,7 +3536,7 @@
         {
           "sku": "FPX-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18101,
@@ -3473,7 +3545,7 @@
         {
           "sku": "FPX-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18102,
@@ -3482,7 +3554,7 @@
         {
           "sku": "FPX-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18103,
@@ -3491,7 +3563,7 @@
         {
           "sku": "FPX-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18104,
@@ -3500,7 +3572,7 @@
         {
           "sku": "FPX-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 103362,
@@ -3509,7 +3581,7 @@
         {
           "sku": "FPX-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 103363,
@@ -3518,7 +3590,7 @@
         {
           "sku": "FPX-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 103364,
@@ -3527,7 +3599,7 @@
         {
           "sku": "FPX-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 103365,
@@ -3536,7 +3608,7 @@
         {
           "sku": "FPX-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 103366,
@@ -3545,7 +3617,7 @@
         {
           "sku": "FPX-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18540,
@@ -3554,7 +3626,7 @@
         {
           "sku": "FPX-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18541,
@@ -3563,7 +3635,7 @@
         {
           "sku": "FPX-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18542,
@@ -3572,7 +3644,7 @@
         {
           "sku": "FPX-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18543,
@@ -3581,14 +3653,20 @@
         {
           "sku": "FPX-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5b040b32fadb80b4100",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc5b040b32fadb80b4100"
+      "printify_product_id": "6aefc5b040b32fadb80b4100",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fpx-long-sleeve",
@@ -3636,7 +3714,7 @@
         {
           "sku": "FPX-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24993,
@@ -3645,7 +3723,7 @@
         {
           "sku": "FPX-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24992,
@@ -3654,7 +3732,7 @@
         {
           "sku": "FPX-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24991,
@@ -3663,7 +3741,7 @@
         {
           "sku": "FPX-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24994,
@@ -3672,7 +3750,7 @@
         {
           "sku": "FPX-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24995,
@@ -3681,7 +3759,7 @@
         {
           "sku": "FPX-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24998,
@@ -3690,7 +3768,7 @@
         {
           "sku": "FPX-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24997,
@@ -3699,7 +3777,7 @@
         {
           "sku": "FPX-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24996,
@@ -3708,7 +3786,7 @@
         {
           "sku": "FPX-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 24999,
@@ -3717,7 +3795,7 @@
         {
           "sku": "FPX-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25000,
@@ -3726,7 +3804,7 @@
         {
           "sku": "FPX-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25078,
@@ -3735,7 +3813,7 @@
         {
           "sku": "FPX-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25077,
@@ -3744,7 +3822,7 @@
         {
           "sku": "FPX-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25076,
@@ -3753,7 +3831,7 @@
         {
           "sku": "FPX-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25079,
@@ -3762,14 +3840,20 @@
         {
           "sku": "FPX-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc5b3ad99e6137e0f6e61"
+      "printify_product_id": "6aefc5b3ad99e6137e0f6e61",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fpx-beach-hoodie",
@@ -3906,7 +3990,7 @@
         {
           "sku": "FPX-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32918,
@@ -3915,7 +3999,7 @@
         {
           "sku": "FPX-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32919,
@@ -3924,7 +4008,7 @@
         {
           "sku": "FPX-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32920,
@@ -3933,7 +4017,7 @@
         {
           "sku": "FPX-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32921,
@@ -3942,7 +4026,7 @@
         {
           "sku": "FPX-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32922,
@@ -3951,7 +4035,7 @@
         {
           "sku": "FPX-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32902,
@@ -3960,7 +4044,7 @@
         {
           "sku": "FPX-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32903,
@@ -3969,7 +4053,7 @@
         {
           "sku": "FPX-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32904,
@@ -3978,7 +4062,7 @@
         {
           "sku": "FPX-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32905,
@@ -3987,7 +4071,7 @@
         {
           "sku": "FPX-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32906,
@@ -3996,7 +4080,7 @@
         {
           "sku": "FPX-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32910,
@@ -4005,7 +4089,7 @@
         {
           "sku": "FPX-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32911,
@@ -4014,7 +4098,7 @@
         {
           "sku": "FPX-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32912,
@@ -4023,7 +4107,7 @@
         {
           "sku": "FPX-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32913,
@@ -4032,14 +4116,20 @@
         {
           "sku": "FPX-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5b735d2671b2405ca58",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc5b735d2671b2405ca58"
+      "printify_product_id": "6aefc5b735d2671b2405ca58",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fpx-mauna-kea-hoodie",
@@ -4087,7 +4177,7 @@
         {
           "sku": "FPX-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123875,
@@ -4096,7 +4186,7 @@
         {
           "sku": "FPX-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123859,
@@ -4105,7 +4195,7 @@
         {
           "sku": "FPX-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123843,
@@ -4114,7 +4204,7 @@
         {
           "sku": "FPX-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123891,
@@ -4123,7 +4213,7 @@
         {
           "sku": "FPX-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123811,
@@ -4132,7 +4222,7 @@
         {
           "sku": "FPX-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123880,
@@ -4141,7 +4231,7 @@
         {
           "sku": "FPX-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123864,
@@ -4150,7 +4240,7 @@
         {
           "sku": "FPX-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123848,
@@ -4159,7 +4249,7 @@
         {
           "sku": "FPX-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123896,
@@ -4168,7 +4258,7 @@
         {
           "sku": "FPX-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123816,
@@ -4177,7 +4267,7 @@
         {
           "sku": "FPX-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123996,
@@ -4186,7 +4276,7 @@
         {
           "sku": "FPX-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123981,
@@ -4195,7 +4285,7 @@
         {
           "sku": "FPX-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123966,
@@ -4204,7 +4294,7 @@
         {
           "sku": "FPX-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 124011,
@@ -4213,14 +4303,20 @@
         {
           "sku": "FPX-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5bab04fd1a7ef05b74c"
+      "printify_product_id": "6aefc5bab04fd1a7ef05b74c",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-fpx-blanket",
@@ -4337,7 +4433,7 @@
         {
           "sku": "MTL-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18100,
@@ -4346,7 +4442,7 @@
         {
           "sku": "MTL-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18101,
@@ -4355,7 +4451,7 @@
         {
           "sku": "MTL-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18102,
@@ -4364,7 +4460,7 @@
         {
           "sku": "MTL-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18103,
@@ -4373,7 +4469,7 @@
         {
           "sku": "MTL-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18104,
@@ -4382,7 +4478,7 @@
         {
           "sku": "MTL-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 103362,
@@ -4391,7 +4487,7 @@
         {
           "sku": "MTL-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 103363,
@@ -4400,7 +4496,7 @@
         {
           "sku": "MTL-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 103364,
@@ -4409,7 +4505,7 @@
         {
           "sku": "MTL-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 103365,
@@ -4418,7 +4514,7 @@
         {
           "sku": "MTL-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 103366,
@@ -4427,7 +4523,7 @@
         {
           "sku": "MTL-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18540,
@@ -4436,7 +4532,7 @@
         {
           "sku": "MTL-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18541,
@@ -4445,7 +4541,7 @@
         {
           "sku": "MTL-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18542,
@@ -4454,7 +4550,7 @@
         {
           "sku": "MTL-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18543,
@@ -4463,14 +4559,20 @@
         {
           "sku": "MTL-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5bc40b32fadb80b410e",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc5bc40b32fadb80b410e"
+      "printify_product_id": "6aefc5bc40b32fadb80b410e",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-moon-tea-long-sleeve",
@@ -4518,7 +4620,7 @@
         {
           "sku": "MTL-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24993,
@@ -4527,7 +4629,7 @@
         {
           "sku": "MTL-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24992,
@@ -4536,7 +4638,7 @@
         {
           "sku": "MTL-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24991,
@@ -4545,7 +4647,7 @@
         {
           "sku": "MTL-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24994,
@@ -4554,7 +4656,7 @@
         {
           "sku": "MTL-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24995,
@@ -4563,7 +4665,7 @@
         {
           "sku": "MTL-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24998,
@@ -4572,7 +4674,7 @@
         {
           "sku": "MTL-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24997,
@@ -4581,7 +4683,7 @@
         {
           "sku": "MTL-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24996,
@@ -4590,7 +4692,7 @@
         {
           "sku": "MTL-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 24999,
@@ -4599,7 +4701,7 @@
         {
           "sku": "MTL-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25000,
@@ -4608,7 +4710,7 @@
         {
           "sku": "MTL-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25078,
@@ -4617,7 +4719,7 @@
         {
           "sku": "MTL-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25077,
@@ -4626,7 +4728,7 @@
         {
           "sku": "MTL-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25076,
@@ -4635,7 +4737,7 @@
         {
           "sku": "MTL-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25079,
@@ -4644,14 +4746,20 @@
         {
           "sku": "MTL-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc5bfad99e6137e0f6e6a"
+      "printify_product_id": "6aefc5bfad99e6137e0f6e6a",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-moon-tea-beach-hoodie",
@@ -4788,7 +4896,7 @@
         {
           "sku": "MTL-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32918,
@@ -4797,7 +4905,7 @@
         {
           "sku": "MTL-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32919,
@@ -4806,7 +4914,7 @@
         {
           "sku": "MTL-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32920,
@@ -4815,7 +4923,7 @@
         {
           "sku": "MTL-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32921,
@@ -4824,7 +4932,7 @@
         {
           "sku": "MTL-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32922,
@@ -4833,7 +4941,7 @@
         {
           "sku": "MTL-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32902,
@@ -4842,7 +4950,7 @@
         {
           "sku": "MTL-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32903,
@@ -4851,7 +4959,7 @@
         {
           "sku": "MTL-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32904,
@@ -4860,7 +4968,7 @@
         {
           "sku": "MTL-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32905,
@@ -4869,7 +4977,7 @@
         {
           "sku": "MTL-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32906,
@@ -4878,7 +4986,7 @@
         {
           "sku": "MTL-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32910,
@@ -4887,7 +4995,7 @@
         {
           "sku": "MTL-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32911,
@@ -4896,7 +5004,7 @@
         {
           "sku": "MTL-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32912,
@@ -4905,7 +5013,7 @@
         {
           "sku": "MTL-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32913,
@@ -4914,14 +5022,20 @@
         {
           "sku": "MTL-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc5c4ad99e6137e0f6e70"
+      "printify_product_id": "6aefc5c4ad99e6137e0f6e70",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-moon-tea-mauna-kea-hoodie",
@@ -4969,7 +5083,7 @@
         {
           "sku": "MTL-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123875,
@@ -4978,7 +5092,7 @@
         {
           "sku": "MTL-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123859,
@@ -4987,7 +5101,7 @@
         {
           "sku": "MTL-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123843,
@@ -4996,7 +5110,7 @@
         {
           "sku": "MTL-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123891,
@@ -5005,7 +5119,7 @@
         {
           "sku": "MTL-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123811,
@@ -5014,7 +5128,7 @@
         {
           "sku": "MTL-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123880,
@@ -5023,7 +5137,7 @@
         {
           "sku": "MTL-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123864,
@@ -5032,7 +5146,7 @@
         {
           "sku": "MTL-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123848,
@@ -5041,7 +5155,7 @@
         {
           "sku": "MTL-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123896,
@@ -5050,7 +5164,7 @@
         {
           "sku": "MTL-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123816,
@@ -5059,7 +5173,7 @@
         {
           "sku": "MTL-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123996,
@@ -5068,7 +5182,7 @@
         {
           "sku": "MTL-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123981,
@@ -5077,7 +5191,7 @@
         {
           "sku": "MTL-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123966,
@@ -5086,7 +5200,7 @@
         {
           "sku": "MTL-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 124011,
@@ -5095,14 +5209,20 @@
         {
           "sku": "MTL-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5c6ad99e6137e0f6e72"
+      "printify_product_id": "6aefc5c6ad99e6137e0f6e72",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-moon-tea-blanket",
@@ -5219,7 +5339,7 @@
         {
           "sku": "TTL-TEE-18100",
           "title": "Black / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18100,
@@ -5228,7 +5348,7 @@
         {
           "sku": "TTL-TEE-18101",
           "title": "Black / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18101,
@@ -5237,7 +5357,7 @@
         {
           "sku": "TTL-TEE-18102",
           "title": "Black / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18102,
@@ -5246,7 +5366,7 @@
         {
           "sku": "TTL-TEE-18103",
           "title": "Black / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18103,
@@ -5255,7 +5375,7 @@
         {
           "sku": "TTL-TEE-18104",
           "title": "Black / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18104,
@@ -5264,7 +5384,7 @@
         {
           "sku": "TTL-TEE-103362",
           "title": "Solid Athletic Grey / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 103362,
@@ -5273,7 +5393,7 @@
         {
           "sku": "TTL-TEE-103363",
           "title": "Solid Athletic Grey / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 103363,
@@ -5282,7 +5402,7 @@
         {
           "sku": "TTL-TEE-103364",
           "title": "Solid Athletic Grey / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 103364,
@@ -5291,7 +5411,7 @@
         {
           "sku": "TTL-TEE-103365",
           "title": "Solid Athletic Grey / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 103365,
@@ -5300,7 +5420,7 @@
         {
           "sku": "TTL-TEE-103366",
           "title": "Solid Athletic Grey / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 103366,
@@ -5309,7 +5429,7 @@
         {
           "sku": "TTL-TEE-18540",
           "title": "White / S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18540,
@@ -5318,7 +5438,7 @@
         {
           "sku": "TTL-TEE-18541",
           "title": "White / M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18541,
@@ -5327,7 +5447,7 @@
         {
           "sku": "TTL-TEE-18542",
           "title": "White / L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18542,
@@ -5336,7 +5456,7 @@
         {
           "sku": "TTL-TEE-18543",
           "title": "White / XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18543,
@@ -5345,14 +5465,20 @@
         {
           "sku": "TTL-TEE-18544",
           "title": "White / 2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "active": true,
           "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
           "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
-      "printify_product_id": "6aefc5c9ad99e6137e0f6e77"
+      "printify_product_id": "6aefc5c9ad99e6137e0f6e77",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-thorny-toad-long-sleeve",
@@ -5400,7 +5526,7 @@
         {
           "sku": "TTL-LS-24993",
           "title": "Athletic Heather / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24993,
@@ -5409,7 +5535,7 @@
         {
           "sku": "TTL-LS-24992",
           "title": "Athletic Heather / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24992,
@@ -5418,7 +5544,7 @@
         {
           "sku": "TTL-LS-24991",
           "title": "Athletic Heather / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24991,
@@ -5427,7 +5553,7 @@
         {
           "sku": "TTL-LS-24994",
           "title": "Athletic Heather / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24994,
@@ -5436,7 +5562,7 @@
         {
           "sku": "TTL-LS-24995",
           "title": "Athletic Heather / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24995,
@@ -5445,7 +5571,7 @@
         {
           "sku": "TTL-LS-24998",
           "title": "Black / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24998,
@@ -5454,7 +5580,7 @@
         {
           "sku": "TTL-LS-24997",
           "title": "Black / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24997,
@@ -5463,7 +5589,7 @@
         {
           "sku": "TTL-LS-24996",
           "title": "Black / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24996,
@@ -5472,7 +5598,7 @@
         {
           "sku": "TTL-LS-24999",
           "title": "Black / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 24999,
@@ -5481,7 +5607,7 @@
         {
           "sku": "TTL-LS-25000",
           "title": "Black / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25000,
@@ -5490,7 +5616,7 @@
         {
           "sku": "TTL-LS-25078",
           "title": "White / S",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25078,
@@ -5499,7 +5625,7 @@
         {
           "sku": "TTL-LS-25077",
           "title": "White / M",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25077,
@@ -5508,7 +5634,7 @@
         {
           "sku": "TTL-LS-25076",
           "title": "White / L",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25076,
@@ -5517,7 +5643,7 @@
         {
           "sku": "TTL-LS-25079",
           "title": "White / XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25079,
@@ -5526,14 +5652,20 @@
         {
           "sku": "TTL-LS-25080",
           "title": "White / 2XL",
-          "price_cents": 3200,
+          "price_cents": 2699,
           "active": true,
           "printify_product_id": "6aefc5ccffdb88d5690cdad4",
           "printify_variant_id": 25080,
           "cost_cents": 2125
         }
       ],
-      "printify_product_id": "6aefc5ccffdb88d5690cdad4"
+      "printify_product_id": "6aefc5ccffdb88d5690cdad4",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-thorny-toad-beach-hoodie",
@@ -5670,7 +5802,7 @@
         {
           "sku": "TTL-KIL-32918",
           "title": "Black / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32918,
@@ -5679,7 +5811,7 @@
         {
           "sku": "TTL-KIL-32919",
           "title": "Black / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32919,
@@ -5688,7 +5820,7 @@
         {
           "sku": "TTL-KIL-32920",
           "title": "Black / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32920,
@@ -5697,7 +5829,7 @@
         {
           "sku": "TTL-KIL-32921",
           "title": "Black / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32921,
@@ -5706,7 +5838,7 @@
         {
           "sku": "TTL-KIL-32922",
           "title": "Black / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32922,
@@ -5715,7 +5847,7 @@
         {
           "sku": "TTL-KIL-32902",
           "title": "Sport Grey / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32902,
@@ -5724,7 +5856,7 @@
         {
           "sku": "TTL-KIL-32903",
           "title": "Sport Grey / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32903,
@@ -5733,7 +5865,7 @@
         {
           "sku": "TTL-KIL-32904",
           "title": "Sport Grey / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32904,
@@ -5742,7 +5874,7 @@
         {
           "sku": "TTL-KIL-32905",
           "title": "Sport Grey / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32905,
@@ -5751,7 +5883,7 @@
         {
           "sku": "TTL-KIL-32906",
           "title": "Sport Grey / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32906,
@@ -5760,7 +5892,7 @@
         {
           "sku": "TTL-KIL-32910",
           "title": "White / S",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32910,
@@ -5769,7 +5901,7 @@
         {
           "sku": "TTL-KIL-32911",
           "title": "White / M",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32911,
@@ -5778,7 +5910,7 @@
         {
           "sku": "TTL-KIL-32912",
           "title": "White / L",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32912,
@@ -5787,7 +5919,7 @@
         {
           "sku": "TTL-KIL-32913",
           "title": "White / XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32913,
@@ -5796,14 +5928,20 @@
         {
           "sku": "TTL-KIL-32914",
           "title": "White / 2XL",
-          "price_cents": 4800,
+          "price_cents": 2999,
           "active": true,
           "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
           "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
-      "printify_product_id": "6aefc5d1ffdb88d5690cdad7"
+      "printify_product_id": "6aefc5d1ffdb88d5690cdad7",
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-thorny-toad-mauna-kea-hoodie",
@@ -5851,7 +5989,7 @@
         {
           "sku": "TTL-MK-123875",
           "title": "Black / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123875,
@@ -5860,7 +5998,7 @@
         {
           "sku": "TTL-MK-123859",
           "title": "Black / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123859,
@@ -5869,7 +6007,7 @@
         {
           "sku": "TTL-MK-123843",
           "title": "Black / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123843,
@@ -5878,7 +6016,7 @@
         {
           "sku": "TTL-MK-123891",
           "title": "Black / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123891,
@@ -5887,7 +6025,7 @@
         {
           "sku": "TTL-MK-123811",
           "title": "Black / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123811,
@@ -5896,7 +6034,7 @@
         {
           "sku": "TTL-MK-123880",
           "title": "Grey Heather / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123880,
@@ -5905,7 +6043,7 @@
         {
           "sku": "TTL-MK-123864",
           "title": "Grey Heather / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123864,
@@ -5914,7 +6052,7 @@
         {
           "sku": "TTL-MK-123848",
           "title": "Grey Heather / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123848,
@@ -5923,7 +6061,7 @@
         {
           "sku": "TTL-MK-123896",
           "title": "Grey Heather / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123896,
@@ -5932,7 +6070,7 @@
         {
           "sku": "TTL-MK-123816",
           "title": "Grey Heather / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123816,
@@ -5941,7 +6079,7 @@
         {
           "sku": "TTL-MK-123996",
           "title": "White / S",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123996,
@@ -5950,7 +6088,7 @@
         {
           "sku": "TTL-MK-123981",
           "title": "White / M",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123981,
@@ -5959,7 +6097,7 @@
         {
           "sku": "TTL-MK-123966",
           "title": "White / L",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123966,
@@ -5968,7 +6106,7 @@
         {
           "sku": "TTL-MK-124011",
           "title": "White / XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 124011,
@@ -5977,14 +6115,20 @@
         {
           "sku": "TTL-MK-123936",
           "title": "White / 2XL",
-          "price_cents": 6800,
+          "price_cents": 5699,
           "active": true,
           "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
           "printify_variant_id": 123936,
           "cost_cents": 3794
         }
       ],
-      "printify_product_id": "6aefc5d5ffdb88d5690cdad9"
+      "printify_product_id": "6aefc5d5ffdb88d5690cdad9",
+      "printify_shipping": {
+        "provider_id": 39,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "logo-thorny-toad-blanket",
@@ -6091,11 +6235,17 @@
         {
           "sku": "GOODS-MAGNET",
           "title": "Default",
-          "price_cents": 1600,
+          "price_cents": 499,
           "printify_product_id": "6b1abfe46c35dba46e065350",
           "printify_variant_id": 62035
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 479,
+        "additional_cents": 69,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "freshness-sticker",
@@ -6133,11 +6283,17 @@
         {
           "sku": "GOODS-STICKER",
           "title": "Default",
-          "price_cents": 1200,
+          "price_cents": 199,
           "printify_product_id": "6b1abfedd0a3a6c351054037",
           "printify_variant_id": 45750
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 459,
+        "additional_cents": 9,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "skin-eats-tote",
@@ -6175,11 +6331,17 @@
         {
           "sku": "GOODS-TOTE",
           "title": "Default",
-          "price_cents": 2800,
+          "price_cents": 1299,
           "printify_product_id": "6b1abff2a0877283a80dfbb5",
           "printify_variant_id": 101409
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 495,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "no-zombie-creams-cap",
@@ -6214,17 +6376,23 @@
           "6b1abff5a0877283a80dfbb7",
           "6b1ac07bd0a3a6c35105436a"
         ],
-        "held": "base cost is more than half the price; kept Coming soon"
+        "held": "held by Jessie as Coming soon (base cost over half the old price); repriced Dec 10 2026 to base cost x 1.25, can go live on his word"
       },
       "variants": [
         {
           "sku": "GOODS-ZOMBIECAP",
           "title": "Default",
-          "price_cents": 3400,
+          "price_cents": 2699,
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 509,
+        "additional_cents": 219,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "keep-it-cold-cooler-bag",
@@ -6262,11 +6430,17 @@
         {
           "sku": "GOODS-COOLER",
           "title": "Default",
-          "price_cents": 5200,
+          "price_cents": 3099,
           "printify_product_id": "6b1ac07fdf244e8775054c80",
           "printify_variant_id": 80176
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 679,
+        "additional_cents": 299,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "keep-it-cold-tumbler",
@@ -6300,17 +6474,23 @@
           "6b1abffcff4ae7fa7d0133f8",
           "6b1ac07dc13b2d7a5409255e"
         ],
-        "held": "base cost is more than half the price; kept Coming soon"
+        "held": "held by Jessie as Coming soon (base cost over half the old price); repriced Dec 10 2026 to base cost x 1.25, can go live on his word"
       },
       "variants": [
         {
           "sku": "GOODS-TUMBLER",
           "title": "Default",
-          "price_cents": 3800,
+          "price_cents": 2799,
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 669,
+        "additional_cents": 299,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fridge-club-tee",
@@ -6348,35 +6528,35 @@
         {
           "sku": "GOODS-FCTEE-S",
           "title": "S",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
           "printify_variant_id": 18540
         },
         {
           "sku": "GOODS-FCTEE-M",
           "title": "M",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
           "printify_variant_id": 18541
         },
         {
           "sku": "GOODS-FCTEE-L",
           "title": "L",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
           "printify_variant_id": 18542
         },
         {
           "sku": "GOODS-FCTEE-XL",
           "title": "XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
           "printify_variant_id": 18543
         },
         {
           "sku": "GOODS-FCTEE-2XL",
           "title": "2XL",
-          "price_cents": 2800,
+          "price_cents": 1799,
           "printify_product_id": "6b1ac0009b819e4fe20cb8ff",
           "printify_variant_id": 18544
         }
@@ -6404,6 +6584,12 @@
             "2XL"
           ]
         ]
+      },
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 799,
+        "additional_cents": 240,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
       }
     },
     {
@@ -6442,11 +6628,17 @@
         {
           "sku": "GOODS-POSTER",
           "title": "Default",
-          "price_cents": 2400,
+          "price_cents": 799,
           "printify_product_id": "6b1ac006df244e877505495b",
           "printify_variant_id": 43135
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 699,
+        "additional_cents": 99,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fruity-puppy-dad-cap",
@@ -6479,17 +6671,23 @@
         "printify_product_ids": [
           "6b1ac009ff4ae7fa7d013405"
         ],
-        "held": "base cost is more than half the price; kept Coming soon"
+        "held": "held by Jessie as Coming soon (base cost over half the old price); repriced Dec 10 2026 to base cost x 1.25, can go live on his word"
       },
       "variants": [
         {
           "sku": "GOODS-FPCAP",
           "title": "Default",
-          "price_cents": 3400,
+          "price_cents": 2699,
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 509,
+        "additional_cents": 219,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "keep-it-cold-mug",
@@ -6527,11 +6725,17 @@
         {
           "sku": "GOODS2-MUG",
           "title": "Default",
-          "price_cents": 1800,
+          "price_cents": 899,
           "printify_product_id": "6b1ac00c9b819e4fe20cb90f",
           "printify_variant_id": 72183
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 729,
+        "additional_cents": 309,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fridge-club-socks",
@@ -6569,11 +6773,17 @@
         {
           "sku": "GOODS2-SOCKS",
           "title": "One size",
-          "price_cents": 2600,
+          "price_cents": 1499,
           "printify_product_id": "6b1ac00f0e029f9c640480eb",
           "printify_variant_id": 71924
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 499,
+        "additional_cents": 190,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "freshness-beach-towel",
@@ -6611,11 +6821,17 @@
         {
           "sku": "GOODS2-TOWEL",
           "title": "Default",
-          "price_cents": 5200,
+          "price_cents": 2999,
           "printify_product_id": "6b1ac012dc3ae6129b00df9d",
           "printify_variant_id": 44444
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 399,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "no-zombie-creams-crewneck",
@@ -6654,39 +6870,45 @@
         {
           "sku": "GOODS2-CREW-S",
           "title": "S",
-          "price_cents": 4200,
+          "price_cents": 2599,
           "printify_product_id": "6b1ac0160e029f9c640480f1",
           "printify_variant_id": 25386
         },
         {
           "sku": "GOODS2-CREW-M",
           "title": "M",
-          "price_cents": 4200,
+          "price_cents": 2599,
           "printify_product_id": "6b1ac0160e029f9c640480f1",
           "printify_variant_id": 25417
         },
         {
           "sku": "GOODS2-CREW-L",
           "title": "L",
-          "price_cents": 4200,
+          "price_cents": 2599,
           "printify_product_id": "6b1ac0160e029f9c640480f1",
           "printify_variant_id": 25448
         },
         {
           "sku": "GOODS2-CREW-XL",
           "title": "XL",
-          "price_cents": 4200,
+          "price_cents": 2599,
           "printify_product_id": "6b1ac0160e029f9c640480f1",
           "printify_variant_id": 25479
         },
         {
           "sku": "GOODS2-CREW-2XL",
           "title": "2XL",
-          "price_cents": 4200,
+          "price_cents": 2599,
           "printify_product_id": "6b1ac0160e029f9c640480f1",
           "printify_variant_id": 25510
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 879,
+        "additional_cents": 209,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "cranberry-hibiscus-pillow",
@@ -6724,11 +6946,17 @@
         {
           "sku": "GOODS2-PILLOW",
           "title": "Default",
-          "price_cents": 3600,
+          "price_cents": 2099,
           "printify_product_id": "6b1ac01adc3ae6129b00dfa4",
           "printify_variant_id": 41521
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 1019,
+        "additional_cents": 979,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "wasteland-ipo-sticker",
@@ -6767,11 +6995,17 @@
         {
           "sku": "GOODS2-WIPO",
           "title": "Default",
-          "price_cents": 700,
+          "price_cents": 299,
           "printify_product_id": "6b1ac01d0e029f9c640480f7",
           "printify_variant_id": 45752
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 459,
+        "additional_cents": 9,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "wasteland-toad-sticker",
@@ -6810,11 +7044,17 @@
         {
           "sku": "GOODS2-WTOAD",
           "title": "Default",
-          "price_cents": 700,
+          "price_cents": 299,
           "printify_product_id": "6b1ac01fd181b042ff0b3337",
           "printify_variant_id": 45752
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 459,
+        "additional_cents": 9,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "papaya-sticker",
@@ -6853,11 +7093,17 @@
         {
           "sku": "GOODS2-PAPAYA",
           "title": "Default",
-          "price_cents": 700,
+          "price_cents": 299,
           "printify_product_id": "6b1ac022fc35c1ee4102b15a",
           "printify_variant_id": 45752
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 459,
+        "additional_cents": 9,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "lilikoi-sticker",
@@ -6896,11 +7142,17 @@
         {
           "sku": "GOODS2-LILIKOI",
           "title": "Default",
-          "price_cents": 700,
+          "price_cents": 299,
           "printify_product_id": "6b1ac0249b819e4fe20cb928",
           "printify_variant_id": 45752
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 459,
+        "additional_cents": 9,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "jar-stack-canvas",
@@ -6939,11 +7191,17 @@
         {
           "sku": "GOODS2-CANVAS",
           "title": "Default",
-          "price_cents": 4400,
+          "price_cents": 1999,
           "printify_product_id": "6b1ac027d0a3a6c35105405e",
           "printify_variant_id": 82218
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 1009,
+        "additional_cents": 339,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "keep-it-cold-beanie",
@@ -6982,11 +7240,17 @@
         {
           "sku": "GOODS2-BEANIE",
           "title": "Default",
-          "price_cents": 3400,
+          "price_cents": 1999,
           "printify_product_id": "6b1ac02adc3ae6129b00dfbb",
           "printify_variant_id": 118271
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 509,
+        "additional_cents": 219,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "cranberry-hibiscus-print",
@@ -7025,11 +7289,17 @@
         {
           "sku": "GOODS2-HIBPRINT",
           "title": "Default",
-          "price_cents": 2000,
+          "price_cents": 1099,
           "printify_product_id": "6b1ac02dc13b2d7a54092240",
           "printify_variant_id": 114557
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 699,
+        "additional_cents": 99,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fresh-batch-print",
@@ -7068,11 +7338,17 @@
         {
           "sku": "GOODS2-BATCHPRINT",
           "title": "Default",
-          "price_cents": 2000,
+          "price_cents": 1099,
           "printify_product_id": "6b1ac030d0a3a6c35105406b",
           "printify_variant_id": 114557
         }
-      ]
+      ],
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 699,
+        "additional_cents": 99,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "keep-it-cold-flip-flops",
@@ -7111,7 +7387,7 @@
         {
           "sku": "SHOES-FLIP-S",
           "title": "S",
-          "price_cents": 3200,
+          "price_cents": 1599,
           "active": false,
           "printify_product_id": "6b1ac034c13b2d7a5409224b",
           "printify_variant_id": 72175
@@ -7119,7 +7395,7 @@
         {
           "sku": "SHOES-FLIP-M",
           "title": "M",
-          "price_cents": 3200,
+          "price_cents": 1599,
           "active": false,
           "printify_product_id": "6b1ac034c13b2d7a5409224b",
           "printify_variant_id": 72176
@@ -7127,13 +7403,19 @@
         {
           "sku": "SHOES-FLIP-L",
           "title": "L",
-          "price_cents": 3200,
+          "price_cents": 1599,
           "active": false,
           "printify_product_id": "6b1ac034c13b2d7a5409224b",
           "printify_variant_id": 72177
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 99,
+        "first_cents": 639,
+        "additional_cents": 519,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fruit-stand-slides",
@@ -7174,7 +7456,7 @@
         {
           "sku": "SHOES-SLIDE-M8",
           "title": "Men's 8",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac037d5b05f3cf001b372",
           "printify_variant_id": 87872
@@ -7182,7 +7464,7 @@
         {
           "sku": "SHOES-SLIDE-M9",
           "title": "Men's 9",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac037d5b05f3cf001b372",
           "printify_variant_id": 87873
@@ -7190,7 +7472,7 @@
         {
           "sku": "SHOES-SLIDE-M10",
           "title": "Men's 10",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac037d5b05f3cf001b372",
           "printify_variant_id": 87876
@@ -7198,7 +7480,7 @@
         {
           "sku": "SHOES-SLIDE-M11",
           "title": "Men's 11",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac037d5b05f3cf001b372",
           "printify_variant_id": 87877
@@ -7206,7 +7488,7 @@
         {
           "sku": "SHOES-SLIDE-M12",
           "title": "Men's 12",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac037d5b05f3cf001b372",
           "printify_variant_id": 87878
@@ -7214,7 +7496,7 @@
         {
           "sku": "SHOES-SLIDE-W6",
           "title": "Women's 6",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac039d5b05f3cf001b374",
           "printify_variant_id": 87887
@@ -7222,7 +7504,7 @@
         {
           "sku": "SHOES-SLIDE-W7",
           "title": "Women's 7",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac039d5b05f3cf001b374",
           "printify_variant_id": 87888
@@ -7230,7 +7512,7 @@
         {
           "sku": "SHOES-SLIDE-W8",
           "title": "Women's 8",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac039d5b05f3cf001b374",
           "printify_variant_id": 87889
@@ -7238,7 +7520,7 @@
         {
           "sku": "SHOES-SLIDE-W9",
           "title": "Women's 9",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac039d5b05f3cf001b374",
           "printify_variant_id": 87890
@@ -7246,13 +7528,19 @@
         {
           "sku": "SHOES-SLIDE-W10",
           "title": "Women's 10",
-          "price_cents": 7600,
+          "price_cents": 4699,
           "active": false,
           "printify_product_id": "6b1ac039d5b05f3cf001b374",
           "printify_variant_id": 87891
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 107,
+        "first_cents": 919,
+        "additional_cents": 509,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fridge-club-high-tops",
@@ -7297,19 +7585,19 @@
         {
           "sku": "SHOES-HITOP-M8",
           "title": "Men's 8",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false
         },
         {
           "sku": "SHOES-HITOP-M9",
           "title": "Men's 9",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false
         },
         {
           "sku": "SHOES-HITOP-M10",
           "title": "Men's 10",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac03e9b819e4fe20cb959",
           "printify_variant_id": 76232
@@ -7317,7 +7605,7 @@
         {
           "sku": "SHOES-HITOP-M11",
           "title": "Men's 11",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac03e9b819e4fe20cb959",
           "printify_variant_id": 76234
@@ -7325,7 +7613,7 @@
         {
           "sku": "SHOES-HITOP-M12",
           "title": "Men's 12",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac03e9b819e4fe20cb959",
           "printify_variant_id": 76236
@@ -7333,7 +7621,7 @@
         {
           "sku": "SHOES-HITOP-W6",
           "title": "Women's 6",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac040da29ef677207ce36",
           "printify_variant_id": 76184
@@ -7341,7 +7629,7 @@
         {
           "sku": "SHOES-HITOP-W7",
           "title": "Women's 7",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac040da29ef677207ce36",
           "printify_variant_id": 76186
@@ -7349,7 +7637,7 @@
         {
           "sku": "SHOES-HITOP-W8",
           "title": "Women's 8",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac040da29ef677207ce36",
           "printify_variant_id": 76188
@@ -7357,7 +7645,7 @@
         {
           "sku": "SHOES-HITOP-W9",
           "title": "Women's 9",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac040da29ef677207ce36",
           "printify_variant_id": 76190
@@ -7365,13 +7653,19 @@
         {
           "sku": "SHOES-HITOP-W10",
           "title": "Women's 10",
-          "price_cents": 7200,
+          "price_cents": 4199,
           "active": false,
           "printify_product_id": "6b1ac040da29ef677207ce36",
           "printify_variant_id": 76192
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 90,
+        "first_cents": 1739,
+        "additional_cents": 1669,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     },
     {
       "id": "fruit-night-low-tops",
@@ -7416,19 +7710,19 @@
         {
           "sku": "SHOES-LOTOP-M8",
           "title": "Men's 8",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false
         },
         {
           "sku": "SHOES-LOTOP-M9",
           "title": "Men's 9",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false
         },
         {
           "sku": "SHOES-LOTOP-M10",
           "title": "Men's 10",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac044d181b042ff0b339c",
           "printify_variant_id": 74615
@@ -7436,7 +7730,7 @@
         {
           "sku": "SHOES-LOTOP-M11",
           "title": "Men's 11",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac044d181b042ff0b339c",
           "printify_variant_id": 74617
@@ -7444,7 +7738,7 @@
         {
           "sku": "SHOES-LOTOP-M12",
           "title": "Men's 12",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac044d181b042ff0b339c",
           "printify_variant_id": 74618
@@ -7452,7 +7746,7 @@
         {
           "sku": "SHOES-LOTOP-W6",
           "title": "Women's 6",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac047c13b2d7a540922e2",
           "printify_variant_id": 76204
@@ -7460,7 +7754,7 @@
         {
           "sku": "SHOES-LOTOP-W7",
           "title": "Women's 7",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac047c13b2d7a540922e2",
           "printify_variant_id": 76206
@@ -7468,7 +7762,7 @@
         {
           "sku": "SHOES-LOTOP-W8",
           "title": "Women's 8",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac047c13b2d7a540922e2",
           "printify_variant_id": 76208
@@ -7476,7 +7770,7 @@
         {
           "sku": "SHOES-LOTOP-W9",
           "title": "Women's 9",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac047c13b2d7a540922e2",
           "printify_variant_id": 76210
@@ -7484,13 +7778,19 @@
         {
           "sku": "SHOES-LOTOP-W10",
           "title": "Women's 10",
-          "price_cents": 6400,
+          "price_cents": 3799,
           "active": false,
           "printify_product_id": "6b1ac047c13b2d7a540922e2",
           "printify_variant_id": 76212
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "printify_shipping": {
+        "provider_id": 90,
+        "first_cents": 1739,
+        "additional_cents": 1739,
+        "source": "Printify US shipping profile, Dec 10 2026 (fallback only; checkout asks Printify live)"
+      }
     }
   ]
 }

@@ -194,7 +194,7 @@ Drop `--dry-run` to create it. The title slugs to the catalog id, so the factory
 | jar-label-poster | Jar Label Poster | $24 | poster-jar-labels-11x14.png | matte vertical poster, 11x14 |
 | fruity-puppy-dad-cap | Fruity Puppy Dad Cap | $34 | dadcap-fruity-puppy-4x1.75.png | embroidered dad hat, White (red-pink thread) |
 
-Merch ships free (the store charges no shipping on it), so Printify's shipping comes out of the margin. Stickers and magnets lose money at 50% off once shipping is counted.
+Merch no longer ships free: since Dec 10, 2026 checkout charges the customer Printify's shipping (see "Pricing and shipping" below). The prices in the tables in this file are the original list prices; the current ones are in the Pricing and shipping table.
 
 ## Goods batch 2 and Shoes (Dec 10, 2026)
 
@@ -232,8 +232,7 @@ Shoes:
 | fridge-club-high-tops | $72 | shoes/hightops-fridge-club-pattern-15x15.png | high top canvas sneakers, bp 837 (women's 834), Smart Printee | $32.84 seen on Printify | men's blueprint 837, women's 834; shipping about $17.39 extra; seamless pattern goes on every panel |
 | fruit-night-low-tops | $64 | shoes/lowtops-fruit-night-pattern-15x15.png | low top canvas sneakers, bp 767 (women's 835), Smart Printee | $30.38 seen on Printify | men's blueprint 767, women's 835; shipping about $17.39 extra; seamless pattern goes on every panel |
 
-Shoes ship free too, so with Printify shipping ($6-17 a pair) they lose money at 50% off. Consider leaving shoes out of
-FRIENDS+FOUNDERS or raising shoe prices before they go live.
+Shoes are not discounted (FRIENDS+FOUNDERS is skin products only) and shoe shipping is charged to the customer like all merch.
 
 ## Goods live status (Dec 10, 2026)
 
@@ -244,7 +243,88 @@ live variants carry `printify_product_id` / `printify_variant_id`. Magnet went t
 - Live (base cost at most half the price): magnet, freshness sticker, tote, Fridge Club tee (Bella+Canvas 3001, bp 12, not bp 6),
   jar label poster, cooler bag (bp 1042 insulated polyester lunch bag, all-over print; bp 760 cost $38.10), and all 13 batch-2 goods.
   Socks are one size in Printify, so the listing has one `One size` variant (`GOODS2-SOCKS`).
-- Held as Coming soon (base cost over half the price, prices unchanged): both dad caps (bp 1447 embroidered, $21.36 vs $17),
+- Held as Coming soon (base cost was over half the original price; now repriced, see Pricing and shipping): both dad caps (bp 1447 embroidered, $21.36 vs $17),
   tumbler (bp 353 $24.97, bp 1927 $21.79, vs $19).
 - Shoes: Printify products exist (design on every print area) but stay Coming soon until Jessie decides how they work with
   FRIENDS+FOUNDERS. Sneaker Men's 8 and 9 have no exact Printify size (8.5 and 9.5 exist) and are unmapped.
+
+## Pricing and shipping (Dec 10, 2026)
+
+**Price rule (Jessie):** price = Printify base cost of the item's MOST expensive variant x 1.25 (25% over cost), rounded UP to the
+next .99. One price per item. Shipping is not in the price: the customer pays it (below). Applies to every merch item that has
+Printify data; items with none (the old `fp-*` and the draft Logo beach hoodies and blankets) keep their prices. Skin cream,
+botanicals and promo logic are untouched. To reprice, pull the variant costs from the Printify product (`cost`, in cents), take the max.
+
+**Shipping on merch (Jessie, Dec 10 2026: "charge for shipping using Printify's rates"):** merch is drop shipped by Printify, which bills
+the shop for postage, so checkout passes it to the customer. `lib/printify-shipping.js`, called from `createStripeSession`
+(cart and `/buy/<sku>` both):
+
+1. For every line with `fulfiller: "printify"` it asks Printify for a live quote, `POST /v1/shops/{PRINTIFY_SHOP_ID}/orders/shipping.json`
+   with the cart's `printify_product_id` / `printify_variant_id` / quantity and `address_to: { country: "US" }`.
+   Printify's US rates do not vary by state (checked AZ, HI, AK, NY), so no address is needed before Stripe; checkout ships to the US only.
+2. The Printify `standard` rate (cents) becomes one Stripe `shipping_options` fixed-amount "Shipping" line, added to any fixed shipping
+   (the free sample's $5). Shipping is never discounted. Subscriptions (The Fridge Club) and botanical-only carts are unchanged (no merch, no change).
+3. Fallback if Printify is down, slow (8 s timeout) or the token is missing: each product's `printify_shipping` (US profile:
+   `first_cents`, `additional_cents`, from `GET /catalog/blueprints/{bp}/print_providers/{pp}/shipping.json`, largest across sizes) is used:
+   per product first item + (qty - 1) x additional, products add up (separate parcels), plus Printify's flat 40 cents per order.
+   This matches live quotes for single-size items and runs a little high for small sizes. If an item has neither ids nor a profile, checkout
+   adds no shipping for it. If a quote is impossible, checkout returns 503 rather than charging nothing.
+4. `PRINTIFY_TOKEN` and `PRINTIFY_SHOP_ID` stay server-side (Vercel env, same ones the fulfillment adapter uses). Nothing is sent to the browser or to Stripe.
+5. Refresh `printify_shipping` on a product whenever its Printify product changes (blueprint, provider, variants).
+
+Current prices (old price, highest-variant base cost, new price):
+
+| id | old | base cost (max) | new price | status |
+|---|---|---|---|---|
+| logo-fruity-puppy-original-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-fruity-puppy-original-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-fruity-puppy-original-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-fruity-puppy-original-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| logo-lava-guava-pink-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-lava-guava-pink-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-lava-guava-pink-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-lava-guava-pink-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| logo-lava-guava-black-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-lava-guava-black-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-lava-guava-black-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-lava-guava-black-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| logo-fpx-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-fpx-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-fpx-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-fpx-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| logo-moon-tea-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-moon-tea-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-moon-tea-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-moon-tea-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| logo-thorny-toad-tee | $28.00 | $13.85 | $17.99 | live |
+| logo-thorny-toad-long-sleeve | $32.00 | $21.25 | $26.99 | live |
+| logo-thorny-toad-kilauea-hoodie | $48.00 | $23.89 | $29.99 | live |
+| logo-thorny-toad-mauna-kea-hoodie | $68.00 | $44.92 | $56.99 | live |
+| keep-it-cold-magnet | $16.00 | $3.25 | $4.99 | live |
+| freshness-sticker | $12.00 | $1.58 | $1.99 | live |
+| skin-eats-tote | $28.00 | $9.67 | $12.99 | live |
+| no-zombie-creams-cap | $34.00 | $21.36 | $26.99 | Coming soon |
+| keep-it-cold-cooler-bag | $52.00 | $24.60 | $30.99 | live |
+| keep-it-cold-tumbler | $38.00 | $21.79 | $27.99 | Coming soon |
+| fridge-club-tee | $28.00 | $13.85 | $17.99 | live |
+| jar-label-poster | $24.00 | $5.92 | $7.99 | live |
+| fruity-puppy-dad-cap | $34.00 | $21.36 | $26.99 | Coming soon |
+| keep-it-cold-mug | $18.00 | $6.40 | $8.99 | live |
+| fridge-club-socks | $26.00 | $11.37 | $14.99 | live |
+| freshness-beach-towel | $52.00 | $23.70 | $29.99 | live |
+| no-zombie-creams-crewneck | $42.00 | $20.63 | $25.99 | live |
+| cranberry-hibiscus-pillow | $36.00 | $16.64 | $20.99 | live |
+| wasteland-ipo-sticker | $7.00 | $2.00 | $2.99 | live |
+| wasteland-toad-sticker | $7.00 | $2.00 | $2.99 | live |
+| papaya-sticker | $7.00 | $2.00 | $2.99 | live |
+| lilikoi-sticker | $7.00 | $2.00 | $2.99 | live |
+| jar-stack-canvas | $44.00 | $15.95 | $19.99 | live |
+| keep-it-cold-beanie | $34.00 | $15.26 | $19.99 | live |
+| cranberry-hibiscus-print | $20.00 | $8.25 | $10.99 | live |
+| fresh-batch-print | $20.00 | $8.25 | $10.99 | live |
+| keep-it-cold-flip-flops | $32.00 | $12.29 | $15.99 | Coming soon |
+| fruit-stand-slides | $76.00 | $36.95 | $46.99 | Coming soon |
+| fridge-club-high-tops | $72.00 | $32.84 | $41.99 | Coming soon |
+| fruit-night-low-tops | $64.00 | $30.38 | $37.99 | Coming soon |
+
+No-zombie caps, tumbler and the 4 shoes stay Coming soon until Jessie says go. The tumbler is priced from the cheaper Printify product (bp 1927, $21.79).

@@ -104,7 +104,7 @@ test('jar + merch with the code: both lines sent, discount attached (Stripe coup
   assert.equal(cap[0].get('line_items[0][price_data][product]'), 'fp_botanical_original');
   assert.equal(cap[0].get('line_items[1][price_data][product]'), null);
   assert.ok(cap[0].get('line_items[1][price_data][product_data][name]'));
-  assert.equal(cap[0].get('line_items[1][price_data][unit_amount]'), '1800');
+  assert.equal(cap[0].get('line_items[1][price_data][unit_amount]'), '899'); // mug repriced Dec 10 2026 (Printify base cost x 1.25)
   assert.equal(cap[0].get('discounts[0][promotion_code]'), PROMO);
 });
 
