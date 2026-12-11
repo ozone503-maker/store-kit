@@ -6,8 +6,8 @@ function esc(s) {
   return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
 
-export function GET(request) {
-  const limited = rateLimit(request, { limit: 60 });
+export async function GET(request) {
+  const limited = await rateLimit(request, { limit: 300, name: 'product' });
   if (limited) return limited;
 
   const url = new URL(request.url);
@@ -15,7 +15,9 @@ export function GET(request) {
   const brand = url.searchParams.get('brand') || undefined;
   if (!id) return new Response('Missing product id', { status: 400 });
 
-  const { catalog, config } = loadStore(brand);
+  let store;
+  try { store = loadStore(brand); } catch { return new Response('Product not found', { status: 404 }); }
+  const { catalog, config } = store;
   const product = catalog.products.find((p) => p.id === id);
   if (!product) return new Response('Product not found', { status: 404 });
 
@@ -73,7 +75,8 @@ ${suggestHtml}
 <footer class="fp-foot"><a id="back" href="../">Back to shop</a>${brand || /brobots|kudoken/.test(url.hostname) ? '' : SOCIAL_HTML}</footer>
 <script>
 const BASE = location.pathname.startsWith('/store') ? '/store' : '';
-const brand = new URLSearchParams(location.search).get('brand') || (location.hostname.includes('kudoken') ? 'kudoken' : location.hostname.includes('brobots') ? 'brobots' : '');
+const rawBrand = new URLSearchParams(location.search).get('brand');
+const brand = (/^[a-z0-9-]{1,40}$/i.test(rawBrand || '') ? rawBrand : '') || (location.hostname.includes('kudoken') ? 'kudoken' : location.hostname.includes('brobots') ? 'brobots' : '');
 const brandQ = brand ? '?brand=' + brand : '';
 document.getElementById('css').href = BASE + '/store.css';
 document.getElementById('shop').href = BASE + '/' + brandQ;

@@ -9,7 +9,9 @@ import type { NextRequest } from "next/server";
 
 export function middleware(request: NextRequest) {
   const key = process.env.FP_PROXY_KEY;
-  if (key && request.method === "POST" && request.nextUrl.pathname === "/store/api/subscribe") {
+  const p = request.nextUrl.pathname;
+  // Also forward the visitor IP for the checkout API and direct-buy links, so their per-IP rate limits work.
+  if (key && ((request.method === "POST" && (p === "/store/api/subscribe" || p === "/store/api/checkout")) || (request.method === "GET" && p.startsWith("/store/buy/")))) {
     const headers = new Headers(request.headers);
     const ip = (request.headers.get("x-forwarded-for") || request.headers.get("x-real-ip") || "").split(",")[0].trim();
     headers.set("x-fp-client-ip", ip);
@@ -20,5 +22,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/store/api/subscribe"],
+  matcher: ["/store/api/subscribe", "/store/api/checkout", "/store/buy/:path*"],
 };

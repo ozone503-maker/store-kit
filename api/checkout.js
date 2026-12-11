@@ -65,7 +65,8 @@ export function validateItems(body, catalog, maxQty) {
     }
     if (!found || found.variant.active === false) return { error: 'An item in your cart is no longer available' };
     const total = (merged.get(sku)?.quantity || 0) + qty;
-    if (total > maxQty) return { error: `Maximum ${maxQty} per item` };
+    const cap = Number.isInteger(found.product.max_qty_per_order) ? Math.min(maxQty, found.product.max_qty_per_order) : maxQty;
+    if (total > cap) return { error: `Maximum ${cap} per item` };
     merged.set(sku, { ...found, quantity: total });
   }
   const lines = [...merged.values()];
@@ -78,8 +79,8 @@ export function validateItems(body, catalog, maxQty) {
   return { lines };
 }
 
-export async function POST(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl } = {}) {
-  const limited = rateLimit(request, { limit: 20 });
+export async function POST(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl, rateStore } = {}) {
+  const limited = await rateLimit(request, { limit: 20, name: 'checkout', deps: { store: rateStore } });
   if (limited) return limited;
 
   const stripeKey = process.env.STRIPE_SECRET_KEY;

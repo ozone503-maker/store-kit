@@ -28,7 +28,8 @@ function brandFromHost() {
   if (h.includes('kudoken')) return 'kudoken';
   return '';
 }
-const brand = params.get('brand') || brandFromHost();
+const safeBrand = v => /^[a-z0-9-]{1,40}$/i.test(v || '') ? v : '';
+const brand = safeBrand(params.get('brand')) || brandFromHost();
 const brandQ = brand ? '?brand=' + brand : '';
 const homes = { brobots: 'https://brobots.space', kudoken: 'https://kudoken.space' };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

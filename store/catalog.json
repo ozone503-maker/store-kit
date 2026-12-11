@@ -214,6 +214,7 @@
     },
     {
       "id": "free-sample",
+      "max_qty_per_order": 1,
       "title": "Free Sample",
       "brand": "Fruity Puppy",
       "type": "Skincare",

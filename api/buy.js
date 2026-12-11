@@ -22,8 +22,8 @@ const redirect = (location, extra = {}) => new Response(null, {
   headers: { Location: location, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', ...extra },
 });
 
-export async function GET(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl } = {}) {
-  const limited = rateLimit(request, { limit: 20 });
+export async function GET(request, { fetchImpl = fetch, printifyFetchImpl = fetchImpl, rateStore } = {}) {
+  const limited = await rateLimit(request, { limit: 20, name: 'buy', deps: { store: rateStore } });
   if (limited) return limited;
 
   const url = new URL(request.url);

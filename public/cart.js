@@ -6,7 +6,9 @@ function brandFromHost() {
   if (h.includes('kudoken')) return 'kudoken';
   return '';
 }
-const BRAND = params.get('brand') || brandFromHost();
+// The brand comes from the URL, so it is allowlisted (letters, digits, dashes) before it is ever put in markup.
+const cartSafeBrand = v => /^[a-z0-9-]{1,40}$/i.test(v || '') ? v : '';
+const BRAND = cartSafeBrand(params.get('brand')) || brandFromHost();
 const brandQ = BRAND ? '?brand=' + BRAND : '';
 const CART_KEY = 'store-cart-' + (BRAND || 'default');
 const CODE_KEY = CART_KEY + '-code';
@@ -49,6 +51,7 @@ function saveCart(cart) {
   render();
 }
 function money(cents) { return '$' + (cents / 100).toFixed(2); }
+const cartEsc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function findVariant(sku) {
   if (!catalog) return null;
   for (const p of catalog.products) {
@@ -137,7 +140,7 @@ function render() {
   let sub = 0;
   const html = cart.map((item, i) => {
     const hit = findVariant(item.sku);
-    const title = hit ? `${hit.product.title}, ${hit.variant.title}` : item.sku;
+    const title = cartEsc(hit ? `${hit.product.title}, ${hit.variant.title}` : item.sku);
     const gone = !hit || hit.variant.available === false;
     const price = hit ? hit.variant.price_cents : 0;
     if (hit && hit.variant.available !== false) sub += price * (item.quantity || 1);
@@ -145,7 +148,7 @@ function render() {
       <div><b>${title}</b><div>${gone ? '<span class="stock-out">Out of stock, please remove</span>' : money(price) + (hit?.product.subscription ? ' a month' : '')}</div></div>
       <div class="qty">
         <button type="button" data-qty="${i}" data-d="-1">−</button>
-        <span>${item.quantity || 1}</span>
+        <span>${cartEsc(Number.isInteger(item.quantity) ? item.quantity : 1)}</span>
         <button type="button" data-qty="${i}" data-d="1">+</button>
         <button type="button" data-remove="${i}">Remove</button>
       </div>
@@ -162,7 +165,7 @@ function render() {
   const pageSug = document.getElementById('cart-page-suggest');
   const sugHtml = suggestions().map(p => {
     const v = p.variants[0];
-    return `<div class="suggest"><b>${p.title}</b> <span>${money(v.price_cents)}</span> <button type="button" data-add-sku="${v.sku}">Add</button></div>`;
+    return `<div class="suggest"><b>${cartEsc(p.title)}</b> <span>${money(v.price_cents)}</span> <button type="button" data-add-sku="${cartEsc(v.sku)}">Add</button></div>`;
   }).join('');
   const block = sugHtml ? `<p class="suggest-label">Suggested</p>${sugHtml}` : '';
   if (sug) sug.innerHTML = block;

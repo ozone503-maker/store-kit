@@ -21,7 +21,7 @@
 <script>
 const BASE = location.pathname.startsWith('/store') ? '/store' : '';
 const params = new URLSearchParams(location.search);
-const brand = params.get('brand') || (location.hostname.includes('brobots') ? 'brobots' : '');
+const brand = (/^[a-z0-9-]{1,40}$/i.test(params.get('brand') || '') ? params.get('brand') : '') || (location.hostname.includes('brobots') ? 'brobots' : '');
 const key = 'store-cart-' + (brand || 'default');
 localStorage.removeItem(key);
 if (brand) document.querySelectorAll('.fp-social').forEach(el => el.remove());
