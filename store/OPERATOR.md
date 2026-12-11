@@ -33,7 +33,7 @@ Every store already has:
 - Order confirmation at `/confirmation`
 - Stripe checkout
 
-To add a brand: create `store/brands/<brand>/catalog.json` and `config.json`, then mount `/store` with `?brand=<brand>` or hostname detection. Cart, suggestions, and confirmation come with it.
+To add a brand: create `store/brands/<brand>/catalog.json` and `config.json`, then mount `/store` with `?brand=<brand>` or hostname detection. Set `config.home` to the brand website. Home and the logo read it from the catalog. A shop linked straight at `https://fruity-puppy-store.vercel.app/?brand=<brand>` (the brand site does not mount `/store`) needs that Vercel origin in `allowed_origins` and `"mount_path": ""`, or Stripe sends the shopper to a 404. Cart, suggestions, and confirmation come with it.
 
 ## Mockups: the characters wear the gear
 

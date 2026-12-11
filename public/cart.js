@@ -37,9 +37,26 @@ else document.querySelectorAll('.fp-social').forEach(el => el.remove());
 
 // Shop and Back to shop links go to the store root (/store on fruitypuppy.com), not the site homepage.
 document.querySelectorAll('a[data-shop-home]').forEach(a => { a.href = (BASE || '/') + brandQ; });
-// Home and the logo go to the brand's own site homepage.
+// Home and the logo go to the brand's own site. config.home (from the catalog) wins.
+// The map below only covers the gap before the catalog loads.
+const THEME_COLOR = /^#[0-9a-fA-F]{3,8}$/;
+function applyBrandTheme(theme) {
+  if (!theme || typeof theme !== 'object') return;
+  const root = document.documentElement;
+  for (const [key, name] of [['accent', '--accent'], ['on_accent', '--on-accent'], ['ink', '--ink'], ['paper', '--paper'], ['muted', '--muted'], ['line', '--line']]) {
+    if (THEME_COLOR.test(theme[key] || '')) root.style.setProperty(name, theme[key]);
+  }
+}
+function applySiteHome(url) {
+  if (!url) return;
+  try {
+    const u = new URL(url, location.origin);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return;
+  } catch { return; }
+  document.querySelectorAll('a[data-site-home]').forEach(a => { a.href = url; });
+}
 const SITE_HOME = { brobots: 'https://brobots.space/', kudoken: 'https://kudoken.space/' }[BRAND] || (BASE ? '/' : 'https://www.fruitypuppy.com/');
-document.querySelectorAll('a[data-site-home]').forEach(a => { a.href = SITE_HOME; });
+applySiteHome(SITE_HOME);
 
 function getCart() {
   try { return JSON.parse(localStorage.getItem(CART_KEY) || '[]'); } catch { return []; }
@@ -225,5 +242,12 @@ document.addEventListener('click', e => {
   if (e.target.id === 'cart-page-checkout') checkout();
 });
 
-fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => { catalog = data; render(); }).catch(() => render());
+fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => {
+  catalog = data;
+  if (BRAND && data.store) {
+    applyBrandTheme(data.store.theme);
+    if (data.store.home) applySiteHome(data.store.home);
+  }
+  render();
+}).catch(() => render());
 render();

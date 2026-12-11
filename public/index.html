@@ -30,7 +30,23 @@ function brandFromHost() {
 }
 const brand = params.get('brand') || brandFromHost();
 const brandQ = brand ? '?brand=' + brand : '';
-const homes = { brobots: 'https://brobots.space', kudoken: 'https://kudoken.space' };
+const homes = { brobots: 'https://brobots.space/', kudoken: 'https://kudoken.space/' };
+const THEME_COLOR = /^#[0-9a-fA-F]{3,8}$/;
+function applyBrandTheme(theme) {
+  if (!theme || typeof theme !== 'object') return;
+  const root = document.documentElement;
+  for (const [key, name] of [['accent', '--accent'], ['on_accent', '--on-accent'], ['ink', '--ink'], ['paper', '--paper'], ['muted', '--muted'], ['line', '--line']]) {
+    if (THEME_COLOR.test(theme[key] || '')) root.style.setProperty(name, theme[key]);
+  }
+}
+function applySiteHome(url) {
+  if (!url) return;
+  try {
+    const u = new URL(url, location.origin);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return;
+  } catch { return; }
+  document.querySelectorAll('a[data-site-home]').forEach(a => { a.href = url; });
+}
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const money = c => '$' + (c / 100).toFixed(2).replace(/\.00$/, '');
 const imgSrc = u => /^https?:/.test(u) ? u : `${BASE}/${u}`;
@@ -42,10 +58,15 @@ function genericGrid(data, shop) {
   shop.innerHTML = '<div class="grid"></div>';
   const grid = shop.querySelector('.grid');
   data.products.forEach(p => {
-    const v = p.variants[0];
-    const price = v.price_cents ? '$' + (v.price_cents / 100).toFixed(2) : '$5 shipping';
+    const soon = p.coming_soon || p.draft || !buyable(p).length;
+    const v = buyable(p)[0] || (p.variants && p.variants[0]) || {};
+    const price = v.price_cents ? '$' + (v.price_cents / 100).toFixed(2) : '';
+    const img = p.images && p.images[0] ? `<a href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}"></a>` : '';
+    const action = soon
+      ? '<button class="add" type="button" disabled>Coming soon</button>'
+      : `<button class="add" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
     const card = document.createElement('div'); card.className = 'card';
-    card.innerHTML = `<h3><a href="${href(p)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p><p class="price">${price}</p><button class="add" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
+    card.innerHTML = `${img}<h3><a href="${href(p)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p><p class="price">${price}</p>${action}`;
     grid.appendChild(card);
   });
 }
@@ -177,9 +198,17 @@ fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => {
   if (logo && data.store) logo.textContent = data.store.name;
   const tag = document.getElementById('tagline');
   if (tag && data.store) tag.textContent = data.store.tagline || '';
-  const home = homes[brand] || 'https://fruitypuppy.com';
+  const home = (brand && data.store && data.store.home) || homes[brand] || 'https://www.fruitypuppy.com/';
+  if (brand && data.store) {
+    applyBrandTheme(data.store.theme);
+    if (data.store.home) applySiteHome(data.store.home);
+  }
   const foot = document.querySelector('.fp-foot');
-  if (foot && brand) foot.innerHTML = `<p>${esc(data.store?.tagline)}</p><p><a href="${home}">${home.replace('https://', '')}</a></p>`;
+  if (foot && brand) {
+    let label = home;
+    try { label = new URL(home).host; } catch {}
+    foot.innerHTML = `<p>${esc(data.store?.tagline)}</p><p><a href="${esc(home)}">${esc(label)}</a></p>`;
+  }
   const shop = document.getElementById('shop');
   if (brand) genericGrid(data, shop); else fruityPuppy(data, shop);
 }).catch(() => { document.getElementById('shop').textContent = 'The shop did not load. Refresh the page to try again.'; });

@@ -1,6 +1,7 @@
 {
   "name": "Brobots",
   "tagline": "Official Brobots merch. Built by robots, worn by humans.",
+  "home": "https://brobots.space/",
   "currency": "usd",
   "theme": {
     "accent": "#0ea5e9",

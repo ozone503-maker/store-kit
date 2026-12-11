@@ -21,7 +21,13 @@
 <script>
 const BASE = location.pathname.startsWith('/store') ? '/store' : '';
 const params = new URLSearchParams(location.search);
-const brand = params.get('brand') || (location.hostname.includes('brobots') ? 'brobots' : '');
+function brandFromHost() {
+  const h = location.hostname;
+  if (h.includes('brobots')) return 'brobots';
+  if (h.includes('kudoken')) return 'kudoken';
+  return '';
+}
+const brand = params.get('brand') || brandFromHost();
 const key = 'store-cart-' + (brand || 'default');
 localStorage.removeItem(key);
 if (brand) document.querySelectorAll('.fp-social').forEach(el => el.remove());
@@ -67,13 +73,33 @@ if (id && id !== '{CHECKOUT_SESSION_ID}') {
 } else { show('none'); }
 const q = brand ? '?brand=' + brand : '';
 document.querySelectorAll('a[data-shop-home]').forEach(a => { a.href = (BASE || '/') + q; });
+const THEME_COLOR = /^#[0-9a-fA-F]{3,8}$/;
+function applyBrandTheme(theme) {
+  if (!theme || typeof theme !== 'object') return;
+  const root = document.documentElement;
+  for (const [key, name] of [['accent', '--accent'], ['on_accent', '--on-accent'], ['ink', '--ink'], ['paper', '--paper'], ['muted', '--muted'], ['line', '--line']]) {
+    if (THEME_COLOR.test(theme[key] || '')) root.style.setProperty(name, theme[key]);
+  }
+}
+function applySiteHome(url) {
+  if (!url) return;
+  try {
+    const u = new URL(url, location.origin);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return;
+  } catch { return; }
+  document.querySelectorAll('a[data-site-home]').forEach(a => { a.href = url; });
+}
 const SITE_HOME = { brobots: 'https://brobots.space/', kudoken: 'https://kudoken.space/' }[brand] || (BASE ? '/' : 'https://www.fruitypuppy.com/');
-document.querySelectorAll('a[data-site-home]').forEach(a => { a.href = SITE_HOME; });
+applySiteHome(SITE_HOME);
 fetch(BASE + '/api/catalog' + q).then(r => r.json()).then(data => {
   const name = data.store && data.store.name;
   if (name) {
     document.getElementById('logo').textContent = name;
     document.title = 'Thank you · ' + name;
+  }
+  if (brand && data.store) {
+    applyBrandTheme(data.store.theme);
+    if (data.store.home) applySiteHome(data.store.home);
   }
 }).catch(() => {});
 </script>

@@ -1,6 +1,7 @@
 {
   "name": "Fruity Puppy",
   "tagline": "Fresh fruit skin nutrition from Hawaiʻi.",
+  "home": "https://www.fruitypuppy.com/",
   "currency": "usd",
   "theme": {
     "accent": "#c45c4a",

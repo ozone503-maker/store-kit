@@ -1,6 +1,17 @@
 import { SOCIAL_HTML } from '../lib/social-html.js';
+import { publicHome } from '../lib/commerce.js';
 import { loadStore } from '../lib/store.js';
 import { rateLimit } from '../lib/rate.js';
+
+const THEME_COLOR = /^#[0-9a-fA-F]{3,8}$/;
+function themeStyle(theme) {
+  if (!theme) return '';
+  const decls = [
+    ['accent', '--accent'], ['on_accent', '--on-accent'], ['ink', '--ink'],
+    ['paper', '--paper'], ['muted', '--muted'], ['line', '--line'],
+  ].flatMap(([key, name]) => THEME_COLOR.test(theme[key] || '') ? [`${name}:${theme[key]}`] : []);
+  return decls.length ? `<style>:root{${decls.join(';')}}</style>` : '';
+}
 
 function esc(s) {
   return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -46,17 +57,19 @@ export function GET(request) {
       }).join('')}</div></section>`
     : '';
 
+  const home = publicHome(config.home) || 'https://www.fruitypuppy.com/';
   const html = `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(product.title)} · ${esc(config.name || 'Shop')}</title>
 <meta name="description" content="${esc((product.description || '').slice(0, 160))}">
 <link id="css" rel="stylesheet" href="../store.css">
+${themeStyle(brand ? config.theme : null)}
 </head>
 <body class="${brand || /brobots|kudoken/.test(url.hostname) ? '' : 'fp'}">
 <header class="fp-head">
-  <a class="fp-logo" id="home" href="https://www.fruitypuppy.com/" data-site-home>${esc(config.name || 'Shop')}</a>
-  <nav><a href="https://www.fruitypuppy.com/" data-site-home>Home</a> <a id="shop" href="../">Shop</a> <a id="cart-link" href="../cart/">Cart</a></nav>
+  <a class="fp-logo" id="home" href="${esc(home)}" data-site-home>${esc(config.name || 'Shop')}</a>
+  <nav><a href="${esc(home)}" data-site-home>Home</a> <a id="shop" href="../">Shop</a> <a id="cart-link" href="../cart/">Cart</a></nav>
 </header>
 <main class="product">
   <div class="images">${images || '<p>No photos yet</p>'}</div>

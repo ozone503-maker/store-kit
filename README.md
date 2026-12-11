@@ -11,6 +11,8 @@ One store program for every brand: storefront, cart, Stripe Checkout, order book
 | Fruity Puppy (default) | https://www.fruitypuppy.com/store | `store/catalog.json` + `store/config.json` | `ozone503-maker/fruity-puppy` (Next.js rewrites) |
 | Brobots | https://brobots.space/store | `store/brands/brobots/` | `ozone503-maker/brobots-space-academy` (`vercel.json`, `?brand=brobots`) |
 | Kudoken | https://kudoken.space/store | `store/brands/kudoken/` | `ozone503-maker/kudoken` (`vercel.json`, `?brand=kudoken`) |
+| How Bout Wow | https://fruity-puppy-store.vercel.app/?brand=howboutwow | `store/brands/howboutwow/` | Wix links here directly (`https://www.howboutwow.com`). Pre-launch. |
+| The Noll Road | https://fruity-puppy-store.vercel.app/?brand=nollroad | `store/brands/nollroad/` | Wix links here directly (`https://www.thenollroad.com`). Pre-launch. Logo still to come. |
 
 Bots: read this file, then `store/OPERATOR.md`, before touching anything. Order and email details are in
 `store/ORDERS.md`; the email list is in `store/SUBSCRIBERS.md`.
@@ -85,7 +87,9 @@ The mount rules for a brand site are in [`mount/`](mount/README.md) (Next.js and
 1. **Folder**: create `store/brands/<brand>/` (lowercase, no spaces; this is the `?brand=` value).
 2. **`config.json`**: copy `store/brands/brobots/config.json` and change:
    - `name`, `tagline`, `currency`, `theme` colours
-   - `allowed_origins`: every origin that will mount the store (e.g. `https://example.com`, `https://www.example.com`)
+   - `home`: the brand's own website. Home and the logo read this from the catalog. Do not hard-code it in the storefront.
+   - `allowed_origins`: every origin that will host the shopper during checkout. A site that mounts `/store` lists itself. A site that only links to `https://fruity-puppy-store.vercel.app/?brand=<brand>` lists that Vercel origin (first), or Stripe sends success and cancel to a 404.
+   - `mount_path`: omit it when the shop lives at `/store` on the brand site. Set it to `""` when the shop is served at the root of `allowed_origins` (the direct Vercel link).
    - `shipping.options`, `free_over_cents`, `countries`
    - `checkout.promo_codes`, `checkout.automatic_tax`
    - `default_fulfiller` and `fulfillers` (see below)
@@ -120,7 +124,7 @@ The mount rules for a brand site are in [`mount/`](mount/README.md) (Next.js and
 | Setting | Where | Notes |
 |---------|-------|-------|
 | Products, SKUs, prices, images | `catalog.json` | Prices in cents. |
-| Name, theme, shipping, origins | `config.json` | `allowed_origins` controls where `/buy` sends the customer back to. |
+| Name, theme, shipping, origins | `config.json` | `allowed_origins` controls where `/buy` and Checkout send the customer back to. `home` is the brand website (Home and the logo). `mount_path: ""` means the shop is at the origin root, not under `/store`. |
 | Stripe account | `STRIPE_SECRET_KEY` | **One key for every brand today** (Fight Church Media, `acct_1D1Gw8FbLd9Fo05X`). A store on its own Stripe account needs a small code change (per-brand key env + its own webhook secret). |
 | Printify shop | `config.fulfillers.printify.token_env` / `shop_id_env` | Names of the env vars to read. Default `PRINTIFY_TOKEN` / `PRINTIFY_SHOP_ID`. A brand can point at its own, e.g. `PRINTIFY_SHOP_ID_BROBOTS`. |
 | 3PL email | `THREEPL_EMAIL` | Only default-brand (`warehouse`, manual) lines go to the 3PL (`lib/orders.js` `THREEPL_BRAND`). Fruity Puppy: RX Star, info@rxstarusa.com. |
