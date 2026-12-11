@@ -13,13 +13,17 @@ export const isSubscriptionCart = lines => lines.some(l => l.product.subscriptio
 // The client may hint which allowed origin and whether the store is mounted at /store.
 export function redirectUrls(config, brand, hint) {
   const allowed = config.allowed_origins || [];
+  // Brands mounted on their own site live under /store. A direct shop on this
+  // deployment sets mount_path to "" so a rejected hint returns to the Vercel
+  // origin root. /store on that origin 404s, and so does the brand's own site
+  // when it only links here instead of mounting the store.
   let origin = allowed[0];
-  let base = '/store';
+  let base = config.mount_path === '' ? '' : '/store';
   try {
     const u = new URL(hint);
     if (allowed.includes(u.origin)) {
       origin = u.origin;
-      base = u.pathname.startsWith('/store/') ? '/store' : '';
+      base = (u.pathname === '/store' || u.pathname.startsWith('/store/')) ? '/store' : '';
     }
   } catch {}
   const q = brand ? `?brand=${encodeURIComponent(brand)}` : '';

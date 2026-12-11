@@ -1,6 +1,7 @@
 {
   "name": "Kudoken",
   "tagline": "Play. Earn. Spend. #EnergyIsCurrency",
+  "home": "https://kudoken.space/",
   "currency": "usd",
   "theme": {
     "accent": "#3b82f6",

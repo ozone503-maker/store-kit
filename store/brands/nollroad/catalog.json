@@ -1,0 +1,453 @@
+{
+  "products": [
+    {
+      "id": "nollroad-tee",
+      "title": "The Noll Road Tee",
+      "brand": "The Noll Road",
+      "type": "Apparel",
+      "collection": "Standard",
+      "description": "A lightweight unisex staple tee for The Noll Road, in Steelers black or gold. Coming soon, and not for sale until the shirt exists in Printify. Gavin Dawson's Pittsburgh Steelers podcast.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "tee",
+        "merch",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-long-sleeve",
+        "nollroad-hoodie-kilauea"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Tee size chart",
+        "note": "Unisex. Measurements are garment width and length, in inches. If you are between sizes, size up.",
+        "headers": [
+          "Size",
+          "Chest",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Unisex Softstyle / staple tee (lightweight)",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "Dec 10 2026 Fruity Puppy logo tee: highest variant cost $13.85 x 1.25 = $17.3125, rounded up to $17.99. Placeholder until this listing has its own Printify costs."
+      },
+      "variants": [
+        {
+          "sku": "TNR-TEE-BLACK",
+          "title": "Black",
+          "price_cents": 1799,
+          "active": false
+        },
+        {
+          "sku": "TNR-TEE-GOLD",
+          "title": "Gold",
+          "price_cents": 1799,
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "nollroad-long-sleeve",
+      "title": "The Noll Road Long Sleeve",
+      "brand": "The Noll Road",
+      "type": "Apparel",
+      "collection": "Standard",
+      "description": "A unisex long sleeve in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "long-sleeve",
+        "merch",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-tee"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Long sleeve size chart",
+        "note": "Unisex. Chest and body length in inches. Sleeve is shoulder to cuff.",
+        "headers": [
+          "Size",
+          "Chest",
+          "Length",
+          "Sleeve"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28",
+            "33"
+          ],
+          [
+            "M",
+            "20",
+            "29",
+            "34"
+          ],
+          [
+            "L",
+            "22",
+            "30",
+            "35"
+          ],
+          [
+            "XL",
+            "24",
+            "31",
+            "36"
+          ],
+          [
+            "2XL",
+            "26",
+            "32",
+            "37"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Unisex long sleeve tee",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "Dec 10 2026 Fruity Puppy logo long sleeve: highest variant cost $21.25 x 1.25 = $26.5625, rounded up to $26.99. Placeholder until this listing has its own Printify costs."
+      },
+      "variants": [
+        {
+          "sku": "TNR-LS-BLACK",
+          "title": "Black",
+          "price_cents": 2699,
+          "active": false
+        },
+        {
+          "sku": "TNR-LS-GOLD",
+          "title": "Gold",
+          "price_cents": 2699,
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "nollroad-hoodie-beach",
+      "title": "The Noll Road Beach Hoodie",
+      "brand": "The Noll Road",
+      "type": "Apparel",
+      "collection": "Standard",
+      "description": "The light one. A 6 to 8 ounce after-sun hoodie, thinner than the Kīlauea, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "hoodie",
+        "beach",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-hoodie-kilauea"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Beach hoodie size chart",
+        "note": "Lightweight 6-8 oz. Unisex. Chest and length in inches.",
+        "headers": [
+          "Size",
+          "Chest",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Lightweight fleece hoodie, 6-8 oz",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "No Printify cost on file (beach hoodies are still drafts in the standard catalog). List price $42.00 stays until the merch factory records a base cost, then reprice at highest variant cost x 1.25, rounded up to the next .99."
+      },
+      "variants": [
+        {
+          "sku": "TNR-BEACH-BLACK",
+          "title": "Black",
+          "price_cents": 4200,
+          "active": false
+        },
+        {
+          "sku": "TNR-BEACH-GOLD",
+          "title": "Gold",
+          "price_cents": 4200,
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "nollroad-hoodie-kilauea",
+      "title": "The Noll Road Kīlauea Hoodie",
+      "brand": "The Noll Road",
+      "type": "Apparel",
+      "collection": "Standard",
+      "description": "The standard hooded sweatshirt. Midweight fleece, ribbed cuffs, a hood and a front pocket, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "hoodie",
+        "kilauea",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-hoodie-mauna-kea",
+        "nollroad-tee"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Kīlauea hoodie size chart",
+        "note": "Standard hooded sweatshirt. Unisex. Chest and length in inches.",
+        "headers": [
+          "Size",
+          "Chest",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Standard hooded sweatshirt",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "Dec 10 2026 Fruity Puppy logo Kīlauea hoodie: highest variant cost $23.89 x 1.25 = $29.8625, rounded up to $29.99. Placeholder until this listing has its own Printify costs."
+      },
+      "variants": [
+        {
+          "sku": "TNR-KIL-BLACK",
+          "title": "Black",
+          "price_cents": 2999,
+          "active": false
+        },
+        {
+          "sku": "TNR-KIL-GOLD",
+          "title": "Gold",
+          "price_cents": 2999,
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "nollroad-hoodie-mauna-kea",
+      "title": "The Noll Road Mauna Kea Hoodie",
+      "brand": "The Noll Road",
+      "type": "Apparel",
+      "collection": "Standard",
+      "description": "The thick one. Heavy fleece, warmer than the Kīlauea and priced like it, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "hoodie",
+        "mauna-kea",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-hoodie-kilauea"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Mauna Kea hoodie size chart",
+        "note": "Heavyweight. Unisex. Chest and length in inches. Runs slightly roomy.",
+        "headers": [
+          "Size",
+          "Chest",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "21",
+            "27.5"
+          ],
+          [
+            "M",
+            "23",
+            "28.5"
+          ],
+          [
+            "L",
+            "25",
+            "29.5"
+          ],
+          [
+            "XL",
+            "27",
+            "30.5"
+          ],
+          [
+            "2XL",
+            "29",
+            "31.5"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Heavyweight / premium hoodie",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "Dec 10 2026 Fruity Puppy logo Mauna Kea hoodie: highest variant cost $44.92 x 1.25 = $56.15, rounded up to $56.99. Placeholder until this listing has its own Printify costs."
+      },
+      "variants": [
+        {
+          "sku": "TNR-MK-BLACK",
+          "title": "Black",
+          "price_cents": 5699,
+          "active": false
+        },
+        {
+          "sku": "TNR-MK-GOLD",
+          "title": "Gold",
+          "price_cents": 5699,
+          "active": false
+        }
+      ]
+    },
+    {
+      "id": "nollroad-blanket",
+      "title": "The Noll Road Blanket",
+      "brand": "The Noll Road",
+      "type": "Home",
+      "collection": "Standard",
+      "description": "A plush blanket, one size, in Steelers black or gold. Coming soon. Not for sale until Printify has the product.",
+      "images": [
+        "img/nollroad/logo.webp"
+      ],
+      "tags": [
+        "blanket",
+        "standard"
+      ],
+      "pairs": [
+        "nollroad-tee"
+      ],
+      "fulfiller": "printify",
+      "coming_soon": true,
+      "size_chart": {
+        "title": "Blanket size",
+        "note": "One size. Finished measurements, in inches.",
+        "headers": [
+          "Size",
+          "Width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "Standard",
+            "50",
+            "60"
+          ]
+        ]
+      },
+      "printify_plan": {
+        "status": "pre-launch",
+        "target": "Velveteen plush or Sherpa fleece blanket",
+        "price_rule": "Dec 10 2026: highest Printify variant cost x 1.25, rounded up to the next .99. Shipping is charged separately.",
+        "price_basis": "No Printify cost on file (blankets are still drafts in the standard catalog). List price $45.00 stays until the merch factory records a base cost, then reprice at highest variant cost x 1.25, rounded up to the next .99."
+      },
+      "variants": [
+        {
+          "sku": "TNR-BLANK-BLACK",
+          "title": "Black",
+          "price_cents": 4500,
+          "active": false
+        },
+        {
+          "sku": "TNR-BLANK-GOLD",
+          "title": "Gold",
+          "price_cents": 4500,
+          "active": false
+        }
+      ]
+    }
+  ]
+}
