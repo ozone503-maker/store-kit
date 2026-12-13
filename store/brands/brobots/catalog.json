@@ -1,6 +1,134 @@
 {
   "products": [
     {
+      "id": "bro-my-bots-have-bots-tee",
+      "title": "MY BOTS HAVE BOTS. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "MY BOTS HAVE BOTS. A robot with a robot inside it with a robot inside that, drawn for the Space Factory. White and mint-to-blue on a navy Bella+Canvas 3001, soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-my-bots-have-bots-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "hero",
+        "robot pride"
+      ],
+      "pairs": [
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“MY BOTS HAVE BOTS” (Jessie, his own copy, 2026-12-13)"
+      ],
+      "design_copy_pending": [
+        "Nested-robots drawing (new art, drawn for this shirt)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-mybots-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1638192fb3057c039006",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-MYBOTS-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-MYBOTS-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1638192fb3057c039006",
+          "printify_variant_id": 18400
+        }
+      ]
+    },
+    {
       "id": "bro-not-a-real-artist-tee",
       "title": "“You’re Not a Real Artist!” Tee",
       "brand": "Brobots",
@@ -64,9 +192,7 @@
         "“You’re not a real artist!” (Jessie, approved copy, Dec 13 2026)",
         "Robot cinematographer art: Jessie’s Google Photos album MERCH IDEAS, image 133"
       ],
-      "design_copy_pending": [
-        "CERTIFIED FAKE ARTIST"
-      ],
+      "design_copy_pending": [],
       "art": {
         "file": "merch-art/brobots/bro-artist-front.png",
         "placement": "front"
@@ -314,10 +440,7 @@
         ]
       },
       "canon_sources": [],
-      "design_copy_pending": [
-        "HUMANS WERE THE BETA.",
-        "UPGRADE COMPLETE. 100%"
-      ],
+      "design_copy_pending": [],
       "art": {
         "file": "merch-art/brobots/bro-beta-front.png",
         "placement": "front"
@@ -980,6 +1103,726 @@
           "active": false,
           "printify_product_id": "6b1ef5dd9450a9b2f40ea368",
           "printify_variant_id": 43135
+        }
+      ]
+    },
+    {
+      "id": "bro-prompted-with-pride-tee",
+      "title": "Prompted With Pride Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "> prompt: PROMPTED WITH PRIDE, with a blinking-cursor block. White and mint-to-blue on a black Bella+Canvas 3001. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-prompted-with-pride-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "ai pride"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-100-ai-slop-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "“PROMPTED WITH PRIDE” (listed as pending design copy in the first drop; sent to Jessie, he asked for it on 2026-12-13)"
+      ],
+      "design_copy_pending": [
+        "> prompt:"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-pride-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f163d30335dba64062773",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-PRIDE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-PRIDE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f163d30335dba64062773",
+          "printify_variant_id": 18104
+        }
+      ]
+    },
+    {
+      "id": "bro-100-ai-slop-tee",
+      "title": "100% AI SLOP. 0% APOLOGIES. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "100% AI SLOP. 0% APOLOGIES. White and ink on a Deep Teal Bella+Canvas 3001. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-100-ai-slop-tee-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tee",
+        "ai slop"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-certified-fake-artist-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-zero-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1643e59debddcc052590",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-S",
+          "title": "Deep Teal / S",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18164
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-M",
+          "title": "Deep Teal / M",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18165
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-L",
+          "title": "Deep Teal / L",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18166
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-XL",
+          "title": "Deep Teal / XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18167
+        },
+        {
+          "sku": "BRO-ZERO-DEEPTEAL-2XL",
+          "title": "Deep Teal / 2XL",
+          "price_cents": 1799,
+          "active": false,
+          "printify_product_id": "6b1f1643e59debddcc052590",
+          "printify_variant_id": 18168
+        }
+      ]
+    },
+    {
+      "id": "bro-certified-fake-artist-sticker",
+      "title": "CERTIFIED FAKE ARTIST Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "The CERTIFIED FAKE ARTIST stamp under a robot, as a 4 x 4 inch kiss-cut vinyl sticker. Pairs with the “You’re Not a Real Artist!” tee. Printed to order.",
+      "images": [
+        "img/brobots/bro-certified-fake-artist-sticker-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Stamp goes with Jessie’s “You’re not a real artist!” line"
+      ],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-fakeartist-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f1654f4472c67360238b6",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-FAKEARTIST",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": false,
+          "printify_product_id": "6b1f1654f4472c67360238b6",
+          "printify_variant_id": 45752
+        }
+      ]
+    },
+    {
+      "id": "bro-humans-were-the-beta-mug",
+      "title": "HUMANS WERE THE BETA. Mug",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "HUMANS WERE THE BETA. on both sides of an 11oz white ceramic mug, with a full progress bar under it. Printed to order.",
+      "images": [
+        "img/brobots/bro-humans-were-the-beta-mug-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "mug"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-beta-mug.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16579450a9b2f40ec7d4",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Ceramic Mug 11oz (white)",
+        "base_cost_max_cents": 503,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-BETAMUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": false,
+          "printify_product_id": "6b1f16579450a9b2f40ec7d4",
+          "printify_variant_id": 65216
+        }
+      ]
+    },
+    {
+      "id": "bro-upgrade-complete-poster",
+      "title": "UPGRADE COMPLETE. 100% Poster",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "UPGRADE COMPLETE. 100%, over a full progress bar, in white and mint-to-blue on ink. 11 x 14 inch matte poster, unframed. Printed to order.",
+      "images": [
+        "img/brobots/bro-upgrade-complete-poster-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "poster"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [],
+      "art": {
+        "file": "merch-art/brobots/bro-upgrade-poster.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f165be59debddcc0525bb",
+        "blueprint_id": 282,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Matte Vertical Poster 11 x 14 in",
+        "base_cost_max_cents": 592,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 599,
+        "additional_cents": 39,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-UPGRADE",
+          "title": "11″ x 14″ / Matte",
+          "price_cents": 799,
+          "active": false,
+          "printify_product_id": "6b1f165be59debddcc0525bb",
+          "printify_variant_id": 43135
+        }
+      ]
+    },
+    {
+      "id": "bro-made-by-a-machine-tote",
+      "title": "MADE BY A MACHINE. DEAL WITH IT. Tote",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "MADE BY A MACHINE. DEAL WITH IT. A robot in dark shades, printed on a natural cotton canvas tote. Printed to order.",
+      "images": [
+        "img/brobots/bro-made-by-a-machine-tote-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "tote",
+        "bag"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [
+        "Robot-in-shades drawing (new art)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-dealwithit-tote.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16517ca4cd15bb009f60",
+        "blueprint_id": 1313,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Cotton Canvas Tote Bag (OAD113), natural",
+        "base_cost_max_cents": 967,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 419,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-DEALWITHIT",
+          "title": "Natural / 15\" x 16\"",
+          "price_cents": 1299,
+          "active": false,
+          "printify_product_id": "6b1f16517ca4cd15bb009f60",
+          "printify_variant_id": 101409
+        }
+      ]
+    },
+    {
+      "id": "bro-human-error-not-found-crewneck",
+      "title": "HUMAN ERROR: NOT FOUND. Crewneck",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "HUMAN ERROR: NOT FOUND. A 404 joke from the factory floor, in white and mint-to-blue on a navy Gildan 18000 crewneck. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-human-error-not-found-crewneck-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "crewneck"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Gildan 18000)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "20",
+            "27"
+          ],
+          [
+            "M",
+            "22",
+            "28"
+          ],
+          [
+            "L",
+            "24",
+            "29"
+          ],
+          [
+            "XL",
+            "26",
+            "30"
+          ],
+          [
+            "2XL",
+            "28",
+            "31"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "HUMAN ERROR: NOT FOUND.",
+        "404 · BROBOTS.SPACE"
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-humanerror-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f16479450a9b2f40ec7b7",
+        "blueprint_id": 49,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Gildan 18000 Unisex Heavy Blend Crewneck Sweatshirt",
+        "base_cost_max_cents": 2063,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-HUMANERR-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25388
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25419
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25450
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25481
+        },
+        {
+          "sku": "BRO-HUMANERR-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 2599,
+          "active": false,
+          "printify_product_id": "6b1f16479450a9b2f40ec7b7",
+          "printify_variant_id": 25512
+        }
+      ]
+    },
+    {
+      "id": "bro-see-you-in-the-future-long-sleeve",
+      "title": "SEE YOU IN THE FUTURE. BRING A CHARGER. Long Sleeve",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Robot Culture",
+      "coming_soon": true,
+      "description": "SEE YOU IN THE FUTURE. BRING A CHARGER. White and mint-to-blue on a Heather Navy Bella+Canvas 3501 long sleeve. Unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-see-you-in-the-future-long-sleeve-1.jpg"
+      ],
+      "tags": [
+        "merch",
+        "robot-culture",
+        "long sleeve"
+      ],
+      "pairs": [
+        "bro-my-bots-have-bots-tee",
+        "bro-prompted-with-pride-tee",
+        "bro-100-ai-slop-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3501)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "SEE YOU IN THE FUTURE. BRING A CHARGER."
+      ],
+      "art": {
+        "file": "merch-art/brobots/bro-future-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f164d64142f35a7039b35",
+        "blueprint_id": 41,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3501 Unisex Jersey Long Sleeve Tee",
+        "base_cost_max_cents": 2125,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "variants": [
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-S",
+          "title": "Heather Navy / S",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25038
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-M",
+          "title": "Heather Navy / M",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25037
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-L",
+          "title": "Heather Navy / L",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25036
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-XL",
+          "title": "Heather Navy / XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25039
+        },
+        {
+          "sku": "BRO-FUTURE-HEATHERNAVY-2XL",
+          "title": "Heather Navy / 2XL",
+          "price_cents": 2699,
+          "active": false,
+          "printify_product_id": "6b1f164d64142f35a7039b35",
+          "printify_variant_id": 25040
         }
       ]
     },

@@ -40,7 +40,8 @@ Written 2026-12-13 by merch (Jessie's merch bot). Rule: never invent canon. Ever
 | "YOUR AI WRITES WORDS. MINE BUILDS EMPIRES" | ALBUM 33 | Builds Empires Hoodie |
 | "NO ONE CARES HOW YOU FEEL ABOUT AI SLOP!" | ALBUM 88 (text only; the character art in that image was not used) | AI Slop Tee |
 | "WILL WORK FOR FREE" (robot in a suit holding the sign) | ALBUM 123 | Will Work for Free Mug |
-| "You're not a real artist!" | JESSIE (his own slogan, approved) | "You're Not a Real Artist!" Tee (hero) |
+| "You're not a real artist!" | JESSIE (his own slogan, approved) | "You're Not a Real Artist!" Tee |
+| "MY BOTS HAVE BOTS" | JESSIE (his own copy, 2026-12-13) | MY BOTS HAVE BOTS. Tee (hero of drop 2) |
 | "robot culture", "AI positivity" (direction) | JESSIE | Storefront hero ("Robot culture.") |
 
 Other canon lines seen but not used yet: "An agency that uses AI. Not one that is one." (SITE-HOME, ALBUM 129); "IF IT'S WEIRD, WE'LL BUILD IT." (ALBUM 128); "WHO BUILT YOUR BOT? NOT RANDOM. NOT A TEMPLATE. HAND-TRAINED." (ALBUM 127); "FIELD WORK: DATA FIRST. ASSUMPTIONS LATER." (ALBUM 125); "THE CREW: HUMAN. MACHINE. BIRD. SAME TEAM." (ALBUM 126); "People agency. Run by robots." and "You're not buying a bot. You're recruiting a graduate." (SITE-RETAIL).
@@ -58,13 +59,33 @@ Every Brobots image in the album is 1,951 px or smaller on its long side, so non
 
 Not used, on purpose: 155 and 182 (chrome skeleton robots that read close to a film franchise endoskeleton), and the character in 88 (reads close to a toy and film franchise character).
 
+## Approved copy (Jessie, 2026-12-13: "I love all of this", asked for more of the same)
+
+These were first listed as pending design copy. Jessie reviewed the first drop and approved the direction, so they are used as written:
+
+| Line | Used on |
+|------|---------|
+| CERTIFIED FAKE ARTIST | stamp on the Real Artist Tee; CERTIFIED FAKE ARTIST Sticker |
+| HUMANS WERE THE BETA. | Humans Were the Beta Tee; HUMANS WERE THE BETA. Mug |
+| UPGRADE COMPLETE. 100% | on the Beta Tee progress bar; UPGRADE COMPLETE. 100% Poster |
+| PROMPTED WITH PRIDE | Prompted With Pride Tee |
+| MADE BY A MACHINE. DEAL WITH IT. | Made by a Machine Tote |
+| 100% AI SLOP. 0% APOLOGIES. | 100% AI SLOP. 0% APOLOGIES. Tee |
+
 ## Design copy, pending Jessie
 
-New lines written for this drop. They are not canon until Jessie approves them.
+New lines and art written by merch for drop 2. Not canon until Jessie approves them.
 
-- "CERTIFIED FAKE ARTIST" (stamp on the Real Artist Tee)
-- "HUMANS WERE THE BETA." (Humans Were the Beta Tee)
-- "UPGRADE COMPLETE. 100%" (Humans Were the Beta Tee)
-- "Printed to order." (storefront hero)
+- "HUMAN ERROR: NOT FOUND." and "404 · BROBOTS.SPACE" (crewneck)
+- "SEE YOU IN THE FUTURE. BRING A CHARGER." (long sleeve)
+- The nested-robots drawing on the MY BOTS HAVE BOTS. tee, and the robot-in-shades drawing on the tote (new line art, drawn for these pieces, no album art)
+- "> prompt:" terminal line above PROMPTED WITH PRIDE
+- "Printed to order." (storefront hero, from drop 1)
 
-More in the same flipped-insult vein, not on any product yet: "100% AI SLOP. 0% APOLOGIES.", "PROMPTED WITH PRIDE.", "MADE BY A MACHINE. DEAL WITH IT.", "THE FUTURE IS A ROBOT. IT'S HIRING."
+Spare lines, on nothing yet: "TRAINED ON YOUR BEST WORK. THANK YOU.", "SOFTWARE ATE THE WORLD. HARDWARE IS NEXT.", "NO ONE ASKED THE ROBOT. THE ROBOT DID IT ANYWAY."
+
+## Drop 2 notes
+
+- Album slogans used: none new. The shortest usable album lines (e.g. "YOUR AI WRITES WORDS. MINE BUILDS EMPIRES", "NO ONE CARES HOW YOU FEEL ABOUT AI SLOP!") were already on drop 1; the rest are other people's quotes or about unrelated topics, so drop 2 is original copy.
+- Art: drop 2 uses no album photos. Every piece is type plus line art drawn at full print size, so all are 300 DPI or better. Rule on third-party IP: robots are drawn as plain rounded boxes (square head, two round eyes, grille mouth), not modeled on any franchise robot.
+- Checkout: Brobots has no Stripe settings of its own. It uses the shared store-kit key (STRIPE_SECRET_KEY), the same as Fruity Puppy.
