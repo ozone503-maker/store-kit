@@ -62,3 +62,57 @@ test('no third-party franchise names in the drop copy', () => {
   const bad = /star wars|terminator|skynet|transformers|wall-?e|r2-?d2|c-?3po|robocop|matrix|cowboys|nfl|nasa/i;
   for (const p of drop) assert.ok(!bad.test(p.title + ' ' + p.description + ' ' + p.design_copy_pending.join(' ')), p.id);
 });
+
+// Factory Issue 01 QC (Dec 13 2026): the old 23 concept pieces were QC'd. Passing pieces are unpublished Printify drafts
+// with BRO- SKUs and the price rule; failing pieces stay paused with a reason and a fix. Nothing is buyable.
+const old = cat.products.filter(p => p.collection !== 'Robot Culture');
+const passed = old.filter(p => p.qc && p.qc.status === 'pass');
+const failed = old.filter(p => p.qc && p.qc.status === 'fail');
+
+test('Factory Issue 01: all 23 old pieces were QC-checked, 14 pass and 9 stay paused', () => {
+  assert.equal(old.length, 23);
+  assert.equal(passed.length + failed.length, 23);
+  assert.equal(passed.length, 14);
+  for (const p of failed) {
+    assert.ok(p.qc.reason && p.qc.fix, p.id + ' needs a reason and a fix');
+    assert.equal(p.coming_soon, true);
+    for (const v of p.variants) assert.equal(v.active, false, v.sku);
+  }
+});
+
+test('Factory Issue 01: passing pieces are listed like drop pieces (BRO- SKUs, Printify draft, price rule, art, shipping, images)', () => {
+  for (const p of passed) {
+    assert.equal(p.coming_soon, true, p.id);
+    assert.equal(p.fulfiller, 'printify');
+    assert.match(p.printify.status, /unpublished/);
+    assert.ok(p.printify.product_id && p.printify.blueprint_id && p.printify.print_provider_id, p.id);
+    assert.ok(p.qc.effective_dpi_min >= 300, p.id + ' print art must be 300 DPI or better');
+    const want = rule(p.printify.base_cost_max_cents);
+    assert.equal(want % 100, 99, p.id);
+    assert.ok(p.printify_shipping && p.printify_shipping.first_cents > 0, p.id);
+    assert.equal(p.variants.length, 5, p.id);
+    for (const v of p.variants) {
+      assert.match(v.sku, /^BRO-[A-Z0-9-]+$/, v.sku);
+      assert.equal(v.price_cents, want, v.sku);
+      assert.equal(v.active, false, v.sku);
+      assert.equal(v.printify_product_id, p.printify.product_id, v.sku);
+      assert.ok(v.printify_variant_id, v.sku);
+    }
+    assert.ok(existsSync(new URL('../' + p.art.file, import.meta.url)), p.art.file);
+    for (const img of p.images) { assert.match(img, /\.jpg$/); assert.ok(existsSync(new URL('../public/' + img, import.meta.url)), img); }
+    assert.ok(p.canon_sources.length && p.design_copy_pending.length, p.id);
+  }
+});
+
+test('Factory Issue 01: no old BB- SKU is left on a passing piece, no old $28 placeholder is buyable, no franchise names', () => {
+  for (const p of passed) for (const v of p.variants) assert.ok(!/^BB-/.test(v.sku), v.sku);
+  const tee = cat.products.find(p => p.id === 'brobots-tee');
+  assert.equal(tee.coming_soon, true);
+  assert.ok(tee.variants.every(v => v.active === false));
+  const bad = /star wars|terminator|skynet|transformers|wall-?e|r2-?d2|c-?3po|robocop|matrix|cowboys|nfl|nasa/i;
+  for (const p of old) assert.ok(!bad.test(p.title + ' ' + p.description), p.id);
+});
+
+test('Brobots has zero buyable variants across the whole catalog', () => {
+  assert.equal(cat.products.flatMap(p => p.variants).filter(v => v.active).length, 0);
+});

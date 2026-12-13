@@ -89,3 +89,13 @@ Spare lines, on nothing yet: "TRAINED ON YOUR BEST WORK. THANK YOU.", "SOFTWARE 
 - Album slogans used: none new. The shortest usable album lines (e.g. "YOUR AI WRITES WORDS. MINE BUILDS EMPIRES", "NO ONE CARES HOW YOU FEEL ABOUT AI SLOP!") were already on drop 1; the rest are other people's quotes or about unrelated topics, so drop 2 is original copy.
 - Art: drop 2 uses no album photos. Every piece is type plus line art drawn at full print size, so all are 300 DPI or better. Rule on third-party IP: robots are drawn as plain rounded boxes (square head, two round eyes, grille mouth), not modeled on any franchise robot.
 - Checkout: Brobots has no Stripe settings of its own. It uses the shared store-kit key (STRIPE_SECRET_KEY), the same as Fruity Puppy.
+
+## Factory Issue 01 QC (Dec 13 2026, task t97u)
+
+The 23 old concept pieces were checked for print art (300 DPI at print size, never upscaled), third-party IP, canon, Printify blueprint/provider, duplicates and images.
+
+- Pass (14): maxweight hoodie, oversized hoodie, garment-dyed hoodie, pigment-dyed hoodie, washed crew, pigment crew, washed sweatpant, pigment sweatpant, quarter-zip, track jacket, track pant, letterman, sherpa jacket, denim jacket. Each is an unpublished Printify draft, one colour, S to 2XL, still coming soon.
+- Paused (9): bomber, three sports-style jerseys (need original all-over art), trucker/fitted/corduroy caps and cuffed beanie (headwear hold), and the placeholder $28 tee.
+- Characters used: ShockBot, Tank, Mystery Drone Pilot (official models in store/characters). Layouts and the BROBOTS / SPACE FACTORY / THE CREW type lockups are new design copy, pending Jessie.
+- Non-Choice providers: SwiftPOD (garment-dyed and pigment-dyed hoodies), Fulfill Engine (sherpa, three pants). Printify Choice has no DTG print area on those blanks.
+- Listing images are Printify mockups, not generated photos of characters wearing the gear.

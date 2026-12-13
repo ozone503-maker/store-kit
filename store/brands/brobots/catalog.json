@@ -1865,57 +1865,106 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Placeholder $28 Brobots Tee: duplicate of the drop 1 and drop 2 tees, no art file, no Printify product.",
+        "fix": "Stays paused and unbuyable; Jessie can say remove it, or it gets replaced by a real tee."
+      }
     },
     {
       "id": "brobots-factory-letterman",
-      "title": "BroBots Factory Letterman",
+      "title": "Brobots Factory Letterman Jacket",
       "brand": "Brobots",
       "type": "Outerwear",
       "collection": "Factory Issue 01: Outerwear",
-      "description": "ShockBot patch. Built on the AWDIS JH043 heavyweight letterman, printed to order.",
+      "description": "Brobots Factory Letterman Jacket. A ShockBot badge on the left chest and a big B on the right chest. Brobots Space Factory merch, jet black/arctic white, unisex S to 2XL. Printed to order on a Unisex Heavyweight Letterman Jacket.",
       "images": [
-        "img/brobots/factory-letterman.svg"
+        "img/brobots/bro-fx-letterman-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "outerwear"
+        "outerwear",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-OUT-01-S",
-          "title": "S",
-          "price_cents": 5699,
-          "active": false
+          "sku": "BRO-LETTER-JETBLACKARCT-S",
+          "title": "Jet Black/Arctic White / S",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116223
         },
         {
-          "sku": "BB-OUT-01-M",
-          "title": "M",
-          "price_cents": 5699,
-          "active": false
+          "sku": "BRO-LETTER-JETBLACKARCT-M",
+          "title": "Jet Black/Arctic White / M",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116224
         },
         {
-          "sku": "BB-OUT-01-L",
-          "title": "L",
-          "price_cents": 5699,
-          "active": false
+          "sku": "BRO-LETTER-JETBLACKARCT-L",
+          "title": "Jet Black/Arctic White / L",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116225
         },
         {
-          "sku": "BB-OUT-01-XL",
-          "title": "XL",
-          "price_cents": 5699,
-          "active": false
+          "sku": "BRO-LETTER-JETBLACKARCT-XL",
+          "title": "Jet Black/Arctic White / XL",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116226
         },
         {
-          "sku": "BB-OUT-01-2XL",
-          "title": "2XL",
-          "price_cents": 5699,
-          "active": false
+          "sku": "BRO-LETTER-JETBLACKARCT-2XL",
+          "title": "Jet Black/Arctic White / 2XL",
+          "price_cents": 7399,
+          "active": false,
+          "printify_product_id": "6b1f22531aa6d4566809a47c",
+          "printify_variant_id": 116227
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Brobots wordmark, Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "Letter-B patch and BROBOTS badge layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-letterman-left.png",
+        "placement": "left chest + right chest",
+        "also": "merch-art/brobots/fx-letterman-right.png"
+      },
+      "printify": {
+        "product_id": "6b1f22531aa6d4566809a47c",
+        "blueprint_id": 1690,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Heavyweight Letterman Jacket",
+        "base_cost_max_cents": 5896,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 829,
+        "additional_cents": 249,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-crew-bomber",
@@ -1965,122 +2014,213 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Bomber is all-over-print style with no print-ready art; the old SVG mockup is a tiny cutout (well under 200 DPI at print size).",
+        "fix": "Needs a new all-over art direction from Jessie, then a Printify AOP draft."
+      }
     },
     {
       "id": "brobots-upcountry-sherpa",
-      "title": "BroBots Upcountry Sherpa",
+      "title": "Brobots Drone Pilot Sherpa-Lined Jacket",
       "brand": "Brobots",
       "type": "Outerwear",
       "collection": "Factory Issue 01: Outerwear",
-      "description": "Drone Pilot patch. Built on the CornerStone CS625 sherpa-lined fleece, printed to order.",
+      "description": "Brobots Drone Pilot Sherpa-Lined Jacket. The Mystery Drone Pilot, head and shoulders, on the left chest. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Heavyweight Sherpa-Lined Hooded Fleece Jacket.",
       "images": [
-        "img/brobots/upcountry-sherpa.svg"
+        "img/brobots/bro-fx-sherpa-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "outerwear"
+        "outerwear",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-OUT-03-S",
-          "title": "S",
-          "price_cents": 8799,
-          "active": false
+          "sku": "BRO-SHERPA-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194806
         },
         {
-          "sku": "BB-OUT-03-M",
-          "title": "M",
-          "price_cents": 8799,
-          "active": false
+          "sku": "BRO-SHERPA-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194819
         },
         {
-          "sku": "BB-OUT-03-L",
-          "title": "L",
-          "price_cents": 8799,
-          "active": false
+          "sku": "BRO-SHERPA-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194831
         },
         {
-          "sku": "BB-OUT-03-XL",
-          "title": "XL",
-          "price_cents": 8799,
-          "active": false
+          "sku": "BRO-SHERPA-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194842
         },
         {
-          "sku": "BB-OUT-03-2XL",
-          "title": "2XL",
-          "price_cents": 8799,
-          "active": false
+          "sku": "BRO-SHERPA-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 9699,
+          "active": false,
+          "printify_product_id": "6b1f22567ca4cd15bb00ad1f",
+          "printify_variant_id": 194763
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-sherpa.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f22567ca4cd15bb00ad1f",
+        "blueprint_id": 3446,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Heavyweight Sherpa-Lined Hooded Fleece Jacket",
+        "base_cost_max_cents": 7681,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 310,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-shop-denim",
-      "title": "BroBots Shop Denim",
+      "title": "Brobots Tank Denim Jacket",
       "brand": "Brobots",
       "type": "Outerwear",
       "collection": "Factory Issue 01: Outerwear",
-      "description": "Tank back print. Built on the Men's denim jacket, printed to order.",
+      "description": "Brobots Tank Denim Jacket. Tank on the back under a SPACE FACTORY wordmark. Brobots Space Factory merch, medium denim wash, unisex S to 2XL. Printed to order on a Men's Denim Jacket.",
       "images": [
-        "img/brobots/shop-denim.svg"
+        "img/brobots/bro-fx-denim-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "outerwear"
+        "outerwear",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-OUT-04-S",
-          "title": "S",
-          "price_cents": 5099,
-          "active": false
+          "sku": "BRO-DENIM-MEDIUMDENIMW-S",
+          "title": "Medium Denim Wash / S",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104693
         },
         {
-          "sku": "BB-OUT-04-M",
-          "title": "M",
-          "price_cents": 5099,
-          "active": false
+          "sku": "BRO-DENIM-MEDIUMDENIMW-M",
+          "title": "Medium Denim Wash / M",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104694
         },
         {
-          "sku": "BB-OUT-04-L",
-          "title": "L",
-          "price_cents": 5099,
-          "active": false
+          "sku": "BRO-DENIM-MEDIUMDENIMW-L",
+          "title": "Medium Denim Wash / L",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104695
         },
         {
-          "sku": "BB-OUT-04-XL",
-          "title": "XL",
-          "price_cents": 5099,
-          "active": false
+          "sku": "BRO-DENIM-MEDIUMDENIMW-XL",
+          "title": "Medium Denim Wash / XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104696
         },
         {
-          "sku": "BB-OUT-04-2XL",
-          "title": "2XL",
-          "price_cents": 5099,
-          "active": false
+          "sku": "BRO-DENIM-MEDIUMDENIMW-2XL",
+          "title": "Medium Denim Wash / 2XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f225af4472c67360246ab",
+          "printify_variant_id": 104697
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" / \"BROBOTS.SPACE\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-denim.png",
+        "placement": "back"
+      },
+      "printify": {
+        "product_id": "6b1f225af4472c67360246ab",
+        "blueprint_id": 1437,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Men's Denim Jacket",
+        "base_cost_max_cents": 4194,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 1339,
+        "additional_cents": 379,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-track-jacket",
-      "title": "BroBots Track Jacket",
+      "title": "Brobots ShockBot Track Jacket",
       "brand": "Brobots",
       "type": "Outerwear",
       "collection": "Factory Issue 01: Outerwear",
-      "description": "ShockBot chest print. Built on the Sport-Tek JST90 tricot, printed to order.",
+      "description": "Brobots ShockBot Track Jacket. A ShockBot head-and-shoulders print on the left chest. Brobots Space Factory merch, black/ black, unisex S to 2XL. Printed to order on a Tricot Track Jacket.",
       "images": [
-        "img/brobots/track-jacket.svg"
+        "img/brobots/bro-fx-trackjkt-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "outerwear"
+        "outerwear",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-track-pant"
@@ -2088,252 +2228,462 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-OUT-05-S",
-          "title": "S",
-          "price_cents": 4999,
-          "active": false
+          "sku": "BRO-TRKJKT-BLACKBLACK-S",
+          "title": "Black/ Black / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221440
         },
         {
-          "sku": "BB-OUT-05-M",
-          "title": "M",
-          "price_cents": 4999,
-          "active": false
+          "sku": "BRO-TRKJKT-BLACKBLACK-M",
+          "title": "Black/ Black / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221449
         },
         {
-          "sku": "BB-OUT-05-L",
-          "title": "L",
-          "price_cents": 4999,
-          "active": false
+          "sku": "BRO-TRKJKT-BLACKBLACK-L",
+          "title": "Black/ Black / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221462
         },
         {
-          "sku": "BB-OUT-05-XL",
-          "title": "XL",
-          "price_cents": 4999,
-          "active": false
+          "sku": "BRO-TRKJKT-BLACKBLACK-XL",
+          "title": "Black/ Black / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221468
         },
         {
-          "sku": "BB-OUT-05-2XL",
-          "title": "2XL",
-          "price_cents": 4999,
-          "active": false
+          "sku": "BRO-TRKJKT-BLACKBLACK-2XL",
+          "title": "Black/ Black / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f224d1aa6d4566809a474",
+          "printify_variant_id": 221433
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-trackjkt.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f224d1aa6d4566809a474",
+        "blueprint_id": 4104,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Tricot Track Jacket",
+        "base_cost_max_cents": 4530,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 1039,
+        "additional_cents": 249,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-maxweight-hoodie",
-      "title": "BroBots Maxweight Hoodie",
+      "title": "Brobots ShockBot Maxweight Hoodie",
       "brand": "Brobots",
       "type": "Hoodie",
       "collection": "Factory Issue 01: Hoodies",
-      "description": "ShockBot front print. Built on the Gildan Hammer Maxweight 19500, printed to order.",
+      "description": "Brobots ShockBot Maxweight Hoodie. ShockBot, standing full height on the chest with a BROBOTS wordmark above. Brobots Space Factory merch, olive, unisex S to 2XL. Printed to order on a Unisex Hammer Maxweight Hooded Sweatshirt.",
       "images": [
-        "img/brobots/maxweight-hoodie.svg"
+        "img/brobots/bro-fx-maxweight-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "hoodies"
+        "hoodies",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-HOOD-01-S",
-          "title": "S",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-MAXHOOD-OLIVE-S",
+          "title": "Olive / S",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252188
         },
         {
-          "sku": "BB-HOOD-01-M",
-          "title": "M",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-MAXHOOD-OLIVE-M",
+          "title": "Olive / M",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252189
         },
         {
-          "sku": "BB-HOOD-01-L",
-          "title": "L",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-MAXHOOD-OLIVE-L",
+          "title": "Olive / L",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252190
         },
         {
-          "sku": "BB-HOOD-01-XL",
-          "title": "XL",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-MAXHOOD-OLIVE-XL",
+          "title": "Olive / XL",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252191
         },
         {
-          "sku": "BB-HOOD-01-2XL",
-          "title": "2XL",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-MAXHOOD-OLIVE-2XL",
+          "title": "Olive / 2XL",
+          "price_cents": 5499,
+          "active": false,
+          "printify_product_id": "6b1f222742f89e3e56021040",
+          "printify_variant_id": 252192
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot from the Brobots roster (store/characters, brobots.space), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-maxweight.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222742f89e3e56021040",
+        "blueprint_id": 2184,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Hammer Maxweight Hooded Sweatshirt",
+        "base_cost_max_cents": 4336,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-oversized-hoodie",
-      "title": "BroBots Oversized Hoodie",
+      "title": "Brobots Tank Oversized Hoodie",
       "brand": "Brobots",
       "type": "Hoodie",
       "collection": "Factory Issue 01: Hoodies",
-      "description": "Tank front print. Built on the Next Level 9307 heavyweight oversized, printed to order.",
+      "description": "Brobots Tank Oversized Hoodie. Tank, full height on the chest under a SPACE FACTORY wordmark. Brobots Space Factory merch, graphite black, unisex S to 2XL. Printed to order on a Next Level 9307 Heavyweight oversize Hoodie.",
       "images": [
-        "img/brobots/oversized-hoodie.svg"
+        "img/brobots/bro-fx-oversized-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "hoodies"
+        "hoodies",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-HOOD-02-S",
-          "title": "S",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-S",
+          "title": "Graphite Black / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397526
         },
         {
-          "sku": "BB-HOOD-02-M",
-          "title": "M",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-M",
+          "title": "Graphite Black / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397506
         },
         {
-          "sku": "BB-HOOD-02-L",
-          "title": "L",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-L",
+          "title": "Graphite Black / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397501
         },
         {
-          "sku": "BB-HOOD-02-XL",
-          "title": "XL",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-XL",
+          "title": "Graphite Black / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397531
         },
         {
-          "sku": "BB-HOOD-02-2XL",
-          "title": "2XL",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-OVRHOOD-GRAPHITEBLAC-2XL",
+          "title": "Graphite Black / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f222b9450a9b2f40ed546",
+          "printify_variant_id": 397513
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters/README.md, fighter-v4.html), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" / \"BROBOTS.SPACE\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-oversized.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222b9450a9b2f40ed546",
+        "blueprint_id": 2223,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Next Level 9307 Heavyweight oversize Hoodie",
+        "base_cost_max_cents": 4525,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-garment-dyed-hoodie",
-      "title": "BroBots Garment-Dyed Hoodie",
+      "title": "Brobots Drone Pilot Garment-Dyed Hoodie",
       "brand": "Brobots",
       "type": "Hoodie",
       "collection": "Factory Issue 01: Hoodies",
-      "description": "Drone Pilot front print. Built on the Comfort Colors 1567, printed to order.",
+      "description": "Brobots Drone Pilot Garment-Dyed Hoodie. The Mystery Drone Pilot, full height on the chest under a BROBOTS wordmark. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Hoodie.",
       "images": [
-        "img/brobots/garment-dyed-hoodie.svg"
+        "img/brobots/bro-fx-gdhood-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "hoodies"
+        "hoodies",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-HOOD-03-S",
-          "title": "S",
-          "price_cents": 4599,
-          "active": false
+          "sku": "BRO-GDHOOD-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98497
         },
         {
-          "sku": "BB-HOOD-03-M",
-          "title": "M",
-          "price_cents": 4599,
-          "active": false
+          "sku": "BRO-GDHOOD-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98498
         },
         {
-          "sku": "BB-HOOD-03-L",
-          "title": "L",
-          "price_cents": 4599,
-          "active": false
+          "sku": "BRO-GDHOOD-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98499
         },
         {
-          "sku": "BB-HOOD-03-XL",
-          "title": "XL",
-          "price_cents": 4599,
-          "active": false
+          "sku": "BRO-GDHOOD-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98500
         },
         {
-          "sku": "BB-HOOD-03-2XL",
-          "title": "2XL",
-          "price_cents": 4599,
-          "active": false
+          "sku": "BRO-GDHOOD-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 6799,
+          "active": false,
+          "printify_product_id": "6b1f222ff4472c6736024663",
+          "printify_variant_id": 98501
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-gdhood.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f222ff4472c6736024663",
+        "blueprint_id": 1298,
+        "print_provider_id": 39,
+        "provider": "SwiftPOD",
+        "blank": "Unisex Garment-Dyed Hoodie",
+        "base_cost_max_cents": 5366,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "SwiftPOD US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 476,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-pigment-dyed-hoodie",
-      "title": "BroBots Pigment-Dyed Hoodie",
+      "title": "Brobots The Crew Pigment-Dyed Hoodie",
       "brand": "Brobots",
       "type": "Hoodie",
       "collection": "Factory Issue 01: Hoodies",
-      "description": "The Crew front print. Built on the Independent Trading Co. PRM4500, printed to order.",
+      "description": "Brobots The Crew Pigment-Dyed Hoodie. ShockBot, Tank and the Mystery Drone Pilot lined up under THE CREW. Brobots Space Factory merch, pigment black, unisex S to 2XL. Printed to order on a Unisex Pigment-Dyed Hoodie.",
       "images": [
-        "img/brobots/pigment-dyed-hoodie.svg"
+        "img/brobots/bro-fx-pdhood-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "hoodies"
+        "hoodies",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-HOOD-04-S",
-          "title": "S",
-          "price_cents": 4699,
-          "active": false
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-S",
+          "title": "Pigment Black / S",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119265
         },
         {
-          "sku": "BB-HOOD-04-M",
-          "title": "M",
-          "price_cents": 4699,
-          "active": false
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-M",
+          "title": "Pigment Black / M",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119271
         },
         {
-          "sku": "BB-HOOD-04-L",
-          "title": "L",
-          "price_cents": 4699,
-          "active": false
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-L",
+          "title": "Pigment Black / L",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119277
         },
         {
-          "sku": "BB-HOOD-04-XL",
-          "title": "XL",
-          "price_cents": 4699,
-          "active": false
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-XL",
+          "title": "Pigment Black / XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119283
         },
         {
-          "sku": "BB-HOOD-04-2XL",
-          "title": "2XL",
-          "price_cents": 4699,
-          "active": false
+          "sku": "BRO-CREWHOOD-PIGMENTBLACK-2XL",
+          "title": "Pigment Black / 2XL",
+          "price_cents": 5299,
+          "active": false,
+          "printify_product_id": "6b1f2236f4472c673602466c",
+          "printify_variant_id": 119289
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot, Tank and Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"THE CREW\" / \"BROBOTS SPACE FACTORY\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pdhood.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f2236f4472c673602466c",
+        "blueprint_id": 1908,
+        "print_provider_id": 39,
+        "provider": "SwiftPOD",
+        "blank": "Unisex Pigment-Dyed Hoodie",
+        "base_cost_max_cents": 4232,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "SwiftPOD US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 571,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-washed-crew",
-      "title": "BroBots Washed Crew",
+      "title": "Brobots ShockBot Washed Crewneck",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "ShockBot front print. Built on the Comfort Colors 1566, printed to order.",
+      "description": "Brobots ShockBot Washed Crewneck. ShockBot full height on the chest under a BROBOTS wordmark. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Sweatshirt.",
       "images": [
-        "img/brobots/washed-crew.svg"
+        "img/brobots/bro-fx-washcrew-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-washed-sweatpant"
@@ -2341,52 +2691,94 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-01-S",
-          "title": "S",
-          "price_cents": 3799,
-          "active": false
+          "sku": "BRO-WSHCREW-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96894
         },
         {
-          "sku": "BB-SET-01-M",
-          "title": "M",
-          "price_cents": 3799,
-          "active": false
+          "sku": "BRO-WSHCREW-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96895
         },
         {
-          "sku": "BB-SET-01-L",
-          "title": "L",
-          "price_cents": 3799,
-          "active": false
+          "sku": "BRO-WSHCREW-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96896
         },
         {
-          "sku": "BB-SET-01-XL",
-          "title": "XL",
-          "price_cents": 3799,
-          "active": false
+          "sku": "BRO-WSHCREW-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96897
         },
         {
-          "sku": "BB-SET-01-2XL",
-          "title": "2XL",
-          "price_cents": 3799,
-          "active": false
+          "sku": "BRO-WSHCREW-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 4599,
+          "active": false,
+          "printify_product_id": "6b1f223be6647f0b110364c3",
+          "printify_variant_id": 96898
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-washcrew.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f223be6647f0b110364c3",
+        "blueprint_id": 1296,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Garment-Dyed Sweatshirt",
+        "base_cost_max_cents": 3622,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-washed-sweatpant",
-      "title": "BroBots Washed Sweatpant",
+      "title": "Brobots ShockBot Washed Sweatpants",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "ShockBot thigh print. Built on the Comfort Colors 1469, printed to order.",
+      "description": "Brobots ShockBot Washed Sweatpants. A small ShockBot on the left leg. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Garment-Dyed Fleece Sweatpants.",
       "images": [
-        "img/brobots/washed-sweatpant.svg"
+        "img/brobots/bro-fx-washpant-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-washed-crew"
@@ -2394,52 +2786,94 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-02-S",
-          "title": "S",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-WSHPANT-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111472
         },
         {
-          "sku": "BB-SET-02-M",
-          "title": "M",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-WSHPANT-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111476
         },
         {
-          "sku": "BB-SET-02-L",
-          "title": "L",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-WSHPANT-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111480
         },
         {
-          "sku": "BB-SET-02-XL",
-          "title": "XL",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-WSHPANT-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111484
         },
         {
-          "sku": "BB-SET-02-2XL",
-          "title": "2XL",
-          "price_cents": 4799,
-          "active": false
+          "sku": "BRO-WSHPANT-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 5699,
+          "active": false,
+          "printify_product_id": "6b1f2243f4472c673602468c",
+          "printify_variant_id": 111488
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-washpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f2243f4472c673602468c",
+        "blueprint_id": 1588,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Unisex Garment-Dyed Fleece Sweatpants",
+        "base_cost_max_cents": 4484,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 349,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-pigment-crew",
-      "title": "BroBots Pigment Crew",
+      "title": "Brobots Tank Pigment-Dyed Crewneck",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "Tank front print. Built on the Independent Trading Co. PRM3500, printed to order.",
+      "description": "Brobots Tank Pigment-Dyed Crewneck. Tank full height on the chest under a SPACE FACTORY wordmark. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Midweight Pigment-dyed Crewneck Sweatshirt.",
       "images": [
-        "img/brobots/pigment-crew.svg"
+        "img/brobots/bro-fx-pigcrew-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-pigment-sweatpant"
@@ -2447,52 +2881,94 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-03-S",
-          "title": "S",
-          "price_cents": 4499,
-          "active": false
+          "sku": "BRO-PIGCREW-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246942
         },
         {
-          "sku": "BB-SET-03-M",
-          "title": "M",
-          "price_cents": 4499,
-          "active": false
+          "sku": "BRO-PIGCREW-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246943
         },
         {
-          "sku": "BB-SET-03-L",
-          "title": "L",
-          "price_cents": 4499,
-          "active": false
+          "sku": "BRO-PIGCREW-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246944
         },
         {
-          "sku": "BB-SET-03-XL",
-          "title": "XL",
-          "price_cents": 4499,
-          "active": false
+          "sku": "BRO-PIGCREW-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246945
         },
         {
-          "sku": "BB-SET-03-2XL",
-          "title": "2XL",
-          "price_cents": 4499,
-          "active": false
+          "sku": "BRO-PIGCREW-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 6499,
+          "active": false,
+          "printify_product_id": "6b1f2240df3b11e1e90aaf0e",
+          "printify_variant_id": 246946
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters/README.md, fighter-v4.html), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"SPACE FACTORY\" type lockup"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pigcrew.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b1f2240df3b11e1e90aaf0e",
+        "blueprint_id": 2405,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Midweight Pigment-dyed Crewneck Sweatshirt",
+        "base_cost_max_cents": 5176,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 302,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-pigment-sweatpant",
-      "title": "BroBots Pigment Sweatpant",
+      "title": "Brobots Tank Pigment-Dyed Sweatpants",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "Tank thigh print. Built on the Independent Trading Co. PRM50PTPD, printed to order.",
+      "description": "Brobots Tank Pigment-Dyed Sweatpants. A small Tank on the left leg. Brobots Space Factory merch, pigment black, unisex S to 2XL. Printed to order on a Unisex Pigment-Dyed Fleece Sweatpants.",
       "images": [
-        "img/brobots/pigment-sweatpant.svg"
+        "img/brobots/bro-fx-pigpant-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-pigment-crew"
@@ -2500,102 +2976,186 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-04-S",
-          "title": "S",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-S",
+          "title": "Pigment Black / S",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304374
         },
         {
-          "sku": "BB-SET-04-M",
-          "title": "M",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-M",
+          "title": "Pigment Black / M",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304386
         },
         {
-          "sku": "BB-SET-04-L",
-          "title": "L",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-L",
+          "title": "Pigment Black / L",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304393
         },
         {
-          "sku": "BB-SET-04-XL",
-          "title": "XL",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-XL",
+          "title": "Pigment Black / XL",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304391
         },
         {
-          "sku": "BB-SET-04-2XL",
-          "title": "2XL",
-          "price_cents": 5199,
-          "active": false
+          "sku": "BRO-PIGPANT-PIGMENTBLACK-2XL",
+          "title": "Pigment Black / 2XL",
+          "price_cents": 5899,
+          "active": false,
+          "printify_product_id": "6b1f2247e59debddcc05334b",
+          "printify_variant_id": 304399
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Tank (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-pigpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f2247e59debddcc05334b",
+        "blueprint_id": 7021,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Unisex Pigment-Dyed Fleece Sweatpants",
+        "base_cost_max_cents": 4663,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 338,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-quarter-zip",
-      "title": "BroBots Quarter-Zip",
+      "title": "Brobots Drone Pilot Quarter-Zip",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "Drone Pilot patch. Built on the Comfort Colors 1580, printed to order.",
+      "description": "Brobots Drone Pilot Quarter-Zip. The Mystery Drone Pilot, head and shoulders, on the left chest. Brobots Space Factory merch, pepper, unisex S to 2XL. Printed to order on a Unisex Adult Quarter-Zip Sweatshirt.",
       "images": [
-        "img/brobots/quarter-zip.svg"
+        "img/brobots/bro-fx-qzip-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-05-S",
-          "title": "S",
-          "price_cents": 5999,
-          "active": false
+          "sku": "BRO-QZIP-PEPPER-S",
+          "title": "Pepper / S",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120528
         },
         {
-          "sku": "BB-SET-05-M",
-          "title": "M",
-          "price_cents": 5999,
-          "active": false
+          "sku": "BRO-QZIP-PEPPER-M",
+          "title": "Pepper / M",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120522
         },
         {
-          "sku": "BB-SET-05-L",
-          "title": "L",
-          "price_cents": 5999,
-          "active": false
+          "sku": "BRO-QZIP-PEPPER-L",
+          "title": "Pepper / L",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120516
         },
         {
-          "sku": "BB-SET-05-XL",
-          "title": "XL",
-          "price_cents": 5999,
-          "active": false
+          "sku": "BRO-QZIP-PEPPER-XL",
+          "title": "Pepper / XL",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120534
         },
         {
-          "sku": "BB-SET-05-2XL",
-          "title": "2XL",
-          "price_cents": 5999,
-          "active": false
+          "sku": "BRO-QZIP-PEPPER-2XL",
+          "title": "Pepper / 2XL",
+          "price_cents": 8099,
+          "active": false,
+          "printify_product_id": "6b1f224a1aa6d4566809a46e",
+          "printify_variant_id": 120504
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "Mystery Drone Pilot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-qzip.png",
+        "placement": "left chest"
+      },
+      "printify": {
+        "product_id": "6b1f224a1aa6d4566809a46e",
+        "blueprint_id": 1941,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Unisex Adult Quarter-Zip Sweatshirt",
+        "base_cost_max_cents": 6459,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 739,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled."
+      }
     },
     {
       "id": "brobots-track-pant",
-      "title": "BroBots Track Pant",
+      "title": "Brobots ShockBot Track Pants",
       "brand": "Brobots",
       "type": "Sweats",
       "collection": "Factory Issue 01: Sets",
-      "description": "ShockBot thigh print. Built on the AS Colour 5932 relax track pant, printed to order.",
+      "description": "Brobots ShockBot Track Pants. A small ShockBot on the left leg. Brobots Space Factory merch, black, unisex S to 2XL. Printed to order on a Relax Track Pants.",
       "images": [
-        "img/brobots/track-pant.svg"
+        "img/brobots/bro-fx-trackpant-1.jpg"
       ],
       "tags": [
         "merch",
         "factory-issue-01",
-        "sets"
+        "sets",
+        "robot-culture"
       ],
       "pairs": [
         "brobots-track-jacket"
@@ -2603,37 +3163,78 @@
       "fulfiller": "printify",
       "variants": [
         {
-          "sku": "BB-SET-06-S",
-          "title": "S",
-          "price_cents": 4899,
-          "active": false
+          "sku": "BRO-TRKPANT-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401195
         },
         {
-          "sku": "BB-SET-06-M",
-          "title": "M",
-          "price_cents": 4899,
-          "active": false
+          "sku": "BRO-TRKPANT-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401196
         },
         {
-          "sku": "BB-SET-06-L",
-          "title": "L",
-          "price_cents": 4899,
-          "active": false
+          "sku": "BRO-TRKPANT-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401197
         },
         {
-          "sku": "BB-SET-06-XL",
-          "title": "XL",
-          "price_cents": 4899,
-          "active": false
+          "sku": "BRO-TRKPANT-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401198
         },
         {
-          "sku": "BB-SET-06-2XL",
-          "title": "2XL",
-          "price_cents": 4899,
-          "active": false
+          "sku": "BRO-TRKPANT-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 5599,
+          "active": false,
+          "printify_product_id": "6b1f224f3c9a0fc42a0b9d9e",
+          "printify_variant_id": 401199
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "canon_sources": [
+        "ShockBot (store/characters), Factory Issue 01 concept pieces, QC 2026-12-13"
+      ],
+      "design_copy_pending": [
+        "\"BROBOTS\" wordmark layout (type only)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/fx-trackpant.png",
+        "placement": "left leg"
+      },
+      "printify": {
+        "product_id": "6b1f224f3c9a0fc42a0b9d9e",
+        "blueprint_id": 10804,
+        "print_provider_id": 217,
+        "provider": "Fulfill Engine",
+        "blank": "Relax Track Pants",
+        "base_cost_max_cents": 4443,
+        "cost_read": "2026-12-13, live from the unpublished Printify draft",
+        "status": "draft, unpublished"
+      },
+      "printify_shipping": {
+        "first_cents": 799,
+        "additional_cents": 209,
+        "source": "Fulfill Engine US shipping profile, read 2026-12-13"
+      },
+      "qc": {
+        "status": "pass",
+        "checked": "2026-12-13",
+        "effective_dpi_min": 300,
+        "note": "Print file built at the Printify placeholder size; character never upscaled. Provider is not Printify Choice (Choice has no DTG print area for this blank)."
+      }
     },
     {
       "id": "brobots-league-baseball-jersey",
@@ -2683,7 +3284,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Sports-jersey cut with team-style marks risks reading as sports-league branding; art is a low-res SVG mockup (under 200 DPI) and no all-over art exists.",
+        "fix": "Needs Jessie to pick an original (non-sports) all-over design; then build an AOP draft."
+      }
     },
     {
       "id": "brobots-court-jersey",
@@ -2733,7 +3340,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Same as the baseball jersey: sports-style jersey with no original all-over art; mockup art is under 200 DPI.",
+        "fix": "Needs an original all-over design from Jessie, then an AOP draft."
+      }
     },
     {
       "id": "brobots-gridiron-jersey",
@@ -2783,7 +3396,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Same as the baseball jersey: gridiron-style jersey could read as a football team mark; mockup art is under 200 DPI.",
+        "fix": "Needs an original all-over design from Jessie, then an AOP draft."
+      }
     },
     {
       "id": "brobots-factory-trucker",
@@ -2809,7 +3428,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes) and needs embroidery-ready art; mockup art is under 200 DPI.",
+        "fix": "Revisit when Jessie lifts the hold; build an embroidery-ready file and a Printify draft."
+      }
     },
     {
       "id": "brobots-fitted-cap",
@@ -2841,7 +3466,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes).",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
     },
     {
       "id": "brobots-corduroy-cap",
@@ -2867,7 +3498,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold (caps, tumbler and shoes).",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
     },
     {
       "id": "brobots-cuffed-beanie",
@@ -2893,7 +3530,13 @@
           "active": false
         }
       ],
-      "coming_soon": true
+      "coming_soon": true,
+      "qc": {
+        "status": "fail",
+        "checked": "2026-12-13",
+        "reason": "Headwear is on hold; embroidery-ready art does not exist and mockup art is under 200 DPI.",
+        "fix": "Revisit when Jessie lifts the hold."
+      }
     }
   ]
 }
