@@ -21,6 +21,8 @@ export async function GET(request) {
   const product = catalog.products.find((p) => p.id === id);
   if (!product) return new Response('Product not found', { status: 404 });
 
+  // Brand pages get a brand-<name> body class for their theme; Fruity Puppy (no brand) keeps 'fp'. The brand already passed loadStore's allow-list.
+  const brandKey = brand || (url.hostname.match(/brobots|kudoken/) || [])[0] || '';
   const variants = product.variants || [];
   const first = variants[0] || {};
   const sub = product.subscription;
@@ -55,7 +57,7 @@ export async function GET(request) {
 <meta name="description" content="${esc((product.description || '').slice(0, 160))}">
 <link id="css" rel="stylesheet" href="../store.css">
 </head>
-<body class="${brand || /brobots|kudoken/.test(url.hostname) ? '' : 'fp'}">
+<body class="${brandKey ? 'brand-' + esc(brandKey) : 'fp'}">
 <header class="fp-head">
   <a class="fp-logo" id="home" href="https://www.fruitypuppy.com/" data-site-home>${esc(config.name || 'Shop')}</a>
   <nav><a href="https://www.fruitypuppy.com/" data-site-home>Home</a> <a id="shop" href="../">Shop</a> <a id="cart-link" href="../cart/">Cart</a></nav>
@@ -68,6 +70,7 @@ export async function GET(request) {
     <p class="price">${price}</p>
     ${options ? `<label>Color <select id="sku">${options}</select></label>` : ''}
     ${product.coming_soon ? '<p class="stock-out">Coming soon. Not for sale yet.</p><button class="add" type="button" disabled>Coming soon</button>' : product.draft ? '<p class="stock-out">Coming soon.</p><button class="add" type="button" disabled>Coming soon</button>' : soldOut ? '<p class="stock-out">Out of stock right now</p><button class="add" type="button" disabled>Out of stock</button>' : sub ? `<a class="add join" data-buy-sku="${esc(firstBuy.sku || '')}" href="../buy/${esc(encodeURIComponent(firstBuy.sku || ''))}">Join The Fridge Club</a><p class="muted">$${(firstBuy.price_cents / 100).toFixed(2)} charged when you join, then every ${esc(sub.interval || 'month')}. ${sub.cancel_email ? `To cancel, email <a href="mailto:${esc(sub.cancel_email)}?subject=Cancel%20my%20Fridge%20Club">${esc(sub.cancel_email)}</a>. No further charges after you cancel.` : ''}</p>` : `<button class="add" data-add-sku="${esc(firstBuy.sku || '')}">${esc(product.button_label || 'Add to cart')}</button>`}
+    ${brandKey && product.printify && product.printify.blank ? `<ul class="details"><li>Blank: ${esc(product.printify.blank)}</li><li>Printed to order by Printify. Shipping is Printify’s rate, added at checkout.</li></ul>` : ''}
     ${chartHtml}
   </div>
 </main>

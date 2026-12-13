@@ -173,3 +173,45 @@ a.buy,a.add{display:inline-flex;align-items:center;justify-content:center;text-d
 .goods-item .buy{margin-top:auto}
 .promo-note{font-size:.85rem;color:var(--copper,#a5603a);font-weight:600}
 .promo-note[hidden]{display:none}
+
+/* Brobots brand view (?brand=brobots or brobots.space/store). Scoped to .brand-brobots so Fruity Puppy and Kudoken are untouched.
+   Fonts: Archivo Black and Courier Prime (SIL Open Font License, see fonts/OFL-*.txt), self-hosted. */
+@font-face{font-family:"BB Archivo Black";src:url(fonts/ArchivoBlack-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"BB Courier Prime";font-weight:700;src:url(fonts/CourierPrime-Bold.ttf) format("truetype");font-display:swap}
+.brand-brobots{--bb-ink:#14140F;--bb-paper:#D3DAE0;--bb-card:#0b0d10;--bb-silver:#9AA5B0;--bb-mint:#4FE3AE;--bb-teal:#22B894;--bb-blue:#3CA9E5;--bb-grad:linear-gradient(90deg,#4FE3AE,#22B894 55%,#3CA9E5);--bb-display:"BB Archivo Black","Archivo Black",Impact,sans-serif;--bb-mono:"BB Courier Prime","Courier Prime",ui-monospace,monospace;background:var(--bb-paper);color:var(--bb-ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.brand-brobots .fp-head{background:var(--bb-ink);border-bottom:3px solid var(--bb-teal);padding:16px clamp(16px,4vw,40px)}
+.brand-brobots .fp-logo{font-family:var(--bb-display);color:#fff;letter-spacing:.04em;text-transform:uppercase;font-weight:400}
+.brand-brobots .fp-head nav a{color:var(--bb-silver);font-family:var(--bb-mono);font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:10px 6px;display:inline-block}
+.brand-brobots .fp-head nav a:hover{color:var(--bb-mint)}
+.brand-brobots main#shop{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 48px}
+.bb-hero{background:var(--bb-card);color:#fff;border-radius:18px;padding:clamp(28px,6vw,64px);margin:28px 0 12px}
+.bb-stamp{font:700 13px/1 var(--bb-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--bb-silver);border:1px solid var(--bb-silver);padding:6px 10px;border-radius:4px;display:inline-block}
+.bb-hero h1{font-family:var(--bb-display);font-weight:400;text-transform:uppercase;font-size:clamp(2.2rem,7vw,4.6rem);line-height:.98;margin:18px 0 14px}
+.bb-grad{background:var(--bb-grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.bb-sub{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:40ch;color:#e6ebef;margin:0}
+.bb-note{font:700 14px var(--bb-mono);color:var(--bb-mint);margin:18px 0 0;text-transform:uppercase;letter-spacing:.06em}
+.bb-rack h2{font-family:var(--bb-display);font-weight:400;text-transform:uppercase;font-size:clamp(1.3rem,3.4vw,2rem);margin:36px 0 16px;border-bottom:2px solid var(--bb-ink);padding-bottom:8px}
+.bb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.bb-card{background:var(--bb-card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.bb-photo{display:block;background:#fff;aspect-ratio:1/1}
+.bb-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.bb-body{padding:14px 16px 18px;color:#fff;display:flex;flex-direction:column;gap:6px;flex:1}
+.bb-body h3{font-size:1.02rem;margin:0;line-height:1.3}
+.bb-body h3 a{color:#fff;text-decoration:none}
+.bb-body h3 a:hover{color:var(--bb-mint)}
+.bb-price{margin:0;font:700 1.1rem var(--bb-mono);color:var(--bb-mint)}
+.bb-soon{margin-top:auto;align-self:flex-start;font:700 12px var(--bb-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--bb-ink);background:var(--bb-grad);padding:6px 10px;border-radius:999px}
+.brand-brobots .fp-foot{background:var(--bb-ink);color:var(--bb-silver);border-top:0}
+.brand-brobots .fp-foot a{color:var(--bb-mint)}
+.brand-brobots main.product{max-width:1100px;margin:28px auto;padding:0 clamp(16px,4vw,40px)}
+.brand-brobots .product h1{font-family:var(--bb-display);font-weight:400;text-transform:uppercase;line-height:1.02}
+.brand-brobots .product .images img{background:#fff;border-radius:14px}
+.brand-brobots .product .price{font:700 1.4rem var(--bb-mono);color:#127a62}
+.brand-brobots .stock-out{font:700 14px var(--bb-mono);text-transform:uppercase;letter-spacing:.06em}
+.brand-brobots .add[disabled]{background:var(--bb-ink);color:var(--bb-silver);border:0;border-radius:999px;padding:12px 22px;font:700 14px var(--bb-mono);text-transform:uppercase;cursor:not-allowed}
+.brand-brobots .size-chart table{border-collapse:collapse}
+.brand-brobots .size-chart td,.brand-brobots .size-chart th{border:1px solid var(--bb-silver);padding:6px 10px}
+.brand-brobots .details{font-size:14px;color:#3a434b;padding-left:18px}
+.brand-brobots .suggest-block{max-width:1100px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.brand-brobots #cart-badge{background:var(--bb-teal);color:var(--bb-ink);font-family:var(--bb-mono);font-weight:700}
+.brand-brobots .stock-out{color:var(--bb-ink)}

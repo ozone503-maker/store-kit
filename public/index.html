@@ -51,6 +51,26 @@ function genericGrid(data, shop) {
   });
 }
 
+// Brand storefront for brands whose config has a "hero" (Brobots). Image cards grouped by collection; a product that is
+// coming soon, or has no available variant, shows a "Coming soon" tag instead of a cart button.
+function brandGrid(data, shop) {
+  const h = data.store.hero || {};
+  const groups = [];
+  data.products.filter(p => (p.images || []).length).forEach(p => {
+    const name = p.collection || '';
+    let g = groups.find(x => x.name === name);
+    if (!g) groups.push(g = { name, items: [] });
+    g.items.push(p);
+  });
+  const card = p => {
+    const v = p.variants[0];
+    const live = !p.coming_soon && buyable(p).length;
+    return `<article class="bb-card"><a class="bb-photo" href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy" width="600" height="600"></a><div class="bb-body"><h3><a href="${href(p)}">${esc(p.title)}</a></h3><p class="bb-price">${money(v.price_cents)}</p>${live ? `<button class="add" data-add-sku="${esc(buyable(p)[0].sku)}">Add to cart</button>` : '<span class="bb-soon">Coming soon</span>'}</div></article>`;
+  };
+  shop.innerHTML = `<section class="bb-hero"><span class="bb-stamp">${esc(h.eyebrow)}</span><h1>${esc(h.headline)} <span class="bb-grad">${esc(h.headline_accent)}</span></h1><p class="bb-sub">${esc(h.sub)}</p>${h.note ? `<p class="bb-note">${esc(h.note)}</p>` : ''}</section>`
+    + groups.map(g => `<section class="bb-rack"><h2>${esc(g.name)}</h2><div class="bb-grid">${g.items.map(card).join('')}</div></section>`).join('');
+}
+
 function merchCard(p) {
   const soon = !buyable(p).length;
   const vs = soon ? p.variants : buyable(p);
@@ -182,7 +202,8 @@ fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => {
   const foot = document.querySelector('.fp-foot');
   if (foot && brand) foot.innerHTML = `<p>${esc(data.store?.tagline)}</p><p><a href="${home}">${home.replace('https://', '')}</a></p>`;
   const shop = document.getElementById('shop');
-  if (brand) genericGrid(data, shop); else fruityPuppy(data, shop);
+  if (brand) document.body.classList.add('brand-' + brand);
+  if (brand && data.store && data.store.hero) brandGrid(data, shop); else if (brand) genericGrid(data, shop); else fruityPuppy(data, shop);
 }).catch(() => { document.getElementById('shop').textContent = 'The shop did not load. Refresh the page to try again.'; });
 </script>
 <script src="cart.js" defer></script>

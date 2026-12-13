@@ -38,7 +38,7 @@ function updatePromoNotes() {
 }
 let catalog = null;
 if (!BRAND) document.body.classList.add('fp');
-else document.querySelectorAll('.fp-social').forEach(el => el.remove());
+else { document.body.classList.add('brand-' + BRAND); document.querySelectorAll('.fp-social').forEach(el => el.remove()); }
 
 // Shop and Back to shop links go to the store root (/store on fruitypuppy.com), not the site homepage.
 document.querySelectorAll('a[data-shop-home]').forEach(a => { a.href = (BASE || '/') + brandQ; });
