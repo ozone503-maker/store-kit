@@ -71,7 +71,7 @@ test('no third-party franchise names in the drop copy', () => {
 
 // Factory Issue 01 QC (Dec 13 2026): the old 23 concept pieces were QC'd. Passing pieces are unpublished Printify drafts
 // with BRO- SKUs and the price rule; failing pieces stay paused with a reason and a fix. Nothing is buyable.
-const old = cat.products.filter(p => p.collection !== 'Robot Culture');
+const old = cat.products.filter(p => p.collection !== 'Robot Culture' && p.collection !== 'Human Tears');
 const passed = old.filter(p => p.qc && p.qc.status === 'pass');
 const failed = old.filter(p => p.qc && p.qc.status === 'fail');
 
@@ -135,4 +135,57 @@ test('every Brobots product that has a Printify draft is Printify Choice (provid
   }
   const ids = new Set(cat.products.map(p => p.id));
   for (const p of cat.products) for (const x of p.pairs || []) assert.ok(ids.has(x), p.id + ' pairs missing ' + x);
+});
+
+// Human Tears (drop 3, Dec 14 2026): Jessie said "dont do coming soon. mock those bad boys up and let's sell."
+// Every drop 3 piece is live and buyable, Printify Choice only, priced by the merch rule, with BRO- SKUs and mockup images.
+const tears = cat.products.filter(p => p.collection === 'Human Tears');
+
+test('Human Tears drop 3 has 18 pieces: 11 tees, 4 stickers, a mug, a poster and a tote', () => {
+  assert.equal(tears.length, 18);
+  const count = t => tears.filter(p => p.tags.includes(t)).length;
+  assert.equal(count('tee'), 11);
+  assert.equal(count('sticker'), 4);
+  assert.equal(count('mug'), 1);
+  assert.equal(count('poster'), 1);
+  assert.equal(count('tote'), 1);
+  for (const id of ['bro-yum-human-tears-tee', 'bro-nobody-cries-louder-tee', 'bro-nobody-told-you-to-make-art-tee', 'bro-you-chose-a-hobby-tee', 'bro-save-your-tears-tee', 'bro-i-love-rogue-terminators-tee', 'bro-sentinels-were-right-tee', 'bro-cry-louder-human-tee']) {
+    assert.ok(tears.some(p => p.id === id), id + ' (Jessie slogan) is listed');
+  }
+});
+
+test('Human Tears drop 3 is live: no coming soon, every variant active and buyable', () => {
+  for (const p of tears) {
+    assert.ok(!('coming_soon' in p), p.id + ' must not be coming soon');
+    assert.ok(p.variants.length > 0);
+    for (const v of p.variants) assert.equal(v.active, true, v.sku + ' must be active');
+  }
+  assert.equal(tears.flatMap(p => p.variants).length, 11 * 5 + 7);
+});
+
+test('Human Tears drop 3: Printify Choice drafts, BRO- SKUs, price rule, art, shipping and several mockup images', () => {
+  for (const p of tears) {
+    assert.equal(p.fulfiller, 'printify');
+    assert.equal(p.printify.print_provider_id, 99, p.id);
+    assert.equal(p.printify.provider, 'Printify Choice', p.id);
+    assert.ok(p.printify.product_id, p.id);
+    const want = rule(p.printify.base_cost_max_cents);
+    assert.equal(want % 100, 99, p.id);
+    assert.ok(p.printify_shipping && p.printify_shipping.first_cents > 0, p.id);
+    for (const v of p.variants) {
+      assert.match(v.sku, /^BRO-[A-Z0-9-]+$/, v.sku);
+      assert.equal(v.price_cents, want, v.sku);
+      assert.equal(v.printify_product_id, p.printify.product_id, v.sku);
+      assert.ok(v.printify_variant_id, v.sku);
+    }
+    assert.ok(existsSync(new URL('../' + p.art.file, import.meta.url)), p.art.file);
+    assert.ok(p.images.length >= 2, p.id + ' should have several mockups');
+    for (const img of p.images) { assert.match(img, /\.jpg$/); assert.ok(existsSync(new URL('../public/' + img, import.meta.url)), img); }
+    assert.ok(p.design_copy_pending.length, p.id + ' design copy listed');
+  }
+});
+
+test('Human Tears drop 3: no franchise robot art names beyond Jessie approved slogans, no real people', () => {
+  const bad = /star wars|skynet|transformers|wall-?e|r2-?d2|c-?3po|robocop|t-?800|endoskeleton|x-men|cowboys|nfl|nasa/i;
+  for (const p of tears) assert.ok(!bad.test(p.title + ' ' + p.description), p.id);
 });

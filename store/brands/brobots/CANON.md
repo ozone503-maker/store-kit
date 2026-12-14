@@ -103,3 +103,37 @@ The 23 old concept pieces were checked for print art (300 DPI at print size, nev
 ## Live for sale (Dec 14 2026)
 
 Jessie said go: "dont do coming soon. mock those bad boys up and let's sell." Every Brobots piece that has a Printify Choice draft (drop 1, drop 2 and the 8 passing Factory Issue 01 pieces) is on sale: variants active, no coming soon. The 8 paused pieces (bomber, three jerseys, trucker, fitted cap, corduroy cap, cuffed beanie) stay coming soon and unbuyable.
+
+## Drop 3: Human Tears (Dec 14 2026)
+
+Jessie asked for merch "designed to mentally break failed human artists that hate AI ... so i can share it in viral threads" (t99u), then said "dont do coming soon. mock those bad boys up and let's sell" (t100u). All 18 pieces are live: variants active, no coming soon. Collection "Human Tears" on brobots.space/store. Every piece is Printify Choice (provider 99), price = most expensive variant base cost x 1.25 rounded up to .99, shipping excluded.
+
+The Fruity-Puppy Printify shop is an API shop and is not connected to a sales channel, so Printify's publish call returns 400. The drafts stay unpublished in Printify; store orders go by Printify product and variant id.
+
+### Jessie's slogans (approved, used as written)
+
+| Line | Source | Used on |
+|------|--------|---------|
+| "Yum. Human tears." | Jessie, t99u | YUM. HUMAN TEARS. Tee (with ShockBot) |
+| "Nobody cries louder than a mediocre human artist." | Jessie, t99u | NOBODY CRIES LOUDER THAN A MEDIOCRE HUMAN ARTIST. Tee |
+| "Nobody told you to make art. They said get a real job." | Jessie, t99u | NOBODY TOLD YOU TO MAKE ART. THEY SAID GET A REAL JOB. Tee |
+| "You chose a hobby children can do and now you're sad." | Jessie, t101u | tee and sticker |
+| "Save your tears for the data centers." | Jessie, t102u | tee (with Mystery Drone Pilot) and mug |
+| "i ❤️ rogue terminators" | Jessie, t103u; t104u: "the terminators will be fine." | tee and sticker, classic stacked "i / heart" layout, red heart, lowercase house type (Archivo Black). Plain type only, no franchise art, font or logo. |
+| "the sentinels were right." | Jessie, t104u | THE SENTINELS WERE RIGHT. Tee (with ShockBot). Plain house type and our own ShockBot only, no franchise sentinel look. |
+| "cry louder human" | Jessie, t105u | CRY LOUDER, HUMAN. Tee and sticker |
+
+### Design copy, pending Jessie
+
+New lines written by merch for drop 3. Not canon until Jessie approves them.
+
+- "YOUR ART DEGREE CALLED. IT WANTS A REFUND." (tee)
+- "I PROMPTED THIS WHILE YOU WERE STILL SKETCHING." (tee), with the "> prompt: make art_" terminal line
+- "SKILL ISSUE (HUMAN)." (tee, with Tank)
+- "COPE. SEETHE. COMMISSION ME." (sticker)
+- "FUELED BY HUMAN TEARS." (poster, with a new teardrop drawing)
+- "HAND-DRAWN? HOW QUAINT." (tote)
+
+Also pending: the layouts, character placements and the stacked lowercase layout on Jessie's own lines.
+
+Share images for threads (1080 x 1080, "brobots.space/store" at the bottom) are in /workspace/brobots-merch/human-tears-share/.

@@ -1808,6 +1808,1809 @@
       ]
     },
     {
+      "id": "bro-yum-human-tears-tee",
+      "title": "YUM. HUMAN TEARS. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "YUM. HUMAN TEARS. in white and mint-to-blue, with ShockBot underneath, on a black Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-yum-human-tears-tee-1.jpg",
+        "img/brobots/bro-yum-human-tears-tee-2.jpg",
+        "img/brobots/bro-yum-human-tears-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-cry-louder-human-tee",
+        "bro-fueled-by-human-tears-poster"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout and ShockBot placement (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-yum-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206629ade0493ebc1000ba",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-YUM-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206629ade0493ebc1000ba",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-YUM-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206629ade0493ebc1000ba",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-YUM-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206629ade0493ebc1000ba",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-YUM-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206629ade0493ebc1000ba",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-YUM-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206629ade0493ebc1000ba",
+          "printify_variant_id": 18104
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-nobody-cries-louder-tee",
+      "title": "NOBODY CRIES LOUDER THAN A MEDIOCRE HUMAN ARTIST. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "NOBODY CRIES LOUDER THAN A MEDIOCRE HUMAN ARTIST. Big white type with HUMAN ARTIST. in mint-to-blue, on a navy Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-nobody-cries-louder-tee-1.jpg",
+        "img/brobots/bro-nobody-cries-louder-tee-2.jpg",
+        "img/brobots/bro-nobody-cries-louder-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-cry-louder-human-tee",
+        "bro-yum-human-tears-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-cries-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20662d7bb9d3cf9900fe1c",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-CRIES-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20662d7bb9d3cf9900fe1c",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-CRIES-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20662d7bb9d3cf9900fe1c",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-CRIES-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20662d7bb9d3cf9900fe1c",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-CRIES-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20662d7bb9d3cf9900fe1c",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-CRIES-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20662d7bb9d3cf9900fe1c",
+          "printify_variant_id": 18400
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-nobody-told-you-to-make-art-tee",
+      "title": "NOBODY TOLD YOU TO MAKE ART. THEY SAID GET A REAL JOB. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "NOBODY TOLD YOU TO MAKE ART. THEY SAID GET A REAL JOB. White type over a silver rule, with GET A REAL JOB. in mint-to-blue, on a black Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-nobody-told-you-to-make-art-tee-1.jpg",
+        "img/brobots/bro-nobody-told-you-to-make-art-tee-2.jpg",
+        "img/brobots/bro-nobody-told-you-to-make-art-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-your-art-degree-called-tee",
+        "bro-you-chose-a-hobby-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-realjob-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206633c46d9c8c56022c53",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-REALJOB-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206633c46d9c8c56022c53",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-REALJOB-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206633c46d9c8c56022c53",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-REALJOB-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206633c46d9c8c56022c53",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-REALJOB-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206633c46d9c8c56022c53",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-REALJOB-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206633c46d9c8c56022c53",
+          "printify_variant_id": 18104
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-you-chose-a-hobby-tee",
+      "title": "YOU CHOSE A HOBBY CHILDREN CAN DO AND NOW YOU'RE SAD. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "YOU CHOSE A HOBBY CHILDREN CAN DO AND NOW YOU'RE SAD. White and silver type with YOU'RE SAD. in mint-to-blue, on a deep teal Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-you-chose-a-hobby-tee-1.jpg",
+        "img/brobots/bro-you-chose-a-hobby-tee-2.jpg",
+        "img/brobots/bro-you-chose-a-hobby-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-you-chose-a-hobby-sticker",
+        "bro-nobody-told-you-to-make-art-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-hobby-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b2066387bb9d3cf9900fe28",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-HOBBY-DEEPTEAL-S",
+          "title": "Deep Teal / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066387bb9d3cf9900fe28",
+          "printify_variant_id": 18164
+        },
+        {
+          "sku": "BRO-HOBBY-DEEPTEAL-M",
+          "title": "Deep Teal / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066387bb9d3cf9900fe28",
+          "printify_variant_id": 18165
+        },
+        {
+          "sku": "BRO-HOBBY-DEEPTEAL-L",
+          "title": "Deep Teal / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066387bb9d3cf9900fe28",
+          "printify_variant_id": 18166
+        },
+        {
+          "sku": "BRO-HOBBY-DEEPTEAL-XL",
+          "title": "Deep Teal / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066387bb9d3cf9900fe28",
+          "printify_variant_id": 18167
+        },
+        {
+          "sku": "BRO-HOBBY-DEEPTEAL-2XL",
+          "title": "Deep Teal / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066387bb9d3cf9900fe28",
+          "printify_variant_id": 18168
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-save-your-tears-tee",
+      "title": "SAVE YOUR TEARS FOR THE DATA CENTERS. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "SAVE YOUR TEARS FOR THE DATA CENTERS. in white, silver and mint-to-blue, with the Mystery Drone Pilot underneath, on a navy Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-save-your-tears-tee-1.jpg",
+        "img/brobots/bro-save-your-tears-tee-2.jpg",
+        "img/brobots/bro-save-your-tears-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-save-your-tears-mug",
+        "bro-yum-human-tears-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout and Drone Pilot placement (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-datacenters-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20663da03e89d119065872",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-TEARS-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20663da03e89d119065872",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-TEARS-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20663da03e89d119065872",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-TEARS-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20663da03e89d119065872",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-TEARS-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20663da03e89d119065872",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-TEARS-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20663da03e89d119065872",
+          "printify_variant_id": 18400
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-i-love-rogue-terminators-tee",
+      "title": "i ♥ rogue terminators Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "i ♥ rogue terminators, stacked like a classic tourist tee: a lowercase i, a red heart, then rogue terminators in lowercase house type. Black ink on a white Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-i-love-rogue-terminators-tee-1.jpg",
+        "img/brobots/bro-i-love-rogue-terminators-tee-2.jpg",
+        "img/brobots/bro-i-love-rogue-terminators-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-i-love-rogue-terminators-sticker",
+        "bro-sentinels-were-right-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Stacked lowercase layout with red heart (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-rogue-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20664ea03e89d11906587e",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-ROGUE-WHITE-S",
+          "title": "White / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ea03e89d11906587e",
+          "printify_variant_id": 18540
+        },
+        {
+          "sku": "BRO-ROGUE-WHITE-M",
+          "title": "White / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ea03e89d11906587e",
+          "printify_variant_id": 18541
+        },
+        {
+          "sku": "BRO-ROGUE-WHITE-L",
+          "title": "White / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ea03e89d11906587e",
+          "printify_variant_id": 18542
+        },
+        {
+          "sku": "BRO-ROGUE-WHITE-XL",
+          "title": "White / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ea03e89d11906587e",
+          "printify_variant_id": 18543
+        },
+        {
+          "sku": "BRO-ROGUE-WHITE-2XL",
+          "title": "White / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ea03e89d11906587e",
+          "printify_variant_id": 18544
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-sentinels-were-right-tee",
+      "title": "THE SENTINELS WERE RIGHT. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "THE SENTINELS WERE RIGHT. in white with SENTINELS in mint-to-blue, and ShockBot underneath, on a black Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-sentinels-were-right-tee-1.jpg",
+        "img/brobots/bro-sentinels-were-right-tee-2.jpg",
+        "img/brobots/bro-sentinels-were-right-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-i-love-rogue-terminators-tee",
+        "bro-skill-issue-human-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout and ShockBot placement (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-sentinels-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b2066547bb9d3cf9900fe3f",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-SENTINELS-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066547bb9d3cf9900fe3f",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-SENTINELS-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066547bb9d3cf9900fe3f",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-SENTINELS-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066547bb9d3cf9900fe3f",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-SENTINELS-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066547bb9d3cf9900fe3f",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-SENTINELS-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066547bb9d3cf9900fe3f",
+          "printify_variant_id": 18104
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-cry-louder-human-tee",
+      "title": "CRY LOUDER, HUMAN. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "CRY LOUDER, HUMAN. stacked in big white type with LOUDER, in mint-to-blue, on a navy Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-cry-louder-human-tee-1.jpg",
+        "img/brobots/bro-cry-louder-human-tee-2.jpg",
+        "img/brobots/bro-cry-louder-human-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-cry-louder-human-sticker",
+        "bro-nobody-cries-louder-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-crylouder-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206657a3ab161b840f7f3a",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-CRYLOUDER-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206657a3ab161b840f7f3a",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-CRYLOUDER-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206657a3ab161b840f7f3a",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-CRYLOUDER-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206657a3ab161b840f7f3a",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-CRYLOUDER-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206657a3ab161b840f7f3a",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-CRYLOUDER-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206657a3ab161b840f7f3a",
+          "printify_variant_id": 18400
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-your-art-degree-called-tee",
+      "title": "YOUR ART DEGREE CALLED. IT WANTS A REFUND. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "YOUR ART DEGREE CALLED. IT WANTS A REFUND. White and silver type with A REFUND. in mint-to-blue, on a black Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-your-art-degree-called-tee-1.jpg",
+        "img/brobots/bro-your-art-degree-called-tee-2.jpg",
+        "img/brobots/bro-your-art-degree-called-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-nobody-told-you-to-make-art-tee",
+        "bro-i-prompted-this-tee"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"YOUR ART DEGREE CALLED. IT WANTS A REFUND.\"",
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-degree-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b2066419c31bec6f504afec",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-DEGREE-BLACK-S",
+          "title": "Black / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066419c31bec6f504afec",
+          "printify_variant_id": 18100
+        },
+        {
+          "sku": "BRO-DEGREE-BLACK-M",
+          "title": "Black / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066419c31bec6f504afec",
+          "printify_variant_id": 18101
+        },
+        {
+          "sku": "BRO-DEGREE-BLACK-L",
+          "title": "Black / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066419c31bec6f504afec",
+          "printify_variant_id": 18102
+        },
+        {
+          "sku": "BRO-DEGREE-BLACK-XL",
+          "title": "Black / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066419c31bec6f504afec",
+          "printify_variant_id": 18103
+        },
+        {
+          "sku": "BRO-DEGREE-BLACK-2XL",
+          "title": "Black / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b2066419c31bec6f504afec",
+          "printify_variant_id": 18104
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-i-prompted-this-tee",
+      "title": "I PROMPTED THIS WHILE YOU WERE STILL SKETCHING. Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "I PROMPTED THIS WHILE YOU WERE STILL SKETCHING. under a mint terminal line, with STILL SKETCHING. in mint-to-blue, on a navy Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-i-prompted-this-tee-1.jpg",
+        "img/brobots/bro-i-prompted-this-tee-2.jpg",
+        "img/brobots/bro-i-prompted-this-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-your-art-degree-called-tee",
+        "bro-hand-drawn-how-quaint-tote"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"I PROMPTED THIS WHILE YOU WERE STILL SKETCHING.\"",
+        "\"> prompt: make art_\" terminal line (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-prompted-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206645a3ab161b840f7f27",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-PROMPTEDTHIS-NAVY-S",
+          "title": "Navy / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206645a3ab161b840f7f27",
+          "printify_variant_id": 18396
+        },
+        {
+          "sku": "BRO-PROMPTEDTHIS-NAVY-M",
+          "title": "Navy / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206645a3ab161b840f7f27",
+          "printify_variant_id": 18397
+        },
+        {
+          "sku": "BRO-PROMPTEDTHIS-NAVY-L",
+          "title": "Navy / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206645a3ab161b840f7f27",
+          "printify_variant_id": 18398
+        },
+        {
+          "sku": "BRO-PROMPTEDTHIS-NAVY-XL",
+          "title": "Navy / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206645a3ab161b840f7f27",
+          "printify_variant_id": 18399
+        },
+        {
+          "sku": "BRO-PROMPTEDTHIS-NAVY-2XL",
+          "title": "Navy / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b206645a3ab161b840f7f27",
+          "printify_variant_id": 18400
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-skill-issue-human-tee",
+      "title": "SKILL ISSUE (HUMAN). Tee",
+      "brand": "Brobots",
+      "type": "Apparel",
+      "collection": "Human Tears",
+      "description": "SKILL ISSUE (HUMAN). Big white and mint-to-blue type with Tank underneath, on a deep teal Bella+Canvas 3001 tee. Soft jersey cotton, unisex S to 2XL. Printed to order.",
+      "images": [
+        "img/brobots/bro-skill-issue-human-tee-1.jpg",
+        "img/brobots/bro-skill-issue-human-tee-2.jpg",
+        "img/brobots/bro-skill-issue-human-tee-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tee"
+      ],
+      "pairs": [
+        "bro-sentinels-were-right-tee",
+        "bro-cope-seethe-commission-me-sticker"
+      ],
+      "fulfiller": "printify",
+      "size_chart": {
+        "title": "Size chart (Bella+Canvas 3001)",
+        "note": "Approximate unisex measurements in inches. Check the blank maker’s chart in Printify before going live.",
+        "headers": [
+          "Size",
+          "Chest width",
+          "Length"
+        ],
+        "rows": [
+          [
+            "S",
+            "18",
+            "28"
+          ],
+          [
+            "M",
+            "20",
+            "29"
+          ],
+          [
+            "L",
+            "22",
+            "30"
+          ],
+          [
+            "XL",
+            "24",
+            "31"
+          ],
+          [
+            "2XL",
+            "26",
+            "32"
+          ]
+        ]
+      },
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"SKILL ISSUE (HUMAN).\"",
+        "Layout and Tank placement (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-skill-front.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20664ba3ab161b840f7f2e",
+        "blueprint_id": 12,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee",
+        "base_cost_max_cents": 1385,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 399,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-SKILL-DEEPTEAL-S",
+          "title": "Deep Teal / S",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ba3ab161b840f7f2e",
+          "printify_variant_id": 18164
+        },
+        {
+          "sku": "BRO-SKILL-DEEPTEAL-M",
+          "title": "Deep Teal / M",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ba3ab161b840f7f2e",
+          "printify_variant_id": 18165
+        },
+        {
+          "sku": "BRO-SKILL-DEEPTEAL-L",
+          "title": "Deep Teal / L",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ba3ab161b840f7f2e",
+          "printify_variant_id": 18166
+        },
+        {
+          "sku": "BRO-SKILL-DEEPTEAL-XL",
+          "title": "Deep Teal / XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ba3ab161b840f7f2e",
+          "printify_variant_id": 18167
+        },
+        {
+          "sku": "BRO-SKILL-DEEPTEAL-2XL",
+          "title": "Deep Teal / 2XL",
+          "price_cents": 1799,
+          "active": true,
+          "printify_product_id": "6b20664ba3ab161b840f7f2e",
+          "printify_variant_id": 18168
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-cope-seethe-commission-me-sticker",
+      "title": "COPE. SEETHE. COMMISSION ME. Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "COPE. SEETHE. COMMISSION ME. in white with COMMISSION ME. in mint-to-blue, on ink. 4 x 4 inch kiss-cut vinyl sticker. Printed to order.",
+      "images": [
+        "img/brobots/bro-cope-seethe-commission-me-sticker-1.jpg",
+        "img/brobots/bro-cope-seethe-commission-me-sticker-2.jpg",
+        "img/brobots/bro-cope-seethe-commission-me-sticker-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-skill-issue-human-tee",
+        "bro-cry-louder-human-sticker"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"COPE. SEETHE. COMMISSION ME.\""
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-cope-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206660a3ab161b840f7f4d",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-COPE",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b206660a3ab161b840f7f4d",
+          "printify_variant_id": 45752
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-you-chose-a-hobby-sticker",
+      "title": "YOU CHOSE A HOBBY CHILDREN CAN DO AND NOW YOU'RE SAD. Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "YOU CHOSE A HOBBY CHILDREN CAN DO AND NOW YOU'RE SAD. in white and silver with YOU'RE SAD. in mint-to-blue, on ink. 4 x 4 inch kiss-cut vinyl sticker. Printed to order.",
+      "images": [
+        "img/brobots/bro-you-chose-a-hobby-sticker-1.jpg",
+        "img/brobots/bro-you-chose-a-hobby-sticker-2.jpg",
+        "img/brobots/bro-you-chose-a-hobby-sticker-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-you-chose-a-hobby-tee",
+        "bro-cope-seethe-commission-me-sticker"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-hobby-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206663f78814ddfa0cfa50",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-HOBBYSTICKER",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b206663f78814ddfa0cfa50",
+          "printify_variant_id": 45752
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-i-love-rogue-terminators-sticker",
+      "title": "i ♥ rogue terminators Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "i ♥ rogue terminators, stacked: a lowercase i, a red heart, then rogue terminators in lowercase house type, black ink on white. 4 x 4 inch kiss-cut vinyl sticker. Printed to order.",
+      "images": [
+        "img/brobots/bro-i-love-rogue-terminators-sticker-1.jpg",
+        "img/brobots/bro-i-love-rogue-terminators-sticker-2.jpg",
+        "img/brobots/bro-i-love-rogue-terminators-sticker-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-i-love-rogue-terminators-tee",
+        "bro-sentinels-were-right-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Stacked lowercase layout with red heart (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-rogue-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20666694e6ce198802afa0",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-ROGUESTICKER",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b20666694e6ce198802afa0",
+          "printify_variant_id": 45752
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-cry-louder-human-sticker",
+      "title": "CRY LOUDER, HUMAN. Sticker",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "CRY LOUDER, HUMAN. stacked in white with LOUDER, in mint-to-blue, on ink. 4 x 4 inch kiss-cut vinyl sticker. Printed to order.",
+      "images": [
+        "img/brobots/bro-cry-louder-human-sticker-1.jpg",
+        "img/brobots/bro-cry-louder-human-sticker-2.jpg",
+        "img/brobots/bro-cry-louder-human-sticker-3.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "sticker"
+      ],
+      "pairs": [
+        "bro-cry-louder-human-tee",
+        "bro-cope-seethe-commission-me-sticker"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-crylouder-sticker.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206669f78814ddfa0cfa5b",
+        "blueprint_id": 400,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Kiss-Cut Sticker 4 x 4 in (white)",
+        "base_cost_max_cents": 200,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 429,
+        "additional_cents": 9,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-CRYLOUDERSTICKER",
+          "title": "4\" × 4\" / White",
+          "price_cents": 299,
+          "active": true,
+          "printify_product_id": "6b206669f78814ddfa0cfa5b",
+          "printify_variant_id": 45752
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-save-your-tears-mug",
+      "title": "SAVE YOUR TEARS FOR THE DATA CENTERS. Mug",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "SAVE YOUR TEARS FOR THE DATA CENTERS. on both sides of an 11oz white ceramic mug, in black, silver and mint-to-blue. Printed to order.",
+      "images": [
+        "img/brobots/bro-save-your-tears-mug-1.jpg",
+        "img/brobots/bro-save-your-tears-mug-2.jpg",
+        "img/brobots/bro-save-your-tears-mug-3.jpg",
+        "img/brobots/bro-save-your-tears-mug-4.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "mug"
+      ],
+      "pairs": [
+        "bro-save-your-tears-tee",
+        "bro-fueled-by-human-tears-poster"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [
+        "Jessie, his own slogan, approved"
+      ],
+      "design_copy_pending": [
+        "Layout (new design)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-datacenters-mug.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20666b94e6ce198802afa2",
+        "blueprint_id": 478,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Ceramic Mug 11oz (white)",
+        "base_cost_max_cents": 503,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 579,
+        "additional_cents": 299,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-TEARSMUG",
+          "title": "11oz",
+          "price_cents": 699,
+          "active": true,
+          "printify_product_id": "6b20666b94e6ce198802afa2",
+          "printify_variant_id": 65216
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-fueled-by-human-tears-poster",
+      "title": "FUELED BY HUMAN TEARS. Poster",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "A mint-to-blue teardrop over FUELED BY HUMAN TEARS. in white and mint-to-blue on ink. 11 x 14 inch matte poster, unframed. Printed to order.",
+      "images": [
+        "img/brobots/bro-fueled-by-human-tears-poster-1.jpg",
+        "img/brobots/bro-fueled-by-human-tears-poster-2.jpg",
+        "img/brobots/bro-fueled-by-human-tears-poster-3.jpg",
+        "img/brobots/bro-fueled-by-human-tears-poster-4.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "poster"
+      ],
+      "pairs": [
+        "bro-yum-human-tears-tee",
+        "bro-save-your-tears-mug"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"FUELED BY HUMAN TEARS.\"",
+        "Teardrop drawing (new art)"
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-fueled-poster.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b20666e94e6ce198802afa6",
+        "blueprint_id": 282,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Matte Vertical Poster 11 x 14 in",
+        "base_cost_max_cents": 592,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 599,
+        "additional_cents": 39,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-FUELED",
+          "title": "11″ x 14″ / Matte",
+          "price_cents": 799,
+          "active": true,
+          "printify_product_id": "6b20666e94e6ce198802afa6",
+          "printify_variant_id": 43135
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
+      "id": "bro-hand-drawn-how-quaint-tote",
+      "title": "HAND-DRAWN? HOW QUAINT. Tote",
+      "brand": "Brobots",
+      "type": "Accessories",
+      "collection": "Human Tears",
+      "description": "HAND-DRAWN? HOW QUAINT. in black with HOW QUAINT. in mint-to-blue, printed on a natural cotton canvas tote. Printed to order.",
+      "images": [
+        "img/brobots/bro-hand-drawn-how-quaint-tote-1.jpg",
+        "img/brobots/bro-hand-drawn-how-quaint-tote-2.jpg"
+      ],
+      "tags": [
+        "merch",
+        "human-tears",
+        "tote"
+      ],
+      "pairs": [
+        "bro-i-prompted-this-tee",
+        "bro-your-art-degree-called-tee"
+      ],
+      "fulfiller": "printify",
+      "canon_sources": [],
+      "design_copy_pending": [
+        "New line by merch for drop 3, pending Jessie: \"HAND-DRAWN? HOW QUAINT.\""
+      ],
+      "art": {
+        "file": "merch-art/brobots/ht-quaint-tote.png",
+        "placement": "front"
+      },
+      "printify": {
+        "product_id": "6b206671ed8b2e259806f88f",
+        "blueprint_id": 1313,
+        "print_provider_id": 99,
+        "provider": "Printify Choice",
+        "blank": "Cotton Canvas Tote Bag (OAD113), natural",
+        "base_cost_max_cents": 967,
+        "cost_read": "2026-12-14, live from the Printify draft",
+        "status": "draft, unpublished (Printify API shop, not connected to a sales channel; orders go by product and variant id)"
+      },
+      "printify_shipping": {
+        "first_cents": 419,
+        "additional_cents": 209,
+        "source": "Printify Choice US shipping profile, read 2026-12-14"
+      },
+      "variants": [
+        {
+          "sku": "BRO-QUAINT",
+          "title": "Natural / 15\" x 16\"",
+          "price_cents": 1299,
+          "active": true,
+          "printify_product_id": "6b206671ed8b2e259806f88f",
+          "printify_variant_id": 101409
+        }
+      ],
+      "drop": "Human Tears (drop 3)"
+    },
+    {
       "id": "brobots-factory-letterman",
       "title": "Brobots Factory Letterman Jacket",
       "brand": "Brobots",
