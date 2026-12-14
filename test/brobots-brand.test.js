@@ -38,3 +38,8 @@ test('menu labels are unchanged: store nav still says Shop, not the new name', (
     assert.match(nav, />Shop</, f);
   }
 });
+
+test('Brobots page titles: cart.js only adds "· Cart" on the cart page', () => {
+  const s = readFileSync(new URL('../public/cart.js', import.meta.url), 'utf8');
+  assert.match(s, /if \(BRAND !== 'brobots' \|\| onCartPage\) document\.title = name \+ ' · Cart';/);
+});

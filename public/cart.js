@@ -132,7 +132,10 @@ function render() {
   ensureDrawer();
   const name = catalog?.store?.name;
   if (name) {
-    document.title = name + ' · Cart';
+    // Brobots: only the cart page is titled "· Cart"; the store, product and confirmation pages keep their own titles.
+    const onCartPage = /\/cart\/?$/.test(location.pathname);
+    if (BRAND !== 'brobots' || onCartPage) document.title = name + ' · Cart';
+    else if (!/\/product\//.test(location.pathname) && !/\/confirmation\/?$/.test(location.pathname)) document.title = name;
     document.querySelectorAll('.fp-logo').forEach(el => { el.textContent = name; });
   }
   const cart = getCart();
