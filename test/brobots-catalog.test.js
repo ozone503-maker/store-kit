@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 
-// Brobots drop (Dec 2026): every Robot Culture piece stays coming soon with checkout off until Jessie says go,
+// Brobots (Dec 2026): Jessie said go ("dont do coming soon... let's sell", Dec 14): every piece with a Printify draft is for sale;
+// paused QC pieces (no Printify draft) stay coming soon.
 // SKUs are BRO-, prices follow the merch rule, and the brand has no Stripe key of its own.
 const read = p => JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8'));
 const cat = read('store/brands/brobots/catalog.json');
@@ -15,10 +16,15 @@ test('Robot Culture drop has at least 19 pieces and the MY BOTS HAVE BOTS tee le
   assert.equal(cat.products[0].id, 'bro-my-bots-have-bots-tee');
 });
 
-test('every Brobots product is coming soon with no purchasable variant', () => {
+test('every Brobots product with a Printify draft is for sale; paused pieces (no draft) stay coming soon and unbuyable', () => {
   for (const p of cat.products) {
-    assert.equal(p.coming_soon, true, p.id + ' must be coming_soon');
-    for (const v of p.variants) assert.equal(v.active, false, v.sku + ' must be inactive');
+    if (p.printify && p.printify.product_id) {
+      assert.ok(!p.coming_soon, p.id + ' must not be coming_soon');
+      assert.ok(p.variants.length && p.variants.every(v => v.active === true), p.id + ' variants must be active');
+    } else {
+      assert.equal(p.coming_soon, true, p.id + ' must stay coming_soon');
+      for (const v of p.variants) assert.equal(v.active, false, v.sku + ' must be inactive');
+    }
   }
 });
 
@@ -83,9 +89,8 @@ test('Factory Issue 01: 16 old pieces remain after the placeholder tee and the 6
 
 test('Factory Issue 01: passing pieces are listed like drop pieces (BRO- SKUs, Printify draft, price rule, art, shipping, images)', () => {
   for (const p of passed) {
-    assert.equal(p.coming_soon, true, p.id);
+    assert.ok(!p.coming_soon, p.id);
     assert.equal(p.fulfiller, 'printify');
-    assert.match(p.printify.status, /unpublished/);
     assert.ok(p.printify.product_id && p.printify.blueprint_id && p.printify.print_provider_id, p.id);
     assert.ok(p.qc.effective_dpi_min >= 300, p.id + ' print art must be 300 DPI or better');
     const want = rule(p.printify.base_cost_max_cents);
@@ -95,7 +100,7 @@ test('Factory Issue 01: passing pieces are listed like drop pieces (BRO- SKUs, P
     for (const v of p.variants) {
       assert.match(v.sku, /^BRO-[A-Z0-9-]+$/, v.sku);
       assert.equal(v.price_cents, want, v.sku);
-      assert.equal(v.active, false, v.sku);
+      assert.equal(v.active, true, v.sku);
       assert.equal(v.printify_product_id, p.printify.product_id, v.sku);
       assert.ok(v.printify_variant_id, v.sku);
     }
@@ -113,8 +118,11 @@ test('Factory Issue 01: no old BB- SKU is left on a passing piece, the old $28 p
   for (const p of old) assert.ok(!bad.test(p.title + ' ' + p.description), p.id);
 });
 
-test('Brobots has zero buyable variants across the whole catalog', () => {
-  assert.equal(cat.products.flatMap(p => p.variants).filter(v => v.active).length, 0);
+test('Brobots is selling: pieces with a Printify draft are buyable, and only the paused pieces are not', () => {
+  const buyable = cat.products.filter(p => !p.coming_soon && p.variants.some(v => v.active));
+  assert.equal(buyable.length, cat.products.filter(p => p.printify && p.printify.product_id).length);
+  assert.ok(buyable.length >= 27);
+  assert.ok(!/coming soon/i.test(cfg.hero.note || ''), 'hero note must not say coming soon');
 });
 
 test('every Brobots product that has a Printify draft is Printify Choice (provider 99), and no non-Choice piece remains', () => {

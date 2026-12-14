@@ -99,3 +99,7 @@ The 23 old concept pieces were checked for print art (300 DPI at print size, nev
 - Characters used: ShockBot, Tank, Mystery Drone Pilot (official models in store/characters). Layouts and the BROBOTS / SPACE FACTORY / THE CREW type lockups are new design copy, pending Jessie.
 - Deleted Dec 14 2026 (Jessie: "Delete them, Printify Choice only"): garment-dyed hoodie and pigment-dyed hoodie (SwiftPOD), sherpa jacket, washed sweatpants, pigment sweatpants and track pants (Fulfill Engine). Their unpublished Printify drafts were deleted. Every remaining Brobots Printify draft is Printify Choice (provider 99).
 - Listing images are Printify mockups, not generated photos of characters wearing the gear.
+
+## Live for sale (Dec 14 2026)
+
+Jessie said go: "dont do coming soon. mock those bad boys up and let's sell." Every Brobots piece that has a Printify Choice draft (drop 1, drop 2 and the 8 passing Factory Issue 01 pieces) is on sale: variants active, no coming soon. The 8 paused pieces (bomber, three jerseys, trucker, fitted cap, corduroy cap, cuffed beanie) stay coming soon and unbuyable.
