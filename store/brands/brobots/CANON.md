@@ -137,3 +137,7 @@ New lines written by merch for drop 3. Not canon until Jessie approves them.
 Also pending: the layouts, character placements and the stacked lowercase layout on Jessie's own lines.
 
 Share images for threads (1080 x 1080, "brobots.space/store" at the bottom) are in /workspace/brobots-merch/human-tears-share/.
+
+### MORE SLOP!!! (Dec 14 2026)
+
+Jessie, t107u: "MORE SLOP!!!" (approved, used as written). Added to Human Tears as a tee (with Tank), a 4 x 4 sticker and an 11oz mug, all live, Printify Choice, unpublished drafts. The mug leads with the left-side mockup, which shows MORE SLOP!!! in full. Layouts and the Tank placement are new design, pending Jessie.

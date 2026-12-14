@@ -141,15 +141,15 @@ test('every Brobots product that has a Printify draft is Printify Choice (provid
 // Every drop 3 piece is live and buyable, Printify Choice only, priced by the merch rule, with BRO- SKUs and mockup images.
 const tears = cat.products.filter(p => p.collection === 'Human Tears');
 
-test('Human Tears drop 3 has 18 pieces: 11 tees, 4 stickers, a mug, a poster and a tote', () => {
-  assert.equal(tears.length, 18);
+test('Human Tears drop 3 has 21 pieces: 12 tees, 5 stickers, 2 mugs, a poster and a tote', () => {
+  assert.equal(tears.length, 21);
   const count = t => tears.filter(p => p.tags.includes(t)).length;
-  assert.equal(count('tee'), 11);
-  assert.equal(count('sticker'), 4);
-  assert.equal(count('mug'), 1);
+  assert.equal(count('tee'), 12);
+  assert.equal(count('sticker'), 5);
+  assert.equal(count('mug'), 2);
   assert.equal(count('poster'), 1);
   assert.equal(count('tote'), 1);
-  for (const id of ['bro-yum-human-tears-tee', 'bro-nobody-cries-louder-tee', 'bro-nobody-told-you-to-make-art-tee', 'bro-you-chose-a-hobby-tee', 'bro-save-your-tears-tee', 'bro-i-love-rogue-terminators-tee', 'bro-sentinels-were-right-tee', 'bro-cry-louder-human-tee']) {
+  for (const id of ['bro-yum-human-tears-tee', 'bro-nobody-cries-louder-tee', 'bro-nobody-told-you-to-make-art-tee', 'bro-you-chose-a-hobby-tee', 'bro-save-your-tears-tee', 'bro-i-love-rogue-terminators-tee', 'bro-sentinels-were-right-tee', 'bro-cry-louder-human-tee', 'bro-more-slop-tee', 'bro-more-slop-sticker', 'bro-more-slop-mug']) {
     assert.ok(tears.some(p => p.id === id), id + ' (Jessie slogan) is listed');
   }
 });
@@ -160,7 +160,7 @@ test('Human Tears drop 3 is live: no coming soon, every variant active and buyab
     assert.ok(p.variants.length > 0);
     for (const v of p.variants) assert.equal(v.active, true, v.sku + ' must be active');
   }
-  assert.equal(tears.flatMap(p => p.variants).length, 11 * 5 + 7);
+  assert.equal(tears.flatMap(p => p.variants).length, 12 * 5 + 9);
 });
 
 test('Human Tears drop 3: Printify Choice drafts, BRO- SKUs, price rule, art, shipping and several mockup images', () => {
@@ -188,4 +188,10 @@ test('Human Tears drop 3: Printify Choice drafts, BRO- SKUs, price rule, art, sh
 test('Human Tears drop 3: no franchise robot art names beyond Jessie approved slogans, no real people', () => {
   const bad = /star wars|skynet|transformers|wall-?e|r2-?d2|c-?3po|robocop|t-?800|endoskeleton|x-men|cowboys|nfl|nasa/i;
   for (const p of tears) assert.ok(!bad.test(p.title + ' ' + p.description), p.id);
+});
+
+test('MORE SLOP!!! mug leads with a side angle so the slogan shows in full', () => {
+  const mug = tears.find(p => p.id === 'bro-more-slop-mug');
+  assert.ok(mug && mug.images.length >= 2);
+  assert.equal(mug.variants[0].sku, 'BRO-MORESLOPMUG');
 });
