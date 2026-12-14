@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPACE FACTORY RETAIL OUTLET</title>
+<meta name="description" content="SPACE FACTORY RETAIL OUTLET: robot culture merch, printed to order.">
+<link rel="stylesheet" href="store.css">
+<meta property="og:url" content="https://brobots.space/store/">
+<meta property="og:image" content="https://brobots.space/store/img/brobots/store-share-og-1200x630.jpg">
+<meta property="og:image:secure_url" content="https://brobots.space/store/img/brobots/store-share-og-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SPACE FACTORY RETAIL OUTLET: slogan tees and stickers, printed to order at brobots.space/store">
+<meta property="og:image" content="https://brobots.space/store/img/brobots/store-share-og-1200x1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="SPACE FACTORY RETAIL OUTLET: slogan tees and stickers, printed to order at brobots.space/store">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SPACE FACTORY RETAIL OUTLET">
+<meta name="twitter:description" content="Robot culture merch, printed to order.">
+<meta name="twitter:image" content="https://brobots.space/store/img/brobots/store-share-og-1200x630.jpg">
+<meta name="twitter:image:alt" content="SPACE FACTORY RETAIL OUTLET: slogan tees and stickers, printed to order at brobots.space/store">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+<header class="fp-head">
+  <a class="fp-logo" href="https://www.fruitypuppy.com/" data-site-home>Shop</a>
+  <nav>
+    <a href="https://www.fruitypuppy.com/" data-site-home>Home</a>
+    <a href="." data-shop-home>Shop</a>
+  </nav>
+</header>
+<main id="shop"><p>Loading...</p></main>
+<footer class="fp-foot">
+  <p id="tagline"></p>
+  <p class="fp-social"><a href="https://x.com/FruityPuppyIpo" target="_blank" rel="noopener noreferrer" aria-label="Fruity Puppy on X" title="X"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h4.6L20 20h-4.6z"/><path d="M19.6 4l-6.4 7.1M4.4 20l6.4-7.1"/></svg></a><a href="https://www.instagram.com/fruitypuppyskincream" target="_blank" rel="noopener noreferrer" aria-label="Fruity Puppy on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@fruitypuppy.com" target="_blank" rel="noopener noreferrer" aria-label="Fruity Puppy on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.9 2.4 4.7 5 4.9"/></svg></a><a href="https://youtube.com/@fruitypuppyskinscience" target="_blank" rel="noopener noreferrer" aria-label="Fruity Puppy on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/g/19fXBNPvgW/" target="_blank" rel="noopener noreferrer" aria-label="Fruity Puppy on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h-2.4A3.6 3.6 0 0 0 9 6.6V21"/><path d="M6 10.5h8"/></svg></a></p>
+</footer>
+<script>
+const BASE = location.pathname.startsWith('/store') ? '/store' : '';
+const params = new URLSearchParams(location.search);
+function brandFromHost() {
+  const h = location.hostname;
+  if (h.includes('brobots')) return 'brobots';
+  if (h.includes('kudoken')) return 'kudoken';
+  return '';
+}
+const safeBrand = v => /^[a-z0-9-]{1,40}$/i.test(v || '') ? v : '';
+const brand = safeBrand(params.get('brand')) || brandFromHost();
+const brandQ = brand ? '?brand=' + brand : '';
+const homes = { brobots: 'https://brobots.space', kudoken: 'https://kudoken.space' };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const money = c => '$' + (c / 100).toFixed(2).replace(/\.00$/, '');
+const imgSrc = u => /^https?:/.test(u) ? u : `${BASE}/${u}`;
+const href = p => `${BASE}/product/${p.id}${brandQ}`;
+const SWATCH = { White: '#f7f4f0', Carnation: '#f2a3b6', Plum: '#6b2a4a', Grey: '#9c9b9e', Black: '#211a1e' };
+const buyable = p => p.variants.filter(v => v.available !== false);
+
+function genericGrid(data, shop) {
+  shop.innerHTML = '<div class="grid"></div>';
+  const grid = shop.querySelector('.grid');
+  data.products.forEach(p => {
+    const v = p.variants[0];
+    const price = v.price_cents ? '$' + (v.price_cents / 100).toFixed(2) : '$5 shipping';
+    const card = document.createElement('div'); card.className = 'card';
+    card.innerHTML = `<h3><a href="${href(p)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p><p class="price">${price}</p><button class="add" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
+    grid.appendChild(card);
+  });
+}
+
+// Brand storefront for brands whose config has a "hero" (Brobots). Image cards grouped by collection; a product that is
+// coming soon, or has no available variant, shows a "Coming soon" tag instead of a cart button.
+function brandGrid(data, shop) {
+  const h = data.store.hero || {};
+  const groups = [];
+  data.products.filter(p => (p.images || []).length).forEach(p => {
+    const name = p.collection || '';
+    let g = groups.find(x => x.name === name);
+    if (!g) groups.push(g = { name, items: [] });
+    g.items.push(p);
+  });
+  const card = p => {
+    const v = p.variants[0];
+    const live = !p.coming_soon && buyable(p).length;
+    return `<article class="bb-card"><a class="bb-photo" href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)}" loading="lazy" width="600" height="600"></a><div class="bb-body"><h3><a href="${href(p)}">${esc(p.title)}</a></h3><p class="bb-price">${money(v.price_cents)}</p>${live ? `<button class="add" data-add-sku="${esc(buyable(p)[0].sku)}">Add to cart</button>` : '<span class="bb-soon">Coming soon</span>'}</div></article>`;
+  };
+  shop.innerHTML = `<section class="bb-hero"><span class="bb-stamp">${esc(h.eyebrow)}</span><h1>${esc(h.headline)} <span class="bb-grad">${esc(h.headline_accent)}</span></h1><p class="bb-sub">${esc(h.sub)}</p>${h.note ? `<p class="bb-note">${esc(h.note)}</p>` : ''}</section>`
+    + groups.map(g => `<section class="bb-rack"><h2>${esc(g.name)}</h2><div class="bb-grid">${g.items.map(card).join('')}</div></section>`).join('');
+}
+
+function merchCard(p) {
+  const soon = !buyable(p).length;
+  const vs = soon ? p.variants : buyable(p);
+  const v = vs[0];
+  const chips = vs.map((x, i) => `<label class="chip" title="${esc(x.title)}"><input type="radio" name="c-${esc(p.id)}" value="${esc(x.sku)}" ${i ? '' : 'checked'}${soon ? ' disabled' : ''}><span style="--sw:${SWATCH[x.title] || '#ccc'}"></span><b class="sr">${esc(x.title)}</b></label>`).join('');
+  return `<article class="rack-item" data-id="${esc(p.id)}">
+    <a class="rack-photo" href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="Ipo wearing the ${esc(p.title)}" loading="lazy" width="496" height="992"></a>
+    <div class="rack-info">
+      <h3><a href="${href(p)}">${esc(p.title.replace(/^Fruity Puppy /, ''))}</a></h3>
+      <p class="rack-price">${money(v.price_cents)}</p>
+    </div>
+    <fieldset class="chips"><legend class="sr">Color</legend>${chips}</fieldset>
+    ${soon ? '<button class="buy" type="button" disabled>Coming soon</button>' : `<button class="buy" type="button" data-add-sku="${esc(v.sku)}">Add to cart</button>`}
+  </article>`;
+}
+
+function jarCard(p) {
+  const vs = buyable(p);
+  const line = p.card_line ? `<span class="jar-line">${esc(p.card_line)}</span>` : '';
+  const img = p.images[0] ? `<img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.id === 'free-sample' ? 'A real Fruity Puppy sample jar held between two fingers' : p.title)}" loading="lazy">` : '<div class="jar-blank" aria-hidden="true"></div>';
+  if (!vs.length) return `<li class="jar out"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a><span class="stock-out">${p.coming_soon ? 'Coming soon' : 'Out of stock'}</span></li>`;
+  const v = vs[0];
+  if (p.subscription) {
+    // Subscriptions check out on their own (Stripe subscription mode), straight from the join link.
+    return `<li class="jar club"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a>${line}<span class="jar-price">${money(v.price_cents)}/mo</span><a class="buy" href="${BASE}/buy/${encodeURIComponent(v.sku)}${brandQ}">Join the club</a></li>`;
+  }
+  const price = v.price_cents ? money(v.price_cents) : 'Free, $5 shipping';
+  return `<li class="jar"><a href="${href(p)}">${img}<span class="jar-name">${esc(p.title)}</span></a>${line}<span class="jar-price">${price}</span><button class="buy" type="button" data-add-sku="${esc(v.sku)}">${esc(p.button_label || 'Add to cart')}</button></li>`;
+}
+
+function logoCard(p) {
+  const colors = [...new Set(p.variants.map(v => v.title.split(' / ')[0]))].join(', ');
+  const sizes = p.size_chart ? p.size_chart.rows.map(r => r[0]).join(', ') : '';
+  const who = p.model ? `${p.model} wearing the ${p.title}` : `The ${p.title}, laid flat`;
+  const live = !p.draft && p.variants.some(v => v.available);
+  return `<li class="logo-item"><a href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(who)}" loading="lazy" width="360" height="${p.model ? 640 : 480}"></a>
+    <h4><a href="${href(p)}">${esc(p.title.replace(p.logo + ' ', ''))}</a></h4>
+    <p class="logo-price">${money(p.variants[0].price_cents)} ${live ? '' : '<span class="soon">Coming soon</span>'}</p>
+    <p class="logo-var">${esc(colors)}${sizes ? `<br>${esc(sizes)}` : ''}</p>
+    ${live ? `<a class="buy logo-buy" href="${href(p)}">Pick size and color</a>` : ''}</li>`;
+}
+
+function goodsCard(p) {
+  const vs = buyable(p);
+  const v = vs[0] || p.variants[0];
+  const action = !vs.length ? '<button class="buy" type="button" disabled>Coming soon</button>'
+    : vs.length > 1 ? `<a class="buy" href="${href(p)}">Pick a size</a>`
+    : `<button class="buy" type="button" data-add-sku="${esc(v.sku)}">Add to cart</button>`;
+  return `<li class="goods-item"><a href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="${esc(p.title)} with Ipo" loading="lazy" width="540" height="540"><span class="goods-name">${esc(p.title)}</span></a>
+    <span class="goods-price">${money(v.price_cents)}</span>${action}</li>`;
+}
+
+function goodsSection(items) {
+  return `<section class="goods" aria-labelledby="goods-h">
+    <h2 id="goods-h">Keep it cold goods</h2>
+    <p class="goods-sub">Mugs, caps, socks, stickers, prints and more for the fridge crowd. Printed to order.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
+    <ul class="goods-grid">${items.map(goodsCard).join('')}</ul>
+  </section>`;
+}
+
+function shoesSection(items) {
+  return `<section class="goods shoes" aria-labelledby="shoes-h">
+    <h2 id="shoes-h">Fruity Puppy shoes</h2>
+    <p class="goods-sub">Flip flops, slides and sneakers in our fruit prints. Printed to order through Printify.${items.every(p => !buyable(p).length) ? ' Coming soon.' : ''}</p>
+    <ul class="goods-grid">${items.map(goodsCard).join('')}</ul>
+  </section>`;
+}
+
+function logoSection(items) {
+  const groups = [...new Set(items.map(p => p.logo))];
+  return `<section class="logos" aria-labelledby="logos-h">
+    <h2 id="logos-h">The label collection</h2>
+    <p class="logos-sub">Our jar labels, made wearable. Printed to order and shipped from the US. Beach hoodies and blankets are coming soon.</p>
+    ${groups.map(g => `<details class="logo-group"${g === groups[0] ? ' open' : ''}><summary>${esc(g)}</summary><ul class="logo-row">${items.filter(p => p.logo === g).map(logoCard).join('')}</ul></details>`).join('')}
+  </section>`;
+}
+
+function fruityPuppy(data, shop) {
+  document.body.classList.add('fp');
+  const merch = data.products.filter(p => p.collection === 'Standard' && p.images.length);
+  const skin = data.products.filter(p => p.collection !== 'Standard' && p.collection !== 'Logo' && p.collection !== 'Goods' && p.collection !== 'Shoes');
+  const goods = data.products.filter(p => p.collection === 'Goods' && p.images.length);
+  const shoes = data.products.filter(p => p.collection === 'Shoes' && p.images.length);
+  const logoDrafts = data.products.filter(p => p.collection === 'Logo' && p.images.length);
+  const inStock = skin.filter(p => buyable(p).length);
+  const out = skin.filter(p => !buyable(p).length);
+  shop.innerHTML = `
+  <section class="topbuy" aria-labelledby="top-h">
+    <h1 id="top-h" class="top-h">Fresh fruit skin cream that cools, soothes and moisturizes</h1>
+    <p class="fridge-sub">Fresh fruit skin nutrition from Hawaiʻi.</p>
+    <ul class="jars top">${inStock.map(jarCard).join('')}</ul>
+  </section>
+  ${goods.length ? goodsSection(goods) : ''}
+  ${shoes.length ? shoesSection(shoes) : ''}
+  ${logoDrafts.length ? logoSection(logoDrafts) : ''}
+  <section class="runway" aria-labelledby="runway-h">
+    <h2 id="runway-h" class="runway-h">Ipo wears it first<br>you wear it next</h2>
+    <p class="runway-sub">Soft goods from Fruity Puppy, modeled by the pink poodle herself.</p>
+    <ol class="runway-strip">${merch.map(p => `<li><a href="${href(p)}"><img src="${esc(imgSrc(p.images[0]))}" alt="Ipo wearing the ${esc(p.title)}" width="496" height="992" ${merch.indexOf(p) < 3 ? 'fetchpriority="high"' : 'loading="lazy"'}><span>${esc(p.title.replace(/^Fruity Puppy /, ''))}</span></a></li>`).join('')}</ol>
+  </section>
+  <section class="rack" aria-labelledby="rack-h">
+    <h2 id="rack-h">The rack</h2>
+    <div class="rack-grid">${merch.map(merchCard).join('')}</div>
+  </section>
+  ${out.length ? `<section class="fridge" aria-labelledby="fridge-h">
+    <h2 id="fridge-h">More from the fridge</h2>
+    <p class="fridge-sub">${out.every(p => p.coming_soon) ? 'Coming soon' : 'Out of stock right now'}</p>
+    <ul class="jars small">${out.map(jarCard).join('')}</ul>
+  </section>` : ''}
+  <figure class="outlet">
+    <img src="${BASE}/img/ipo-erv-fitting-room-outlet.jpg" alt="Ipo on a fitting room bench holding a yellow top, Erv standing beside her" loading="lazy" width="620" height="775">
+    <figcaption>Ipo and Erv, deep in a fitting room decision</figcaption>
+  </figure>`;
+  shop.addEventListener('change', e => {
+    if (e.target.matches('.chips input')) {
+      const card = e.target.closest('.rack-item');
+      card.querySelector('.buy').dataset.addSku = e.target.value;
+    }
+  });
+}
+
+fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => {
+  if (data.store && data.store.name) document.title = data.store.name;
+  const logo = document.querySelector('.fp-logo');
+  if (logo && data.store) logo.textContent = data.store.name;
+  if (data.store && data.store.hero && data.store.name) {
+    const setMeta = (attr, key, val) => { let m = document.head.querySelector('meta[' + attr + '="' + key + '"]'); if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); } m.setAttribute('content', val); };
+    setMeta('name', 'description', data.store.name + ': robot culture merch, printed to order.');
+    setMeta('property', 'og:site_name', data.store.name);
+    setMeta('property', 'og:title', data.store.name);
+    setMeta('property', 'og:type', 'website');
+  }
+  const tag = document.getElementById('tagline');
+  if (tag && data.store) tag.textContent = data.store.tagline || '';
+  const home = homes[brand] || 'https://fruitypuppy.com';
+  const foot = document.querySelector('.fp-foot');
+  if (foot && brand) foot.innerHTML = `<p>${esc(data.store?.tagline)}</p><p><a href="${home}">${home.replace('https://', '')}</a></p>`;
+  const shop = document.getElementById('shop');
+  if (brand) document.body.classList.add('brand-' + brand);
+  if (brand && data.store && data.store.hero) brandGrid(data, shop); else if (brand) genericGrid(data, shop); else fruityPuppy(data, shop);
+}).catch(() => { document.getElementById('shop').textContent = 'The shop did not load. Refresh the page to try again.'; });
+</script>
+<script src="cart.js" defer></script>
+<script>(function(){var s=document.createElement('script');s.src=(location.pathname.indexOf('/store')===0?'/store':'')+'/signup.js';s.defer=true;document.head.appendChild(s)})()</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>

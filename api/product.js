@@ -56,6 +56,7 @@ export async function GET(request) {
 <title>${esc(product.title)} · ${esc(config.name || 'Shop')}</title>
 <meta name="description" content="${esc((product.description || '').slice(0, 160))}">
 ${brandKey && config.hero ? `<meta property="og:site_name" content="${esc(config.name)}"><meta property="og:title" content="${esc(product.title)} · ${esc(config.name)}"><meta property="og:type" content="product">` : ''}
+${brandKey && config.hero && (product.images || [])[0] ? (() => { const src = product.images[0]; const abs = /^https?:/.test(src) ? src : 'https://brobots.space/store/' + src.replace(/^\//, ''); return `<meta property="og:image" content="${esc(abs)}"><meta property="og:image:alt" content="${esc(product.title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(product.title)} · ${esc(config.name)}"><meta name="twitter:image" content="${esc(abs)}">`; })() : ''}
 <link id="css" rel="stylesheet" href="../store.css">
 </head>
 <body class="${brandKey ? 'brand-' + esc(brandKey) : 'fp'}">
