@@ -216,3 +216,10 @@ a.buy,a.add{display:inline-flex;align-items:center;justify-content:center;text-d
 .brand-brobots #cart-badge{background:var(--bb-teal);color:var(--bb-ink);font-family:var(--bb-mono);font-weight:700}
 .brand-brobots .stock-out{color:var(--bb-ink)}
 .brand-brobots .fp-head{padding-right:clamp(130px,16vw,170px)}
+
+/* Space Factory Retail Outlet wordmark (Brobots store only) */
+.brand-brobots .fp-logo{font-size:clamp(15px,1.9vw,21px);letter-spacing:.09em;line-height:1.1;display:inline-flex;align-items:center;gap:.55em;max-width:60%}
+.brand-brobots .fp-logo::before{content:"";flex:0 0 auto;width:.62em;height:.62em;border-radius:2px;background:var(--bb-grad);box-shadow:0 0 0 2px var(--bb-ink),0 0 0 3px var(--bb-mint)}
+.brand-brobots .bb-hero .bb-stamp{color:var(--bb-mint);border-color:var(--bb-mint)}
+@media(max-width:700px){.brand-brobots .fp-logo{font-size:14px;letter-spacing:.06em;max-width:52%}}
+@media(max-width:420px){.brand-brobots .fp-logo{font-size:12px;max-width:48%}}

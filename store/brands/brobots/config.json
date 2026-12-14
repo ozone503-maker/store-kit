@@ -1,5 +1,5 @@
 {
-  "name": "Brobots",
+  "name": "SPACE FACTORY RETAIL OUTLET",
   "tagline": "Robot culture, printed to order. Brobots Space Factory, Hawaiʻi.",
   "currency": "usd",
   "theme": {
@@ -58,9 +58,9 @@
     }
   },
   "hero": {
-    "eyebrow": "The shop",
-    "headline": "Robot culture.",
-    "headline_accent": "Printed to order.",
+    "eyebrow": "Brobots Space Factory",
+    "headline": "Space Factory",
+    "headline_accent": "Retail Outlet.",
     "sub": "We don’t use a robot. We use a team of robots.",
     "note": "Printed to order by Printify. Shipping is added at checkout."
   }

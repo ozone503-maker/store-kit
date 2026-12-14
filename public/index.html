@@ -196,6 +196,13 @@ fetch(BASE + '/api/catalog' + brandQ).then(r => r.json()).then(data => {
   if (data.store && data.store.name) document.title = data.store.name;
   const logo = document.querySelector('.fp-logo');
   if (logo && data.store) logo.textContent = data.store.name;
+  if (data.store && data.store.hero && data.store.name) {
+    const setMeta = (attr, key, val) => { let m = document.head.querySelector('meta[' + attr + '="' + key + '"]'); if (!m) { m = document.createElement('meta'); m.setAttribute(attr, key); document.head.appendChild(m); } m.setAttribute('content', val); };
+    setMeta('name', 'description', data.store.name + ': robot culture merch, printed to order.');
+    setMeta('property', 'og:site_name', data.store.name);
+    setMeta('property', 'og:title', data.store.name);
+    setMeta('property', 'og:type', 'website');
+  }
   const tag = document.getElementById('tagline');
   if (tag && data.store) tag.textContent = data.store.tagline || '';
   const home = homes[brand] || 'https://fruitypuppy.com';

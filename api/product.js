@@ -55,6 +55,7 @@ export async function GET(request) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(product.title)} · ${esc(config.name || 'Shop')}</title>
 <meta name="description" content="${esc((product.description || '').slice(0, 160))}">
+${brandKey && config.hero ? `<meta property="og:site_name" content="${esc(config.name)}"><meta property="og:title" content="${esc(product.title)} · ${esc(config.name)}"><meta property="og:type" content="product">` : ''}
 <link id="css" rel="stylesheet" href="../store.css">
 </head>
 <body class="${brandKey ? 'brand-' + esc(brandKey) : 'fp'}">
