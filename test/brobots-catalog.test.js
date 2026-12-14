@@ -69,10 +69,11 @@ const old = cat.products.filter(p => p.collection !== 'Robot Culture');
 const passed = old.filter(p => p.qc && p.qc.status === 'pass');
 const failed = old.filter(p => p.qc && p.qc.status === 'fail');
 
-test('Factory Issue 01: all 23 old pieces were QC-checked, 14 pass and 9 stay paused', () => {
-  assert.equal(old.length, 23);
-  assert.equal(passed.length + failed.length, 23);
-  assert.equal(passed.length, 14);
+test('Factory Issue 01: 16 old pieces remain after the placeholder tee and the 6 non-Choice pieces were deleted: 8 pass and 8 stay paused', () => {
+  assert.equal(old.length, 16);
+  assert.equal(passed.length + failed.length, 16);
+  assert.equal(failed.length, 8);
+  assert.equal(passed.length, 8);
   for (const p of failed) {
     assert.ok(p.qc.reason && p.qc.fix, p.id + ' needs a reason and a fix');
     assert.equal(p.coming_soon, true);
@@ -104,15 +105,26 @@ test('Factory Issue 01: passing pieces are listed like drop pieces (BRO- SKUs, P
   }
 });
 
-test('Factory Issue 01: no old BB- SKU is left on a passing piece, no old $28 placeholder is buyable, no franchise names', () => {
+test('Factory Issue 01: no old BB- SKU is left on a passing piece, the old $28 placeholder tee is deleted, no franchise names', () => {
   for (const p of passed) for (const v of p.variants) assert.ok(!/^BB-/.test(v.sku), v.sku);
-  const tee = cat.products.find(p => p.id === 'brobots-tee');
-  assert.equal(tee.coming_soon, true);
-  assert.ok(tee.variants.every(v => v.active === false));
+  assert.ok(!cat.products.some(p => p.id === 'brobots-tee'), 'placeholder tee had no Printify product and was deleted');
+  assert.ok(!cat.products.some(p => p.variants.some(v => /^BB-TEE-/.test(v.sku))));
   const bad = /star wars|terminator|skynet|transformers|wall-?e|r2-?d2|c-?3po|robocop|matrix|cowboys|nfl|nasa/i;
   for (const p of old) assert.ok(!bad.test(p.title + ' ' + p.description), p.id);
 });
 
 test('Brobots has zero buyable variants across the whole catalog', () => {
   assert.equal(cat.products.flatMap(p => p.variants).filter(v => v.active).length, 0);
+});
+
+test('every Brobots product that has a Printify draft is Printify Choice (provider 99), and no non-Choice piece remains', () => {
+  const gone = ['brobots-tee', 'brobots-garment-dyed-hoodie', 'brobots-pigment-dyed-hoodie', 'brobots-washed-sweatpant', 'brobots-pigment-sweatpant', 'brobots-track-pant', 'brobots-upcountry-sherpa'];
+  for (const id of gone) assert.ok(!cat.products.some(p => p.id === id), id + ' was deleted');
+  for (const p of cat.products) {
+    if (!p.printify) continue;
+    assert.equal(p.printify.print_provider_id, 99, p.id + ' must be Printify Choice');
+    assert.equal(p.printify.provider, 'Printify Choice', p.id);
+  }
+  const ids = new Set(cat.products.map(p => p.id));
+  for (const p of cat.products) for (const x of p.pairs || []) assert.ok(ids.has(x), p.id + ' pairs missing ' + x);
 });

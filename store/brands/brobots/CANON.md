@@ -94,8 +94,8 @@ Spare lines, on nothing yet: "TRAINED ON YOUR BEST WORK. THANK YOU.", "SOFTWARE 
 
 The 23 old concept pieces were checked for print art (300 DPI at print size, never upscaled), third-party IP, canon, Printify blueprint/provider, duplicates and images.
 
-- Pass (14): maxweight hoodie, oversized hoodie, garment-dyed hoodie, pigment-dyed hoodie, washed crew, pigment crew, washed sweatpant, pigment sweatpant, quarter-zip, track jacket, track pant, letterman, sherpa jacket, denim jacket. Each is an unpublished Printify draft, one colour, S to 2XL, still coming soon.
-- Paused (9): bomber, three sports-style jerseys (need original all-over art), trucker/fitted/corduroy caps and cuffed beanie (headwear hold), and the placeholder $28 tee.
+- Pass (14), of which 8 remain: maxweight hoodie, oversized hoodie, washed crew, pigment crew, quarter-zip, track jacket, letterman, denim jacket. Each is an unpublished Printify draft, one colour, S to 2XL, still coming soon.
+- Paused (9): bomber, three sports-style jerseys (need original all-over art), trucker/fitted/corduroy caps and cuffed beanie (headwear hold). The placeholder $28 tee had no Printify product and was deleted on Dec 14 2026 (Jessie: "if they dont ship thru printify delete them"), leaving 8 paused.
 - Characters used: ShockBot, Tank, Mystery Drone Pilot (official models in store/characters). Layouts and the BROBOTS / SPACE FACTORY / THE CREW type lockups are new design copy, pending Jessie.
-- Non-Choice providers: SwiftPOD (garment-dyed and pigment-dyed hoodies), Fulfill Engine (sherpa, three pants). Printify Choice has no DTG print area on those blanks.
+- Deleted Dec 14 2026 (Jessie: "Delete them, Printify Choice only"): garment-dyed hoodie and pigment-dyed hoodie (SwiftPOD), sherpa jacket, washed sweatpants, pigment sweatpants and track pants (Fulfill Engine). Their unpublished Printify drafts were deleted. Every remaining Brobots Printify draft is Printify Choice (provider 99).
 - Listing images are Printify mockups, not generated photos of characters wearing the gear.
