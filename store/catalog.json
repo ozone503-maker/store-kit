@@ -519,11 +519,11 @@
     },
     {
       "id": "fp-kilauea",
-      "title": "Fruity Puppy K\u012blauea Hoodie",
+      "title": "Fruity Puppy Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Standard",
-      "description": "The standard. Midweight hooded sweatshirt, the one you wear because it is cold and you are going out anyway. Named for K\u012blauea: active, steady, not a stunt.",
+      "description": "The standard. Midweight hooded sweatshirt, the one you wear because it is cold and you are going out anyway. Named for Kīlauea: active, steady, not a stunt.",
       "images": [
         "img/fp-kilauea.webp"
       ],
@@ -538,7 +538,7 @@
       ],
       "fulfiller": "printify",
       "size_chart": {
-        "title": "K\u012blauea hoodie size chart",
+        "title": "Kīlauea hoodie size chart",
         "note": "Standard hooded sweatshirt. Unisex.",
         "headers": [
           "Size",
@@ -1229,7 +1229,7 @@
     },
     {
       "id": "logo-fruity-puppy-original-kilauea-hoodie",
-      "title": "Fruity Puppy Original K\u012blauea Hoodie",
+      "title": "Fruity Puppy Original Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -2135,7 +2135,7 @@
     },
     {
       "id": "logo-lava-guava-pink-kilauea-hoodie",
-      "title": "Lava-Guava Pink K\u012blauea Hoodie",
+      "title": "Lava-Guava Pink Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -3041,7 +3041,7 @@
     },
     {
       "id": "logo-lava-guava-black-kilauea-hoodie",
-      "title": "Lava-Guava Volcanic K\u012blauea Hoodie",
+      "title": "Lava-Guava Volcanic Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -3947,7 +3947,7 @@
     },
     {
       "id": "logo-fpx-kilauea-hoodie",
-      "title": "FPX K\u012blauea Hoodie",
+      "title": "FPX Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -4853,7 +4853,7 @@
     },
     {
       "id": "logo-moon-tea-kilauea-hoodie",
-      "title": "Moon Tea K\u012blauea Hoodie",
+      "title": "Moon Tea Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -5759,7 +5759,7 @@
     },
     {
       "id": "logo-thorny-toad-kilauea-hoodie",
-      "title": "Thorny Toad K\u012blauea Hoodie",
+      "title": "Thorny Toad Kīlauea Hoodie",
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Logo",
@@ -6917,7 +6917,7 @@
       "brand": "Fruity Puppy",
       "type": "Home",
       "collection": "Goods",
-      "description": "A 14 x 14 in square pillow with a real photo of cranberry hibiscus picked on our farm in Hawai\u02bbi. Printed to order through Printify.",
+      "description": "A 14 x 14 in square pillow with a real photo of cranberry hibiscus picked on our farm in Hawaiʻi. Printed to order through Printify.",
       "images": [
         "img/goods/cranberry-hibiscus-pillow.webp"
       ],
@@ -7799,7 +7799,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Fruity Puppy brand graphic on a Bella+Canvas 3001 unisex jersey tee. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
+      "description": "Fruity Puppy brand graphic on a Bella+Canvas 3001 white unisex jersey tee. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fruity-puppy-tee.webp"
       ],
@@ -7818,93 +7818,48 @@
       },
       "variants": [
         {
-          "sku": "OM-FP-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-FP-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FP-TEE-18151",
-          "title": "Dark Grey Heather / XL",
+          "sku": "OM-FP-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18151,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FP-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-FP-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18103,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FP-TEE-18148",
-          "title": "Dark Grey Heather / S",
+          "sku": "OM-FP-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18148,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FP-TEE-18101",
-          "title": "Black / M",
+          "sku": "OM-FP-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FP-TEE-18149",
-          "title": "Dark Grey Heather / M",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18149,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FP-TEE-18150",
-          "title": "Dark Grey Heather / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18150,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FP-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FP-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18104,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-FP-TEE-18152",
-          "title": "Dark Grey Heather / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2510f9a1359f4cd0020029",
-          "printify_variant_id": 18152,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -7919,27 +7874,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -7951,7 +7906,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Fruity Puppy brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
+      "description": "Fruity Puppy brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fruity-puppy-hoodie.webp"
       ],
@@ -7970,93 +7925,48 @@
       },
       "variants": [
         {
-          "sku": "OM-FP-HDY-32878",
-          "title": "Dark Heather / S",
+          "sku": "OM-FP-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32878,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FP-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-FP-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FP-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-FP-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FP-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-FP-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32921,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FP-HDY-32880",
-          "title": "Dark Heather / L",
+          "sku": "OM-FP-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32880,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FP-HDY-32918",
-          "title": "Black / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32918,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FP-HDY-32881",
-          "title": "Dark Heather / XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32881,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FP-HDY-32879",
-          "title": "Dark Heather / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32879,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FP-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-FP-HDY-32882",
-          "title": "Dark Heather / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b251103800b50a43608b715",
-          "printify_variant_id": 32882,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -8071,27 +7981,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8103,7 +8013,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Fruity Puppy brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
+      "description": "Fruity Puppy brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fruity-puppy-crewneck.webp"
       ],
@@ -8122,94 +8032,49 @@
       },
       "variants": [
         {
-          "sku": "OM-FP-CRW-25505",
-          "title": "Dark Heather / 2XL",
+          "sku": "OM-FP-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25505,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FP-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b25110da1359f4cd0020040",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FP-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b25110da1359f4cd0020040",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FP-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b25110da1359f4cd0020040",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FP-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b25110da1359f4cd0020040",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-FP-CRW-25521",
-          "title": "Black / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25521,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-FP-CRW-25474",
-          "title": "Dark Heather / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25474,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25381",
-          "title": "Dark Heather / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25381,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25443",
-          "title": "Dark Heather / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25443,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25412",
-          "title": "Dark Heather / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25412,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FP-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b25110da1359f4cd0020040",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -8223,27 +8088,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8255,7 +8120,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "Fruity Puppy embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
+      "description": "Fruity Puppy embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. Skin eats. Feed it well. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fruity-puppy-beanie.webp"
       ],
@@ -8274,21 +8139,12 @@
       },
       "variants": [
         {
-          "sku": "OM-FP-BNE-116417",
-          "title": "Black",
+          "sku": "OM-FP-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b251114a1359f4cd0020048",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-FP-BNE-116421",
-          "title": "Dark Grey",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b251114a1359f4cd0020048",
-          "printify_variant_id": 116421,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
@@ -8299,7 +8155,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Thorny Toad brand graphic on a Bella+Canvas 3001 unisex jersey tee. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
+      "description": "Thorny Toad brand graphic on a Bella+Canvas 3001 white unisex jersey tee. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-thorny-toad-tee.webp"
       ],
@@ -8318,93 +8174,48 @@
       },
       "variants": [
         {
-          "sku": "OM-TT-TEE-18229",
-          "title": "Heather Forest / M",
+          "sku": "OM-TT-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18229,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-TT-TEE-18230",
-          "title": "Heather Forest / L",
+          "sku": "OM-TT-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18230,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-TT-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-TT-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-TT-TEE-18228",
-          "title": "Heather Forest / S",
+          "sku": "OM-TT-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18228,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-TT-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-TT-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18103,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-TT-TEE-18101",
-          "title": "Black / M",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-TT-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-TT-TEE-18231",
-          "title": "Heather Forest / XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18231,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-TT-TEE-18232",
-          "title": "Heather Forest / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18232,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-TT-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25112204518de555095796",
-          "printify_variant_id": 18104,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -8419,27 +8230,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8451,7 +8262,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Thorny Toad brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
+      "description": "Thorny Toad brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-thorny-toad-hoodie.webp"
       ],
@@ -8470,93 +8281,48 @@
       },
       "variants": [
         {
-          "sku": "OM-TT-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-TT-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-TT-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-TT-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-TT-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-TT-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 32921,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-TT-HDY-32918",
-          "title": "Black / S",
+          "sku": "OM-TT-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 32918,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-TT-HDY-33420",
-          "title": "Forest Green / XL",
+          "sku": "OM-TT-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 33420,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-TT-HDY-33419",
-          "title": "Forest Green / L",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 33419,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-TT-HDY-33418",
-          "title": "Forest Green / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 33418,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-TT-HDY-33417",
-          "title": "Forest Green / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 33417,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-TT-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-TT-HDY-33421",
-          "title": "Forest Green / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25112e04518de555095799",
-          "printify_variant_id": 33421,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -8571,27 +8337,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8603,7 +8369,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Thorny Toad brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
+      "description": "Thorny Toad brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-thorny-toad-crewneck.webp"
       ],
@@ -8622,94 +8388,49 @@
       },
       "variants": [
         {
-          "sku": "OM-TT-CRW-25524",
-          "title": "Forest Green / 2XL",
+          "sku": "OM-TT-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25524,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-TT-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511382f0b08c0320c9d15",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-TT-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511382f0b08c0320c9d15",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-TT-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511382f0b08c0320c9d15",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-TT-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511382f0b08c0320c9d15",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-TT-CRW-25521",
-          "title": "Black / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25521,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-TT-CRW-25493",
-          "title": "Forest Green / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25493,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25462",
-          "title": "Forest Green / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25462,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25400",
-          "title": "Forest Green / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25400,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-TT-CRW-25431",
-          "title": "Forest Green / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511382f0b08c0320c9d15",
-          "printify_variant_id": 25431,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -8723,27 +8444,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8755,7 +8476,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "Thorny Toad embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
+      "description": "Thorny Toad embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. Five volcano plants. Four functions. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-thorny-toad-beanie.webp"
       ],
@@ -8774,21 +8495,12 @@
       },
       "variants": [
         {
-          "sku": "OM-TT-BNE-116417",
-          "title": "Black",
+          "sku": "OM-TT-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b25113ec89c0381d304b15c",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-TT-BNE-116432",
-          "title": "Spruce",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b25113ec89c0381d304b15c",
-          "printify_variant_id": 116432,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
@@ -8799,7 +8511,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Moon Tea brand graphic on a Bella+Canvas 3001 unisex jersey tee. Evening botanical toner. Made to order by Printify and shipped from the US.",
+      "description": "Moon Tea brand graphic on a Bella+Canvas 3001 white unisex jersey tee. Evening botanical toner. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-moon-tea-tee.webp"
       ],
@@ -8818,93 +8530,48 @@
       },
       "variants": [
         {
-          "sku": "OM-MT-TEE-18509",
-          "title": "Team Purple / M",
+          "sku": "OM-MT-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18509,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-MT-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-MT-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-MT-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-MT-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18103,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-MT-TEE-18511",
-          "title": "Team Purple / XL",
+          "sku": "OM-MT-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18511,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-MT-TEE-18101",
-          "title": "Black / M",
+          "sku": "OM-MT-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-MT-TEE-18508",
-          "title": "Team Purple / S",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18508,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-MT-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-MT-TEE-18510",
-          "title": "Team Purple / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18510,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-MT-TEE-18512",
-          "title": "Team Purple / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18512,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-MT-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b25114fc89c0381d304b16a",
-          "printify_variant_id": 18104,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -8919,27 +8586,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -8951,7 +8618,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Moon Tea brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. Evening botanical toner. Made to order by Printify and shipped from the US.",
+      "description": "Moon Tea brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. Evening botanical toner. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-moon-tea-hoodie.webp"
       ],
@@ -8970,93 +8637,48 @@
       },
       "variants": [
         {
-          "sku": "OM-MT-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-MT-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-MT-HDY-33377",
-          "title": "Purple / S",
+          "sku": "OM-MT-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 33377,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-MT-HDY-33380",
-          "title": "Purple / XL",
+          "sku": "OM-MT-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 33380,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-MT-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-MT-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-MT-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-MT-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 32921,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-MT-HDY-33379",
-          "title": "Purple / L",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 33379,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-MT-HDY-32918",
-          "title": "Black / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 32918,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-MT-HDY-33378",
-          "title": "Purple / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 33378,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-MT-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-MT-HDY-33381",
-          "title": "Purple / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25115afde94e8d2000f48c",
-          "printify_variant_id": 33381,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -9071,27 +8693,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9103,7 +8725,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Moon Tea brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. Evening botanical toner. Made to order by Printify and shipped from the US.",
+      "description": "Moon Tea brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. Evening botanical toner. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-moon-tea-crewneck.webp"
       ],
@@ -9122,94 +8744,49 @@
       },
       "variants": [
         {
-          "sku": "OM-MT-CRW-25514",
-          "title": "Purple / 2XL",
+          "sku": "OM-MT-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25514,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-MT-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251165c89c0381d304b17c",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-MT-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251165c89c0381d304b17c",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-MT-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251165c89c0381d304b17c",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-MT-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251165c89c0381d304b17c",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-MT-CRW-25521",
-          "title": "Black / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25521,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-MT-CRW-25483",
-          "title": "Purple / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25483,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25421",
-          "title": "Purple / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25421,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25452",
-          "title": "Purple / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25452,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25390",
-          "title": "Purple / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25390,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-MT-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251165c89c0381d304b17c",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -9223,27 +8800,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9255,7 +8832,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "Moon Tea embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. Evening botanical toner. Made to order by Printify and shipped from the US.",
+      "description": "Moon Tea embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. Evening botanical toner. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-moon-tea-beanie.webp"
       ],
@@ -9274,21 +8851,12 @@
       },
       "variants": [
         {
-          "sku": "OM-MT-BNE-116417",
-          "title": "Black",
+          "sku": "OM-MT-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b25116b800b50a43608b75d",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-MT-BNE-116425",
-          "title": "Navy",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b25116b800b50a43608b75d",
-          "printify_variant_id": 116425,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
@@ -9299,7 +8867,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Desert Squirt brand graphic on a Bella+Canvas 3001 unisex jersey tee. For skin that's been parched. Made to order by Printify and shipped from the US.",
+      "description": "Desert Squirt brand graphic on a Bella+Canvas 3001 white unisex jersey tee. For skin that's been parched. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-desert-squirt-tee.webp"
       ],
@@ -9318,93 +8886,48 @@
       },
       "variants": [
         {
-          "sku": "OM-DS-TEE-39583",
-          "title": "Brown / L",
+          "sku": "OM-DS-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 39583,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-DS-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-DS-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-DS-TEE-39586",
-          "title": "Brown / XL",
+          "sku": "OM-DS-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 39586,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-DS-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-DS-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 18103,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-DS-TEE-39580",
-          "title": "Brown / M",
+          "sku": "OM-DS-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 39580,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-DS-TEE-18101",
-          "title": "Black / M",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-DS-TEE-39577",
-          "title": "Brown / S",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 39577,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-DS-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-DS-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 18104,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-DS-TEE-39589",
-          "title": "Brown / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b251177c89c0381d304b187",
-          "printify_variant_id": 39589,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -9419,27 +8942,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9451,7 +8974,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Desert Squirt brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. For skin that's been parched. Made to order by Printify and shipped from the US.",
+      "description": "Desert Squirt brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. For skin that's been parched. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-desert-squirt-hoodie.webp"
       ],
@@ -9470,93 +8993,48 @@
       },
       "variants": [
         {
-          "sku": "OM-DS-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-DS-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-DS-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-DS-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-DS-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-DS-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 32921,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-DS-HDY-32918",
-          "title": "Black / S",
+          "sku": "OM-DS-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 32918,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-DS-HDY-42221",
-          "title": "Dark Chocolate / L",
+          "sku": "OM-DS-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 42221,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-DS-HDY-42222",
-          "title": "Dark Chocolate / XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 42222,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-DS-HDY-42220",
-          "title": "Dark Chocolate / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 42220,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-DS-HDY-42219",
-          "title": "Dark Chocolate / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 42219,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-DS-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-DS-HDY-42223",
-          "title": "Dark Chocolate / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b25117fd83e4109d606609b",
-          "printify_variant_id": 42223,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -9571,27 +9049,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9603,7 +9081,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Desert Squirt brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. For skin that's been parched. Made to order by Printify and shipped from the US.",
+      "description": "Desert Squirt brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. For skin that's been parched. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-desert-squirt-crewneck.webp"
       ],
@@ -9622,94 +9100,49 @@
       },
       "variants": [
         {
-          "sku": "OM-DS-CRW-25521",
-          "title": "Black / 2XL",
+          "sku": "OM-DS-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25521,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-DS-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251186c89c0381d304b18c",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-DS-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251186c89c0381d304b18c",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-DS-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251186c89c0381d304b18c",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-DS-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b251186c89c0381d304b18c",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-DS-CRW-25504",
-          "title": "Dark Chocolate / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25504,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-DS-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25473",
-          "title": "Dark Chocolate / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25473,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25442",
-          "title": "Dark Chocolate / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25442,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25380",
-          "title": "Dark Chocolate / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25380,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-DS-CRW-25411",
-          "title": "Dark Chocolate / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b251186c89c0381d304b18c",
-          "printify_variant_id": 25411,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -9723,27 +9156,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9755,7 +9188,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "Desert Squirt embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. For skin that's been parched. Made to order by Printify and shipped from the US.",
+      "description": "Desert Squirt embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. For skin that's been parched. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-desert-squirt-beanie.webp"
       ],
@@ -9774,21 +9207,12 @@
       },
       "variants": [
         {
-          "sku": "OM-DS-BNE-116417",
-          "title": "Black",
+          "sku": "OM-DS-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b25118b800b50a43608b76f",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-DS-BNE-116419",
-          "title": "Brown",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b25118b800b50a43608b76f",
-          "printify_variant_id": 116419,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
@@ -9799,7 +9223,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Lava-Guava brand graphic on a Bella+Canvas 3001 unisex jersey tee. Heat happens. Made to order by Printify and shipped from the US.",
+      "description": "Lava-Guava brand graphic on a Bella+Canvas 3001 white unisex jersey tee. Heat happens. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-lava-guava-tee.webp"
       ],
@@ -9818,93 +9242,48 @@
       },
       "variants": [
         {
-          "sku": "OM-LG-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-LG-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-LG-TEE-18151",
-          "title": "Dark Grey Heather / XL",
+          "sku": "OM-LG-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18151,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-LG-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-LG-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18103,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-LG-TEE-18148",
-          "title": "Dark Grey Heather / S",
+          "sku": "OM-LG-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18148,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-LG-TEE-18101",
-          "title": "Black / M",
+          "sku": "OM-LG-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-LG-TEE-18149",
-          "title": "Dark Grey Heather / M",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18149,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-LG-TEE-18150",
-          "title": "Dark Grey Heather / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18150,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-LG-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-LG-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18104,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-LG-TEE-18152",
-          "title": "Dark Grey Heather / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511a0fde94e8d2000f4ce",
-          "printify_variant_id": 18152,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -9919,27 +9298,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -9951,7 +9330,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Lava-Guava brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. Heat happens. Made to order by Printify and shipped from the US.",
+      "description": "Lava-Guava brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. Heat happens. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-lava-guava-hoodie.webp"
       ],
@@ -9970,93 +9349,48 @@
       },
       "variants": [
         {
-          "sku": "OM-LG-HDY-42214",
-          "title": "Charcoal / XL",
+          "sku": "OM-LG-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 42214,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-LG-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-LG-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-LG-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-LG-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-LG-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-LG-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 32921,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-LG-HDY-42211",
-          "title": "Charcoal / S",
+          "sku": "OM-LG-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 42211,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-LG-HDY-42212",
-          "title": "Charcoal / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 42212,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-LG-HDY-32918",
-          "title": "Black / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 32918,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-LG-HDY-42213",
-          "title": "Charcoal / L",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 42213,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-LG-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-LG-HDY-42215",
-          "title": "Charcoal / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511b8a719b415390920c0",
-          "printify_variant_id": 42215,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -10071,27 +9405,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -10103,7 +9437,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "Lava-Guava brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. Heat happens. Made to order by Printify and shipped from the US.",
+      "description": "Lava-Guava brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. Heat happens. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-lava-guava-crewneck.webp"
       ],
@@ -10122,94 +9456,49 @@
       },
       "variants": [
         {
-          "sku": "OM-LG-CRW-25521",
-          "title": "Black / 2XL",
+          "sku": "OM-LG-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25521,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-LG-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511c52f0b08c0320c9d74",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-LG-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511c52f0b08c0320c9d74",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-LG-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511c52f0b08c0320c9d74",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-LG-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511c52f0b08c0320c9d74",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-LG-CRW-25503",
-          "title": "Charcoal / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25503,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-LG-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25472",
-          "title": "Charcoal / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25472,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25410",
-          "title": "Charcoal / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25410,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25441",
-          "title": "Charcoal / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25441,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-LG-CRW-25379",
-          "title": "Charcoal / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511c52f0b08c0320c9d74",
-          "printify_variant_id": 25379,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -10223,27 +9512,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -10255,7 +9544,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "Lava-Guava embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. Heat happens. Made to order by Printify and shipped from the US.",
+      "description": "Lava-Guava embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. Heat happens. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-lava-guava-beanie.webp"
       ],
@@ -10274,21 +9563,12 @@
       },
       "variants": [
         {
-          "sku": "OM-LG-BNE-116417",
-          "title": "Black",
+          "sku": "OM-LG-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b2511cb800b50a43608b794",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-LG-BNE-116421",
-          "title": "Dark Grey",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b2511cb800b50a43608b794",
-          "printify_variant_id": 116421,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
@@ -10299,7 +9579,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "FPX brand graphic on a Bella+Canvas 3001 unisex jersey tee. Original. Amplified. Made to order by Printify and shipped from the US.",
+      "description": "FPX brand graphic on a Bella+Canvas 3001 white unisex jersey tee. Original. Amplified. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fpx-tee.webp"
       ],
@@ -10318,93 +9598,48 @@
       },
       "variants": [
         {
-          "sku": "OM-FPX-TEE-18100",
-          "title": "Black / S",
+          "sku": "OM-FPX-TEE-18540",
+          "title": "White / S",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18100,
+          "printify_variant_id": 18540,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FPX-TEE-18151",
-          "title": "Dark Grey Heather / XL",
+          "sku": "OM-FPX-TEE-18541",
+          "title": "White / M",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18151,
+          "printify_variant_id": 18541,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FPX-TEE-18103",
-          "title": "Black / XL",
+          "sku": "OM-FPX-TEE-18542",
+          "title": "White / L",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18103,
+          "printify_variant_id": 18542,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FPX-TEE-18148",
-          "title": "Dark Grey Heather / S",
+          "sku": "OM-FPX-TEE-18543",
+          "title": "White / XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18148,
+          "printify_variant_id": 18543,
           "cost_cents": 1129
         },
         {
-          "sku": "OM-FPX-TEE-18101",
-          "title": "Black / M",
+          "sku": "OM-FPX-TEE-18544",
+          "title": "White / 2XL",
           "price_cents": 1799,
           "active": true,
           "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18101,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FPX-TEE-18149",
-          "title": "Dark Grey Heather / M",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18149,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FPX-TEE-18150",
-          "title": "Dark Grey Heather / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18150,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FPX-TEE-18102",
-          "title": "Black / L",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18102,
-          "cost_cents": 1129
-        },
-        {
-          "sku": "OM-FPX-TEE-18104",
-          "title": "Black / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18104,
-          "cost_cents": 1385
-        },
-        {
-          "sku": "OM-FPX-TEE-18152",
-          "title": "Dark Grey Heather / 2XL",
-          "price_cents": 1799,
-          "active": true,
-          "printify_product_id": "6b2511e13fa827025d06a747",
-          "printify_variant_id": 18152,
+          "printify_variant_id": 18544,
           "cost_cents": 1385
         }
       ],
@@ -10419,27 +9654,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -10451,7 +9686,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "FPX brand graphic on a Gildan 18500 unisex Heavy Blend pullover hoodie. Original. Amplified. Made to order by Printify and shipped from the US.",
+      "description": "FPX brand graphic on a Gildan 18500 white unisex Heavy Blend pullover hoodie. Original. Amplified. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fpx-hoodie.webp"
       ],
@@ -10470,93 +9705,48 @@
       },
       "variants": [
         {
-          "sku": "OM-FPX-HDY-42214",
-          "title": "Charcoal / XL",
+          "sku": "OM-FPX-HDY-32910",
+          "title": "White / S",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 42214,
+          "printify_variant_id": 32910,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FPX-HDY-32919",
-          "title": "Black / M",
+          "sku": "OM-FPX-HDY-32911",
+          "title": "White / M",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 32919,
+          "printify_variant_id": 32911,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FPX-HDY-32920",
-          "title": "Black / L",
+          "sku": "OM-FPX-HDY-32912",
+          "title": "White / L",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 32920,
+          "printify_variant_id": 32912,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FPX-HDY-32921",
-          "title": "Black / XL",
+          "sku": "OM-FPX-HDY-32913",
+          "title": "White / XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 32921,
+          "printify_variant_id": 32913,
           "cost_cents": 2158
         },
         {
-          "sku": "OM-FPX-HDY-42211",
-          "title": "Charcoal / S",
+          "sku": "OM-FPX-HDY-32914",
+          "title": "White / 2XL",
           "price_cents": 2999,
           "active": true,
           "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 42211,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FPX-HDY-42212",
-          "title": "Charcoal / M",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 42212,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FPX-HDY-32918",
-          "title": "Black / S",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 32918,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FPX-HDY-42213",
-          "title": "Charcoal / L",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 42213,
-          "cost_cents": 2158
-        },
-        {
-          "sku": "OM-FPX-HDY-32922",
-          "title": "Black / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 32922,
-          "cost_cents": 2389
-        },
-        {
-          "sku": "OM-FPX-HDY-42215",
-          "title": "Charcoal / 2XL",
-          "price_cents": 2999,
-          "active": true,
-          "printify_product_id": "6b2511eda1359f4cd00200ea",
-          "printify_variant_id": 42215,
+          "printify_variant_id": 32914,
           "cost_cents": 2389
         }
       ],
@@ -10571,27 +9761,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -10603,7 +9793,7 @@
       "brand": "Fruity Puppy",
       "type": "Apparel",
       "collection": "Outlet Mall",
-      "description": "FPX brand graphic on a Gildan 18000 unisex Heavy Blend crewneck sweatshirt. Original. Amplified. Made to order by Printify and shipped from the US.",
+      "description": "FPX brand graphic on a Gildan 18000 white unisex Heavy Blend crewneck sweatshirt. Original. Amplified. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fpx-crewneck.webp"
       ],
@@ -10622,94 +9812,49 @@
       },
       "variants": [
         {
-          "sku": "OM-FPX-CRW-25521",
-          "title": "Black / 2XL",
+          "sku": "OM-FPX-CRW-25396",
+          "title": "S / White",
           "price_cents": 2599,
           "active": true,
           "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25521,
+          "printify_variant_id": 25396,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FPX-CRW-25427",
+          "title": "M / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511fac89c0381d304b1e9",
+          "printify_variant_id": 25427,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FPX-CRW-25458",
+          "title": "L / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511fac89c0381d304b1e9",
+          "printify_variant_id": 25458,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FPX-CRW-25489",
+          "title": "XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511fac89c0381d304b1e9",
+          "printify_variant_id": 25489,
+          "cost_cents": 1787
+        },
+        {
+          "sku": "OM-FPX-CRW-25520",
+          "title": "2XL / White",
+          "price_cents": 2599,
+          "active": true,
+          "printify_product_id": "6b2511fac89c0381d304b1e9",
+          "printify_variant_id": 25520,
           "cost_cents": 2063
-        },
-        {
-          "sku": "OM-FPX-CRW-25503",
-          "title": "Charcoal / 2XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25503,
-          "cost_cents": 2063
-        },
-        {
-          "sku": "OM-FPX-CRW-25490",
-          "title": "Black / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25490,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25397",
-          "title": "Black / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25397,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25459",
-          "title": "Black / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25459,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25428",
-          "title": "Black / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25428,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25472",
-          "title": "Charcoal / XL",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25472,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25410",
-          "title": "Charcoal / M",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25410,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25441",
-          "title": "Charcoal / L",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25441,
-          "cost_cents": 1787
-        },
-        {
-          "sku": "OM-FPX-CRW-25379",
-          "title": "Charcoal / S",
-          "price_cents": 2599,
-          "active": true,
-          "printify_product_id": "6b2511fac89c0381d304b1e9",
-          "printify_variant_id": 25379,
-          "cost_cents": 1787
         }
       ],
       "size_chart": {
@@ -10723,27 +9868,27 @@
         "rows": [
           [
             "S",
-            "34\u201337",
+            "34–37",
             "28"
           ],
           [
             "M",
-            "38\u201341",
+            "38–41",
             "29"
           ],
           [
             "L",
-            "42\u201345",
+            "42–45",
             "30"
           ],
           [
             "XL",
-            "46\u201349",
+            "46–49",
             "31"
           ],
           [
             "2XL",
-            "50\u201353",
+            "50–53",
             "32"
           ]
         ]
@@ -10755,7 +9900,7 @@
       "brand": "Fruity Puppy",
       "type": "Hat",
       "collection": "Outlet Mall",
-      "description": "FPX embroidered wordmark on a Yupoong 1501KC classic cuffed beanie. Original. Amplified. Made to order by Printify and shipped from the US.",
+      "description": "FPX embroidered wordmark on a Yupoong 1501KC classic white cuffed beanie. Original. Amplified. Made to order by Printify and shipped from the US.",
       "images": [
         "img/mall/mall-fpx-beanie.webp"
       ],
@@ -10774,21 +9919,12 @@
       },
       "variants": [
         {
-          "sku": "OM-FPX-BNE-116417",
-          "title": "Black",
+          "sku": "OM-FPX-BNE-116433",
+          "title": "White / One size",
           "price_cents": 1999,
           "active": true,
           "printify_product_id": "6b25120004518de55509581e",
-          "printify_variant_id": 116417,
-          "cost_cents": 1526
-        },
-        {
-          "sku": "OM-FPX-BNE-116421",
-          "title": "Dark Grey",
-          "price_cents": 1999,
-          "active": true,
-          "printify_product_id": "6b25120004518de55509581e",
-          "printify_variant_id": 116421,
+          "printify_variant_id": 116433,
           "cost_cents": 1526
         }
       ]
