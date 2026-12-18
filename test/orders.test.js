@@ -204,9 +204,10 @@ test('signature helper', () => {
 });
 test('catalog unchanged shape', async () => {
   const d = await (await catalog(new Request('https://x/api/catalog'))).json();
-  assert.equal(d.products.filter(p => p.collection !== 'Logo' && p.collection !== 'Goods' && p.collection !== 'Shoes').length, 14);
+  assert.equal(d.products.filter(p => p.collection !== 'Logo' && p.collection !== 'Goods' && p.collection !== 'Shoes' && p.collection !== 'Outlet Mall').length, 14);
   assert.equal(d.products.filter(p => p.collection === 'Goods').length, 22);
   assert.equal(d.products.filter(p => p.collection === 'Shoes').length, 4);
+  assert.equal(d.products.filter(p => p.collection === 'Outlet Mall').length, 24);
   assert.ok(d.products.every(p => p.variants.every(v => 'sku' in v && 'price_cents' in v)));
 });
 
